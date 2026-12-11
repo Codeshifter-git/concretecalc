@@ -1,0 +1,9 @@
+# Apache hosts only (Hostinger staging). GitHub Pages ignores this file.
+# Keep build sources off the web.
+RedirectMatch 404 ^/work(/.*)?$
+RedirectMatch 404 ^/copilot-instructions\.md$
+# Staging temp domain stays out of search indexes.
+SetEnvIf Host "hostingersite\.com$" STAGING_HOST
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex, nofollow" env=STAGING_HOST
+</IfModule>
