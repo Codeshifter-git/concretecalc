@@ -1,0 +1,296 @@
+{
+ "bags": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "How Many Bags of Concrete Do I Need?",
+   "description": "Count bags from your volume: 45 eighty-pound bags fill one cubic yard. Worked examples for slabs and post holes.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "How Many Bags of Concrete Do I Need?",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Measure the volume",
+     "text": "Measure length, width, and thickness, and work out the volume in cubic feet."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Pick a bag size",
+     "text": "Note how much one bag fills: 0.60 cubic feet for an 80-pound bag."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Divide and round up",
+     "text": "Divide the volume by the yield of one bag, then round up to whole bags."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Add waste",
+     "text": "Add 5 to 10% for a clean pour, or 10 to 15% for rough ground, before you buy."
+    }
+   ]
+  }
+ ],
+ "cost": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Concrete Cost: How Much per Cubic Yard?",
+   "description": "Ready-mix concrete usually runs in the low hundreds of dollars per cubic yard, before delivery. Short-load fees and how to get a real quote.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "Concrete Cost: How Much per Cubic Yard?",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Measure your pour",
+     "text": "Work out the volume in cubic yards with the concrete calculator."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Add waste",
+     "text": "Add 5 to 10% for a clean pour, or 10 to 15% for rough ground, and round up."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Call two local plants",
+     "text": "Give each plant the same size, thickness, and mix so the quotes match."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Compare the full quote",
+     "text": "Check delivery, short-load fees, minimums, and waiting time before you pick."
+    }
+   ]
+  }
+ ],
+ "cubic-feet-in-a-yard": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "How Many Cubic Feet in a Cubic Yard?",
+   "description": "One cubic yard is 27 cubic feet. See the coverage table — how many square feet a yard covers at 4, 6, and 8 inches thick.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "How Many Cubic Feet in a Cubic Yard?",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Measure in feet",
+     "text": "Measure length and width in feet. Change thickness from inches to feet by dividing by 12."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Multiply to get cubic feet",
+     "text": "Multiply length × width × thickness in feet. The answer is cubic feet."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Divide by 27",
+     "text": "Divide cubic feet by 27 to get cubic yards."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Add waste and round up",
+     "text": "Add 5 to 10% for waste on a clean pour, and round up so you never run short."
+    }
+   ]
+  }
+ ],
+ "curing-time": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "How Long Does Concrete Take to Cure?",
+   "description": "Concrete takes 28 days to reach full strength. Walk on it after 24–48 hours, drive on it after 7 days — the full timeline here.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "How Long Does Concrete Take to Cure?",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Pour and finish",
+     "text": "Place the concrete, level it, and finish the surface while it is still workable."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Keep it damp",
+     "text": "Mist the surface or cover it with plastic or wet burlap for the first week."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Stay off it",
+     "text": "No foot traffic for 24 to 48 hours, and no vehicles for 7 days."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Wait for full strength",
+     "text": "Treat the slab as fully cured at 28 days before heavy loads."
+    }
+   ]
+  }
+ ],
+ "mix-ratio": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "Concrete Mix Ratio: 1:2:3 Explained",
+   "description": "The standard concrete mix ratio is 1:2:3 — one part cement, two sand, three aggregate. When to use 1:1.5:3 and 1:3:6.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "Concrete Mix Ratio: 1:2:3 Explained",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Pick the ratio",
+     "text": "Use 1:2:3 for general work, 1:1.5:3 for higher strength, or 1:3:6 for lean fill."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Measure by volume",
+     "text": "Use the same bucket or scoop for each part so the ratio stays right."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Mix dry first",
+     "text": "Mix the cement, sand, and aggregate together before adding water."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Add water slowly",
+     "text": "Add water a little at a time until the mix is workable — never flood it."
+    }
+   ]
+  }
+ ],
+ "thickness": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "How Thick Should a Concrete Slab Be?",
+   "description": "4 inches for patios and walkways, 5–6 inches for driveways, 6 inches or more for heavy loads. How thickness changes your yardage.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "How Thick Should a Concrete Slab Be?",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Decide the load",
+     "text": "Foot traffic means 4 inches; cars mean 5 to 6 inches; heavy vehicles mean 6 inches or more."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Measure the area",
+     "text": "Measure the length and width of the slab in feet."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Calculate the cubic yards",
+     "text": "Multiply area by thickness in feet, divide by 27, and add 5 to 10% for waste."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Add reinforcement for heavy loads",
+     "text": "Use rebar or mesh on driveways and heavy-load slabs."
+    }
+   ]
+  }
+ ],
+ "weight": [
+  {
+   "@context": "https://schema.org",
+   "@type": "Article",
+   "headline": "How Much Does a Yard of Concrete Weigh?",
+   "description": "One cubic yard of concrete weighs about 4,050 pounds — just over 2 tons. Standard, reinforced, and lightweight weights inside.",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Organization",
+    "name": "concretecalc"
+   },
+   "datePublished": "2026-11-20",
+   "dateModified": "2026-12-11"
+  },
+  {
+   "@context": "https://schema.org",
+   "@type": "HowTo",
+   "name": "How Much Does a Yard of Concrete Weigh?",
+   "step": [
+    {
+     "@type": "HowToStep",
+     "name": "Find the volume",
+     "text": "Work out the volume of the pour in cubic feet or cubic yards."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Multiply by the density",
+     "text": "Multiply cubic feet by 150 for standard concrete, or cubic yards by 4,050."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Change pounds to tons",
+     "text": "Divide pounds by 2,000 to get tons."
+    },
+    {
+     "@type": "HowToStep",
+     "name": "Check the limits",
+     "text": "Compare the weight with the load rating of your trailer, truck, and forms."
+    }
+   ]
+  }
+ ]
+}

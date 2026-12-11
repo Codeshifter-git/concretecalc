@@ -612,17 +612,17 @@ PAGES.append(dict(
 # ---------------------------------------------------------------- templates
 SKELETON_CSS = """<style>
       /* Loading skeleton — inline so it paints before the stylesheet arrives. */
-      .page-skeleton { position: fixed; inset: 0; z-index: 60; background: #f3f1ea; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s; }
+      .page-skeleton { position: fixed; inset: 0; z-index: 60; background: #f7f8f9; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s; }
       html.is-loading .page-skeleton { opacity: 1; visibility: visible; transition: opacity .15s ease; }
       html.is-ready .page-skeleton { display: none; }
       .sk-inner { max-width: 1050px; margin: 0 auto; padding: 26px 7% 0; }
       .sk-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 52px; }
-      .sk-mark { width: 30px; height: 30px; border-radius: 9px 9px 9px 3px; background: #f0a500; color: #232e36; display: grid; place-items: center; font: 600 12px monospace; }
-      .sk-bar { position: relative; height: 16px; max-width: 520px; margin: 0 0 14px; border-radius: 4px; background: #e6e4d8; overflow: hidden; }
+      .sk-mark { width: 30px; height: 30px; border-radius: 8px; background: #2a4fd8; color: #ffffff; display: grid; place-items: center; font: 600 12px monospace; }
+      .sk-bar { position: relative; height: 16px; max-width: 520px; margin: 0 0 14px; border-radius: 4px; background: #eef0f2; overflow: hidden; }
       .sk-bar--title { height: 34px; max-width: 420px; }
       .sk-bar--short { max-width: 300px; }
-      .sk-bar::after, .sk-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #fffdf8 50%, transparent); transform: translateX(-100%); animation: sk-shimmer 1.4s infinite; }
-      .sk-card { position: relative; height: 220px; margin-top: 34px; border-radius: 10px; background: #e6e4d8; overflow: hidden; }
+      .sk-bar::after, .sk-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #ffffff 50%, transparent); transform: translateX(-100%); animation: sk-shimmer 1.4s infinite; }
+      .sk-card { position: relative; height: 220px; margin-top: 34px; border-radius: 10px; background: #eef0f2; overflow: hidden; }
       @keyframes sk-shimmer { to { transform: translateX(100%); } }
       @media (prefers-reduced-motion: reduce) { .sk-bar::after, .sk-card::after { animation: none; } }
     </style>"""
@@ -843,7 +843,7 @@ def render_html(p):
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f3f1ea">
+    <meta name="theme-color" content="#f7f8f9">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f0a500'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' text-anchor='middle' fill='%23232e36'%3Ecc%3C/text%3E%3C/svg%3E">
     <meta name="description" content="{html.escape(p['desc'], quote=True)}">
     <title>{html.escape(p['title'])}</title>
@@ -853,10 +853,10 @@ def render_html(p):
     <meta property="og:title" content="{html.escape(p['title'])}">
     <meta property="og:description" content="{html.escape(p['desc'], quote=True)}">
 {SKELETON_SCRIPT}
-    <link rel="preload" href="../fonts/bitter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/geist-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/geist-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 {SKELETON_CSS}
-    <link rel="stylesheet" href="../styles.css?v=1">
+    <link rel="stylesheet" href="../styles.css?v=2">
     <script type="application/ld+json">
 {json.dumps(webapp, indent=2, ensure_ascii=False)}
     </script>

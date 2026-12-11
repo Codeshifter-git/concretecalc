@@ -1,0 +1,120 @@
+{
+  "slab": {
+    "scenario_opener": "When you are pouring a patio, say 10 by 10 feet at 4 inches thick, the supplier does not want the size of the patio. They want cubic yards.",
+    "overview": "A slab is a flat box, so its volume is length times width times thickness, with every size turned into feet first. Divide the cubic feet by 27 and you have cubic yards: that 10 by 10 patio at 4 inches is 33.33 cubic feet, or 1.23 cubic yards. The calculator also turns the same volume into whole bags, total weight, and a cost estimate, then adds your waste allowance on top. With 10 percent waste, you would order 1.36 cubic yards.",
+    "conclusion": "Measure the slab where it will actually go, pick the thickness for the load it carries, and add waste before you order. A little extra concrete is cheap. A short pour is not.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "Portland Cement Association - normal-weight concrete density of about 150 lb per cubic foot, and 28-day design strength curing guidance",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "thickness",
+      "bags"
+    ],
+    "diagram_caption": "A slab measured three ways: length and width across the ground, thickness down from the surface."
+  },
+  "footing": {
+    "scenario_opener": "When you have dug the trench for a footing, say 40 feet of run at 18 inches wide and 12 inches deep, what you need is the concrete to fill the whole run, not one stretch of it.",
+    "overview": "A footing is a long, low box under a wall. Add up every straight stretch into one total length, then multiply length by width by depth: 40 feet by 1.5 feet by 1 foot is 60 cubic feet, or 2.22 cubic yards. A bent run still works, because the calculator only needs the total length. Hand-dug trenches are never exact, so the waste allowance matters here more than most places. At 10 percent waste, order 2.44 cubic yards.",
+    "conclusion": "Walk the whole run and add it up before you calculate, corners included. Then allow extra for a trench the ground did not dig to your exact measurements.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "Portland Cement Association - normal-weight concrete density of about 150 lb per cubic foot, and 28-day design strength curing guidance",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "bags",
+      "cost"
+    ],
+    "diagram_caption": "A footing as one long box: total run length, with width and depth across the trench."
+  },
+  "sonotube": {
+    "scenario_opener": "When you are setting deck posts, say in 12-inch tubes buried 4 feet deep, each hole takes more concrete than it looks like it should.",
+    "overview": "A sonotube pour is a cylinder. Halve the diameter to get the radius, work out the circle area with pi times the radius squared, then multiply by the depth. One 12-inch tube at 4 feet deep holds 3.14 cubic feet, which is 0.12 cubic yards or about 6 bags of 80 lb mix. Multiply by the number of tubes for the whole job. The calculator counts the full tube, post included, because the small extra covers spills and an uneven hole.",
+    "conclusion": "Count the tubes, measure the depth you actually dug, and order for the full tube. Post holes are a bad place to run one bag short.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "bags",
+      "curing-time"
+    ],
+    "diagram_caption": "One round tube: diameter across the top, depth down to the bottom of the hole."
+  },
+  "stairs": {
+    "scenario_opener": "When you are forming porch steps, say five steps at 4 feet wide, the bottom step hides most of the concrete. The flight is solid all the way down to the ground.",
+    "overview": "Think of the flight as a stack of blocks. Each step adds a row, so five steps hold 1 plus 2 plus 3 plus 4 plus 5, which is 15 blocks. One block is the width times the tread depth times the riser height, and 15 of them at 4 feet wide with 11-inch treads and 7-inch risers come to 32.08 cubic feet, or 1.19 cubic yards. More steps add more than one step of concrete, because each new step sits on everything below it. Corners and edges eat concrete, so allow 10 percent waste, 15 if the forms are rough.",
+    "conclusion": "Count the steps, measure the width, tread, and riser, and remember the concrete under the steps is real concrete you have to order. Solid steps surprise people. Let the calculator do the surprising before the truck arrives.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "Portland Cement Association - normal-weight concrete density of about 150 lb per cubic foot, and 28-day design strength curing guidance",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "bags",
+      "curing-time"
+    ],
+    "diagram_caption": "A flight of steps from the side: tread depth across each step, riser height up to the next, solid down to the ground."
+  },
+  "wall": {
+    "scenario_opener": "When you are pouring a wall, say 20 feet long and 8 feet high with a door in it, the door is a hole with no concrete in it. Ordering for the full rectangle means ordering concrete for the doorway too.",
+    "overview": "A wall is a tall, thin box with holes in it. Multiply length by height for the wall area, subtract the area of every door and window opening, then multiply what is left by the thickness. That 20 by 8 foot wall at 8 inches thick, minus a 3 by 7 foot door, is 92.67 cubic feet, or 3.43 cubic yards. The calculator takes the openings as one total area in square feet, so measure each opening and add them up first. Add 10 percent waste for spills and uneven forms.",
+    "conclusion": "Take the openings out first, then work out the volume. The thickness comes from your plan or your builder, and this calculator turns that plan into an order.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "Portland Cement Association - normal-weight concrete density of about 150 lb per cubic foot, and 28-day design strength curing guidance",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "bags",
+      "weight"
+    ],
+    "diagram_caption": "A wall face: length and height, thickness into the page, with door and window openings taken out."
+  },
+  "curb": {
+    "scenario_opener": "When you are running curb along a driveway or street, say 100 feet of it, you are really pouring two shapes side by side in one pass.",
+    "overview": "Curb and gutter is two boxes. The curb is the upright box, width times height. The gutter is the flat strip beside it, width times thickness. Add the two cross-sections and multiply by the run length: a 6 by 6 inch curb with an 18-inch gutter at 6 inches thick is 1.00 square foot of cross-section, so 100 feet takes 100 cubic feet, or 3.70 cubic yards. Sizes vary by city, so check your local street rules before ordering. Add 10 percent waste for spills and uneven forms.",
+    "conclusion": "Measure the full run, confirm the curb and gutter sizes your city or plan calls for, and order the two shapes as the one pour they are.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "Portland Cement Association - normal-weight concrete density of about 150 lb per cubic foot, and 28-day design strength curing guidance",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "cost",
+      "cubic-feet-in-a-yard"
+    ],
+    "diagram_caption": "Curb and gutter in cross-section: the upright curb box beside the flat gutter strip, run out along its length."
+  },
+  "column": {
+    "scenario_opener": "When you are pouring columns, say a row of them under a porch roof, each one is small. Together they are an order, and the shape decides the math.",
+    "overview": "A square column is width times depth times height. A round column is the circle area, pi times the radius squared, times the height. A square column 1 by 1 foot and 10 feet tall holds 10 cubic feet, or 0.37 cubic yards. A round 12-inch column the same height holds 7.85 cubic feet, or 0.29 cubic yards, because the circle cuts the corners off. Work out one column, multiply by the count, and add 10 percent waste, since a spill matters more on a small pour. Rebar takes up so little room that it does not change the order.",
+    "conclusion": "Pick the shape, measure one column honestly, and multiply by the count. Round and square look close on paper and differ by real bags on the truck.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "Portland Cement Association - normal-weight concrete density of about 150 lb per cubic foot, and 28-day design strength curing guidance",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "bags",
+      "weight"
+    ],
+    "diagram_caption": "One column two ways: width and depth for a square column, diameter for a round one, height for both."
+  },
+  "cubic-yard": {
+    "scenario_opener": "When a supplier quotes you in cubic yards, say for a 10 by 10 foot area poured 4 inches deep, the yard is the unit that decides the bill. It helps to know what one actually is.",
+    "overview": "A cubic yard is a cube 3 feet on each side, so it holds 27 cubic feet. Multiply length by width by depth, all in feet, to get cubic feet, then divide by 27: that 10 by 10 area at 4 inches deep is 33.33 cubic feet, or 1.23 cubic yards, or 0.94 cubic meters. One cubic yard is 0.765 cubic meters, and one cubic meter is 1.31 cubic yards. The calculator shows all three units plus the bag count, so a quote in yards, a plan in meters, and a store shelf in bags all line up.",
+    "conclusion": "Turn every size into feet before you multiply, divide by 27, and you have the number suppliers order by. Everything else, bags and meters included, is that same volume in different words.",
+    "sources": [
+      "QUIKRETE Concrete Mix (No. 1101) product data sheet - published bag yields: 40 lb about 0.30 cubic feet, 60 lb about 0.45, 80 lb about 0.60",
+      "NIST unit definitions - 1 foot is exactly 0.3048 meters, the basis for the feet and inches conversions"
+    ],
+    "related_guides": [
+      "cubic-feet-in-a-yard",
+      "bags"
+    ],
+    "diagram_caption": "A cubic yard as a box: length, width, and depth, with 27 cubic feet inside when each side is 3 feet."
+  }
+}

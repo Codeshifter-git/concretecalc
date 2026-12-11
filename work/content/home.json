@@ -1,0 +1,167 @@
+{
+  "hero_sub": "When you are standing in the yard guessing how much to order, say a 10 by 10 foot patio poured 4 inches thick, the answer is 1.23 cubic yards. Type your measurements in and get yards, bags, weight, and cost in seconds.",
+  "stats": [
+    {
+      "number": "8",
+      "label": "shapes, from slab to stairs"
+    },
+    {
+      "number": "45",
+      "label": "80 lb bags in one cubic yard"
+    },
+    {
+      "number": "12",
+      "label": "pours in one job total"
+    },
+    {
+      "number": "0",
+      "label": "sign-ups, ever"
+    }
+  ],
+  "features": [
+    {
+      "ghost": "01",
+      "title": "Calculate any shape",
+      "body": "When you are pouring, say, a patio one weekend and post holes the next, the shape changes but the question does not: how much concrete? Pick from 8 shapes, slab to stairs to curb and gutter, and type each measurement in the unit you measured it. The unit math is handled for you, so inches never get counted as feet.",
+      "link_text": "Open the calculator",
+      "link_href": "#calculator"
+    },
+    {
+      "ghost": "02",
+      "title": "Bags, weight and cost",
+      "body": "When the job is small, say a shed base, you are not ordering a truck. You are counting bags at the store and wondering if your trailer can carry them. Every result shows whole bags in all four sizes, the total weight, and a cost estimate from your own price per yard or per bag.",
+      "link_text": "How many bags do you need?",
+      "link_href": "guides/bags/"
+    },
+    {
+      "ghost": "03",
+      "title": "Multi-pour job total",
+      "body": "When a job is a slab plus a footing plus a few columns, that is three pours but one order. Add each pour to the job list, up to 12, and the calculator adds them into a single total with waste included. One number to give the supplier, instead of three numbers added up on a receipt.",
+      "link_text": "Build a job total",
+      "link_href": "#calculator"
+    }
+  ],
+  "calculators": [
+    {
+      "slug": "slab",
+      "title": "Concrete Slab Calculator",
+      "description": "Length, width, and thickness for patios, driveways, and shed bases, turned into cubic yards, bags, weight, and cost."
+    },
+    {
+      "slug": "footing",
+      "title": "Concrete Footing Calculator",
+      "description": "Total run, width, and depth for the long strip of concrete under a wall, with waste for a hand-dug trench."
+    },
+    {
+      "slug": "sonotube",
+      "title": "Sonotube Concrete Calculator",
+      "description": "Tube diameter, depth, and count for deck posts, fence posts, and porch posts, in cubic feet, yards, and bags."
+    },
+    {
+      "slug": "stairs",
+      "title": "Concrete Stairs Calculator",
+      "description": "Width, tread, riser, and step count for a solid flight of steps, figured as a stack of blocks down to the ground."
+    },
+    {
+      "slug": "wall",
+      "title": "Concrete Wall Calculator",
+      "description": "Length, height, and thickness, minus the door and window openings, so holes with no concrete in them are not ordered."
+    },
+    {
+      "slug": "curb",
+      "title": "Concrete Curb Calculator",
+      "description": "Run length, curb size, and gutter width for curb and gutter poured as one piece along a street or driveway edge."
+    },
+    {
+      "slug": "column",
+      "title": "Concrete Column Calculator",
+      "description": "Round or square columns, one or many, from size and height to cubic yards, bags, weight, and cost."
+    },
+    {
+      "slug": "cubic-yard",
+      "title": "Cubic Yard Calculator",
+      "description": "Length, width, and depth turned into cubic yards, cubic feet, and cubic meters, plus the bag count to match."
+    }
+  ],
+  "guides_rows": [
+    {
+      "slug": "bags",
+      "title": "How many bags of concrete do I need?",
+      "description": "45 eighty-pound bags fill one cubic yard. Count bags from your volume, with worked examples for slabs and post holes."
+    },
+    {
+      "slug": "cost",
+      "title": "Concrete cost: how much per cubic yard?",
+      "description": "Ready-mix usually runs in the low hundreds of dollars per cubic yard before delivery, plus short-load fees on small orders."
+    },
+    {
+      "slug": "cubic-feet-in-a-yard",
+      "title": "How many cubic feet in a cubic yard?",
+      "description": "One cubic yard is 27 cubic feet, and how much ground that covers shrinks as the pour gets thicker. Coverage table inside."
+    },
+    {
+      "slug": "curing-time",
+      "title": "How long does concrete take to cure?",
+      "description": "Walk on it after 24 to 48 hours, drive on it after about 7 days, full strength at 28 days. The full timeline in plain words."
+    },
+    {
+      "slug": "mix-ratio",
+      "title": "Concrete mix ratio: 1:2:3 explained",
+      "description": "One part cement, two parts sand, three parts aggregate, and when a richer 1:1.5:3 or leaner 1:3:6 mix makes sense."
+    },
+    {
+      "slug": "thickness",
+      "title": "How thick should a concrete slab be?",
+      "description": "4 inches for patios and walkways, 5 to 6 inches for driveways, 6 inches or more for heavy loads, and what that does to yardage."
+    },
+    {
+      "slug": "weight",
+      "title": "How much does a yard of concrete weigh?",
+      "description": "About 4,050 pounds, just over 2 tons, at standard density. Reinforced and lightweight concrete weighed too."
+    }
+  ],
+  "overview": "This is a free concrete calculator for the moment before you order. Pick one of 8 shapes, type your measurements in feet, inches, or metric, and it returns cubic yards, cubic feet, whole bags in four sizes, total weight, and a cost estimate from your own prices. A waste slider adds your allowance on top, and the job list adds up to 12 pours into one order total. No sign-up, and your inputs stay on your device.",
+  "conclusion": "Measure twice, add a little waste, and order once. That is the whole job of this page: turn your measurements into a number you can give a supplier or take to the store, without the guesswork that leaves a pour short. If your job has more than one part, add every pour to the job list and order the total.",
+  "faqs": [
+    {
+      "question": "How many cubic yards of concrete do I need?",
+      "answer": "It depends on your project size. Concrete is ordered by the cubic yard in the US, and one cubic yard is 27 cubic feet. Enter your measurements in the calculator and it returns the volume in cubic yards and cubic meters, with a waste allowance."
+    },
+    {
+      "question": "How much concrete do I need for a 10x10 slab?",
+      "answer": "A 10 foot by 10 foot slab poured 4 inches thick needs about 33.33 cubic feet, which is 1.23 cubic yards. At 6 inches thick it rises to 1.85 cubic yards. Add a 5–10% waste allowance, so in practice you would order around 1.3–1.4 cubic yards for the 4-inch slab."
+    },
+    {
+      "question": "How many bags of concrete are in a cubic yard?",
+      "answer": "One cubic yard (27 cubic feet) takes about 90 bags of 40 lb concrete, 72 bags of 50 lb, 60 bags of 60 lb, or 45 bags of 80 lb concrete. The calculator shows the bag count for all four sizes at once."
+    },
+    {
+      "question": "How many 80 lb bags of concrete make a cubic yard?",
+      "answer": "It takes 45 bags of 80 lb concrete to make one cubic yard. Each 80 lb bag yields about 0.60 cubic feet of mixed concrete, and 27 cubic feet ÷ 0.60 = 45 bags."
+    },
+    {
+      "question": "How much does a yard of concrete cost?",
+      "answer": "Delivered ready-mix concrete is typically priced in the low hundreds of dollars per cubic yard before delivery, and prices vary by region. Expect short-load fees on orders under a full truck. Always get a quote from local plants — the cost estimator on this page accepts your price per yard or per bag."
+    },
+    {
+      "question": "How thick should a concrete slab be?",
+      "answer": "A 4-inch slab handles patios, walkways, garden sheds, and most residential floors. Step up to 5–6 inches for driveways and any surface that will carry vehicles, and reserve 6 inches or more — usually with reinforcement — for heavy vehicles, RV pads, or shop floors."
+    },
+    {
+      "question": "Why should I add a waste percentage?",
+      "answer": "Adding a waste percentage accounts for spillage, uneven subgrades, over-excavation, and concrete left in the chute. Industry practice is 5–10% for clean pours, rising to 10–15% for rough terrain or irregular shapes. This calculator includes a waste slider so the ordered total updates as you change it."
+    },
+    {
+      "question": "Should I use bagged concrete or ready-mix?",
+      "answer": "Bagged concrete is cheaper and more convenient for small jobs below about one cubic yard. Beyond that, mixing by hand becomes impractical — two cubic yards is roughly 90 bags of 80 lb mix — and a ready-mix truck is usually cheaper, stronger, and more consistent. The practical crossover is around one cubic yard."
+    },
+    {
+      "question": "How much does a cubic yard of concrete weigh?",
+      "answer": "Standard concrete weighs about 150 pounds per cubic foot, so one cubic yard weighs roughly 4,050 pounds — just over 2 tons. Reinforced concrete is slightly heavier at about 156 lb per cubic foot, while lightweight concrete is around 110 lb per cubic foot."
+    },
+    {
+      "question": "How long does concrete take to cure?",
+      "answer": "Fresh concrete sets within a few hours and is usually safe to walk on after 24–48 hours. It reaches enough strength for light vehicle traffic after about 7 days, and full design strength after about 28 days. Keep the surface damp during the first week."
+    }
+  ]
+}

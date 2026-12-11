@@ -1,0 +1,59 @@
+<div class="unit-converter-card">
+          <div class="uc-row">
+            <div class="uc-field uc-field--value">
+              <label for="uc-value">Value</label>
+              <input type="number" id="uc-value" inputmode="decimal" min="0" step="any" value="27">
+            </div>
+            <div class="uc-field">
+              <label for="uc-from">From</label>
+              <select id="uc-from">
+                <optgroup label="Length">
+                  <option value="ft">Feet (ft)</option>
+                  <option value="in">Inches (in)</option>
+                  <option value="yd">Yards (yd)</option>
+                  <option value="m">Metres (m)</option>
+                  <option value="cm">Centimetres (cm)</option>
+                  <option value="mm">Millimetres (mm)</option>
+                </optgroup>
+                <optgroup label="Volume">
+                  <option value="ft3" selected>Cubic feet (ft³)</option>
+                  <option value="yd3">Cubic yards (yd³)</option>
+                  <option value="m3">Cubic metres (m³)</option>
+                </optgroup>
+                <optgroup label="Weight">
+                  <option value="lb">Pounds (lb)</option>
+                  <option value="kg">Kilograms (kg)</option>
+                </optgroup>
+              </select>
+            </div>
+            <button type="button" class="uc-swap" id="uc-swap" aria-label="Swap units"><span aria-hidden="true">⇄</span></button>
+            <div class="uc-field">
+              <label for="uc-to">To</label>
+              <select id="uc-to">
+                <optgroup label="Length">
+                  <option value="ft">Feet (ft)</option>
+                  <option value="in">Inches (in)</option>
+                  <option value="yd">Yards (yd)</option>
+                  <option value="m">Metres (m)</option>
+                  <option value="cm">Centimetres (cm)</option>
+                  <option value="mm">Millimetres (mm)</option>
+                </optgroup>
+                <optgroup label="Volume">
+                  <option value="ft3">Cubic feet (ft³)</option>
+                  <option value="yd3" selected>Cubic yards (yd³)</option>
+                  <option value="m3">Cubic metres (m³)</option>
+                </optgroup>
+                <optgroup label="Weight">
+                  <option value="lb">Pounds (lb)</option>
+                  <option value="kg">Kilograms (kg)</option>
+                </optgroup>
+              </select>
+            </div>
+          </div>
+          <p class="uc-result" id="uc-result" aria-live="polite">27 ft³ = 1 yd³</p>
+          <div class="uc-chips">
+            <button type="button" class="preset-chip" data-value="27" data-from="ft3" data-to="yd3">27 ft³ = 1 yd³</button>
+            <button type="button" class="preset-chip" data-value="1" data-from="yd3" data-to="m3">1 yd³ = 0.765 m³</button>
+            <button type="button" class="preset-chip" data-value="10" data-from="ft" data-to="m">10 ft = 3.048 m</button>
+          </div>
+        

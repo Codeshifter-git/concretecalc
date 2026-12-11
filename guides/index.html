@@ -1,54 +1,31 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f3f1ea">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f0a500'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' text-anchor='middle' fill='%23232e36'%3Ecc%3C/text%3E%3C/svg%3E">
-    <meta name="description" content="Short concrete guides in plain language: cubic feet in a yard, curing time, bags per yard, weight, mix ratio, cost, and slab thickness.">
-    <title>Concrete Guides – Yards, Bags, Curing &amp; Cost | concretecalc.</title>
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="en_US">
-    <link rel="canonical" href="https://codeshifter-git.github.io/concretecalc/guides/">
-    <meta property="og:title" content="Concrete Guides – Yards, Bags, Curing &amp; Cost | concretecalc.">
-    <meta property="og:description" content="Short concrete guides in plain language: cubic feet in a yard, curing time, bags per yard, weight, mix ratio, cost, and slab thickness.">
-<script>
-      /* Loading skeleton: this timer lives in <head> (before any stylesheet) so a slow connection can't delay it. */
-      (function () {
-        var root = document.documentElement;
-        var done = false;
-        setTimeout(function () { if (!done && document.readyState !== "complete") root.classList.add("is-loading"); }, 400);
-        function hide() {
-          if (done) return;
-          done = true;
-          root.classList.remove("is-loading");
-          setTimeout(function () { root.classList.add("is-ready"); }, 400);
-        }
-        window.addEventListener("load", hide);
-        setTimeout(hide, 2500);
-      })();
-    </script>
-    <link rel="preload" href="../fonts/bitter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="../fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-      /* Loading skeleton — inline so it paints before the stylesheet arrives.
-         Shown by the <head> script adding .is-loading to <html>; hidden by default. */
-      .page-skeleton { position: fixed; inset: 0; z-index: 60; background: #f3f1ea; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s; }
-      html.is-loading .page-skeleton { opacity: 1; visibility: visible; transition: opacity .15s ease; }
-      html.is-ready .page-skeleton { display: none; }
-      .sk-inner { max-width: 1050px; margin: 0 auto; padding: 26px 7% 0; }
-      .sk-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 52px; }
-      .sk-mark { width: 30px; height: 30px; border-radius: 9px 9px 9px 3px; background: #f0a500; color: #232e36; display: grid; place-items: center; font: 600 12px monospace; }
-      .sk-bar { position: relative; height: 16px; max-width: 520px; margin: 0 0 14px; border-radius: 4px; background: #e6e4d8; overflow: hidden; }
-      .sk-bar--title { height: 34px; max-width: 420px; }
-      .sk-bar--short { max-width: 300px; }
-      .sk-bar::after, .sk-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #fffdf8 50%, transparent); transform: translateX(-100%); animation: sk-shimmer 1.4s infinite; }
-      .sk-card { position: relative; height: 220px; margin-top: 34px; border-radius: 10px; background: #e6e4d8; overflow: hidden; }
-      @keyframes sk-shimmer { to { transform: translateX(100%); } }
-      @media (prefers-reduced-motion: reduce) { .sk-bar::after, .sk-card::after { animation: none; } }
-    </style>
-    <link rel="stylesheet" href="../styles.css?v=1">
-    <script type="application/ld+json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111111'/%3E%3Ctext x='14' y='21' font-family='monospace' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3Ecc%3C/text%3E%3Ccircle cx='25' cy='21' r='2.4' fill='%233b00c9'/%3E%3C/svg%3E">
+<meta name="description" content="Short concrete guides with real numbers: bags per yard, cost, slab thickness, curing time, mix ratios, and weight.">
+<title>Concrete Guides – Bags, Cost, Curing | concretecalc.</title>
+<link rel="canonical" href="https://codeshifter-git.github.io/concretecalc/guides/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="concretecalc.">
+<meta property="og:title" content="Concrete Guides – Bags, Cost, Curing | concretecalc.">
+<meta property="og:description" content="Short concrete guides with real numbers: bags per yard, cost, slab thickness, curing time, mix ratios, and weight.">
+<meta property="og:url" content="https://codeshifter-git.github.io/concretecalc/guides/">
+<meta property="og:image" content="https://codeshifter-git.github.io/concretecalc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Concrete Guides – Bags, Cost, Curing | concretecalc.">
+<meta name="twitter:description" content="Short concrete guides with real numbers: bags per yard, cost, slab thickness, curing time, mix ratios, and weight.">
+<meta name="twitter:image" content="https://codeshifter-git.github.io/concretecalc/og.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preload" href="../fonts/geist-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/geist-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=3">
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -67,107 +44,175 @@
     }
   ]
 }
-    </script>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": "Concrete Guides",
-  "description": "Short concrete guides in plain language: cubic feet in a yard, curing time, bags per yard, weight, mix ratio, cost, and slab thickness.",
-  "inLanguage": "en"
-}
-    </script>
-  </head>
-  <body class="tool-page">
-    <div class="page-skeleton" id="page-skeleton" aria-hidden="true">
-      <div class="sk-inner">
-        <div class="sk-brand"><span class="sk-mark">cc</span></div>
-        <div class="sk-bar sk-bar--title"></div>
-        <div class="sk-bar sk-bar--title sk-bar--short"></div>
-        <div class="sk-bar"></div>
-        <div class="sk-bar sk-bar--short"></div>
-        <div class="sk-card"></div>
-      </div>
-    </div>
-    <header class="site-header">
-      <a class="brand" href="../" aria-label="ConcreteCalc home">
-        <span class="brand-mark" aria-hidden="true">cc</span>
-        <span>concretecalc<span class="brand-period">.</span></span>
+</script>
+<script src="../site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="../" aria-label="concretecalc. home">
+    <span class="brand-mark" aria-hidden="true">cc</span>
+    <span>concretecalc<span class="brand-period">.</span></span>
+  </a>
+  <nav class="top-nav" aria-label="Main navigation">
+    <a href="../#calculator">Calculator</a>
+    <a href="../slab/">Slab</a>
+    <a href="../cubic-yard/">Cubic yard</a>
+    <a href="../guides/">Guides</a>
+    <a href="../about/">About</a>
+  </nav>
+  <a class="header-cta" href="../#calculator">Open calculator <span class="arrow" aria-hidden="true">↗</span></a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span aria-hidden="true"></span></button>
+</header>
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="../#calculator">Calculator</a>
+  <a href="../slab/">Slab calculator</a>
+  <a href="../cubic-yard/">Cubic yard calculator</a>
+  <a href="../guides/">Guides</a>
+  <a href="../about/">About</a>
+  <a class="mobile-cta" href="../#calculator">Open calculator</a>
+</nav>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <div class="rings"><svg viewBox="0 0 980 980" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="490" cy="490" r="150" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="250" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="350" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="460" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="140" r="7" fill="#3b00c9"/><circle cx="840" cy="490" r="7" fill="#3b00c9"/><circle cx="243" cy="737" r="5" fill="#9d8cff"/></svg></div>
+    <h1>Concrete guides<span class="accent">.</span></h1>
+    <p class="direct-answer">When you are not sure how many bags to buy, how thick to pour, or when you can drive on it, start here. <strong>Seven short guides with real numbers, no jargon.</strong></p>
+    <p class="freshness">Updated: December 11, 2026</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:24px">
+  <div class="container">
+    <div class="editorial-list">
+      <a class="editorial-row" href="../guides/bags/" data-reveal>
+        <span class="editorial-num">01</span>
+        <span class="editorial-main">
+          <h2>How many bags of concrete do I need?</h2>
+          <span class="editorial-desc"><p>45 eighty-pound bags fill one cubic yard. Count bags from your volume, with worked examples for slabs and post holes.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
-      <nav class="top-nav" aria-label="Main navigation">
-        <a href="../">Calculator</a>
-        <a href="../slab/">Slab</a>
-        <a href="../cubic-yard/">Cubic yard</a>
-        <a href="./">Guides</a>
+      <a class="editorial-row" href="../guides/cost/" data-reveal>
+        <span class="editorial-num">02</span>
+        <span class="editorial-main">
+          <h2>Concrete cost: how much per cubic yard?</h2>
+          <span class="editorial-desc"><p>Ready-mix usually runs in the low hundreds of dollars per cubic yard before delivery, plus short-load fees on small orders.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="../guides/cubic-feet-in-a-yard/" data-reveal>
+        <span class="editorial-num">03</span>
+        <span class="editorial-main">
+          <h2>How many cubic feet in a cubic yard?</h2>
+          <span class="editorial-desc"><p>One cubic yard is 27 cubic feet, and how much ground that covers shrinks as the pour gets thicker. Coverage table inside.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="../guides/curing-time/" data-reveal>
+        <span class="editorial-num">04</span>
+        <span class="editorial-main">
+          <h2>How long does concrete take to cure?</h2>
+          <span class="editorial-desc"><p>Walk on it after 24 to 48 hours, drive on it after about 7 days, full strength at 28 days. The full timeline in plain words.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="../guides/mix-ratio/" data-reveal>
+        <span class="editorial-num">05</span>
+        <span class="editorial-main">
+          <h2>Concrete mix ratio: 1:2:3 explained</h2>
+          <span class="editorial-desc"><p>One part cement, two parts sand, three parts aggregate, and when a richer 1:1.5:3 or leaner 1:3:6 mix makes sense.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="../guides/thickness/" data-reveal>
+        <span class="editorial-num">06</span>
+        <span class="editorial-main">
+          <h2>How thick should a concrete slab be?</h2>
+          <span class="editorial-desc"><p>4 inches for patios and walkways, 5 to 6 inches for driveways, 6 inches or more for heavy loads, and what that does to yardage.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="../guides/weight/" data-reveal>
+        <span class="editorial-num">07</span>
+        <span class="editorial-main">
+          <h2>How much does a yard of concrete weigh?</h2>
+          <span class="editorial-desc"><p>About 4,050 pounds, just over 2 tons, at standard density. Reinforced and lightweight concrete weighed too.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <!-- Ad slot placeholder - reserved for future AdSense, hidden until real ads. -->
+    <div class="ad-slot" aria-hidden="true"><span>Advertisement</span></div>
+    <div style="margin-top:64px"><div class="overview-card" data-reveal>
+      <div class="ov-label">Overview</div>
+      <p>Every guide answers one question with worked numbers: how many bags fill a yard, what a yard costs, how thick a slab should be, how long curing really takes, what a 1:2:3 mix means, and how much a yard weighs. Read the one you need, then run your size through the calculator.</p>
+    </div></div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container cta-inner" data-reveal>
+    <h2>Measure twice. <span class="accent">Pour once.</span></h2>
+    <a class="btn btn-black" href="../#calculator">Open the calculator <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../" aria-label="concretecalc. home">
+          <span class="brand-mark" aria-hidden="true">cc</span>
+          <span>concretecalc<span class="brand-period">.</span></span>
+        </a>
+        <p class="footer-blurb">Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost, with waste allowance and job totals.</p>
+      </div>
+      <nav class="footer-col" aria-label="Calculators">
+        <div class="footer-heading">Calculators</div>
+        <ul>
+          <li><a href="../slab/">Concrete Slab Calculator</a></li>
+          <li><a href="../footing/">Concrete Footing Calculator</a></li>
+          <li><a href="../sonotube/">Sonotube Concrete Calculator</a></li>
+          <li><a href="../stairs/">Concrete Stairs Calculator</a></li>
+          <li><a href="../wall/">Concrete Wall Calculator</a></li>
+          <li><a href="../curb/">Concrete Curb Calculator</a></li>
+          <li><a href="../column/">Concrete Column Calculator</a></li>
+          <li><a href="../cubic-yard/">Cubic Yard Calculator</a></li>
+        </ul>
       </nav>
-      <a class="header-cta" href="../#calculator">Calculate now <span aria-hidden="true">↗</span></a>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Guides</p>
-          <h1>Concrete Guides.</h1>
-          <p class="hero-description">Seven short guides that answer the questions people ask before they pour: how much a yard is, how many bags it takes, how long it cures, and what it costs. Every number is worked out by hand and checked against the calculator.</p>
-        </div>
-      </section>
-
-      <section class="tools-section" style="padding-top: 16px;">
-        <div class="tool-grid">
-          <a class="tool-card" href="cubic-feet-in-a-yard/"><span class="tool-icon" aria-hidden="true">▣</span><span class="tool-text"><span class="tool-title">Cubic feet in a yard</span><span class="tool-desc">One yard is 27 cubic feet — and how much area it covers at 4, 6, and 8 inches thick.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="curing-time/"><span class="tool-icon" aria-hidden="true">◷</span><span class="tool-text"><span class="tool-title">Curing time</span><span class="tool-desc">Walk in 24–48 hours, drive in 7 days, full strength in 28 — and how to cure it right.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="bags/"><span class="tool-icon" aria-hidden="true">▤</span><span class="tool-text"><span class="tool-title">How many bags?</span><span class="tool-desc">45 eighty-pound bags fill one yard. Worked examples for slabs, footings, and post holes.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="weight/"><span class="tool-icon" aria-hidden="true">⚖</span><span class="tool-text"><span class="tool-title">How much does it weigh?</span><span class="tool-desc">One yard is about 4,050 lb — just over 2 tons. Standard, reinforced, and lightweight compared.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="mix-ratio/"><span class="tool-icon" aria-hidden="true">∷</span><span class="tool-text"><span class="tool-title">Mix ratio</span><span class="tool-desc">1:2:3 for most jobs — when to go richer for strength or leaner for footings.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="cost/"><span class="tool-icon" aria-hidden="true">$</span><span class="tool-text"><span class="tool-title">Concrete cost</span><span class="tool-desc">Price per yard, short-load fees, and how to get a quote from a local plant.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="thickness/"><span class="tool-icon" aria-hidden="true">▬</span><span class="tool-text"><span class="tool-title">Slab thickness</span><span class="tool-desc">4 inches for patios, 5–6 for driveways, 6+ for heavy loads — and how thickness changes the yardage.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-
-      <section class="tools-section">
-        <div class="quick-title"><span class="eyebrow">Calculators</span><h2>Do the math instead.</h2></div>
-        <p class="table-intro">Every guide links to the calculator that does the work — or start from the main one.</p>
-        <div class="tool-grid">
-          <a class="tool-card" href="../"><span class="tool-icon" aria-hidden="true">▦</span><span class="tool-text"><span class="tool-title">Concrete calculator</span><span class="tool-desc">All 8 shapes, waste allowance, bags, weight, cost, and job totals.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="../slab/"><span class="tool-icon" aria-hidden="true">▦</span><span class="tool-text"><span class="tool-title">Slab calculator</span><span class="tool-desc">Patios, driveways, garage floors — length, width, thickness.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="../cubic-yard/"><span class="tool-icon" aria-hidden="true">▣</span><span class="tool-text"><span class="tool-title">Cubic yard calculator</span><span class="tool-desc">Length, width, depth to cubic yards, feet, and meters.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <a class="brand footer-brand" href="../"><span class="brand-mark" aria-hidden="true">cc</span><span>concretecalc<span class="brand-period">.</span></span></a>
-      <p>Concrete calculator — yards, bags, weight, and cost. A product of Hastle.</p>
-      <span>© <span id="current-year"></span> concretecalc</span>
-    </footer>
-    <script>document.querySelector("#current-year").textContent = new Date().getFullYear();</script>
-    <button class="back-to-top" type="button" id="back-to-top" aria-label="Back to top"><span aria-hidden="true">↑</span></button>
-    <script>
-    // Back to top (2026-11-25): fixed button, appears after 500 px of scroll.
-    (function () {
-      var btn = document.getElementById('back-to-top');
-      var footer = document.querySelector('.site-footer');
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var ticking = false;
-      function update() {
-        ticking = false;
-        var y = window.scrollY || window.pageYOffset;
-        btn.classList.toggle('is-visible', y > 500);
-        if (footer) {
-          var lift = Math.max(16, window.innerHeight - footer.getBoundingClientRect().top + 16);
-          btn.style.bottom = lift + 'px';
-        }
-      }
-      function onScroll() {
-        if (!ticking) { ticking = true; requestAnimationFrame(update); }
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll);
-      btn.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-      });
-      update();
-    })();
-    </script>
-  </body>
+      <nav class="footer-col" aria-label="Guides">
+        <div class="footer-heading">Guides</div>
+        <ul>
+          <li><a href="../guides/bags/">How many bags of concrete do I need?</a></li>
+          <li><a href="../guides/cost/">Concrete cost: how much per cubic yard?</a></li>
+          <li><a href="../guides/cubic-feet-in-a-yard/">How many cubic feet in a cubic yard?</a></li>
+          <li><a href="../guides/curing-time/">How long does concrete take to cure?</a></li>
+          <li><a href="../guides/mix-ratio/">Concrete mix ratio: 1:2:3 explained</a></li>
+          <li><a href="../guides/thickness/">How thick should a concrete slab be?</a></li>
+          <li><a href="../guides/weight/">How much does a yard of concrete weigh?</a></li>
+          <li><a href="../guides/">All guides</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Company">
+        <div class="footer-heading">Company</div>
+        <ul>
+          <li><a href="../about/">About</a></li>
+          <li><a href="../contact/">Contact</a></li>
+          <li><a href="../privacy/">Privacy</a></li>
+          <li><a href="../terms/">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <a href="../privacy/">Privacy policy</a>
+        <a href="../terms/">Terms of use</a>
+      </div>
+      <span>© <span id="current-year">2026</span> concretecalc. A product of Hastle.</span>
+    </div>
+  </div>
+</footer>
+<button class="back-to-top" type="button" id="back-to-top" aria-label="Back to top"><span aria-hidden="true">↑</span></button>
+</body>
 </html>

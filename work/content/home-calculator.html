@@ -1,0 +1,366 @@
+<div class="calc-toolbar">
+              <span class="live-indicator"><span></span> Ready — type your size</span>
+              <button class="reset-button" type="button" id="reset-button">Start over <span aria-hidden="true">↺</span></button>
+            </div>
+            <form id="concrete-form" novalidate>
+              <span class="target-label" id="shape-label">What are you pouring?</span>
+              <div class="shape-tabs" role="group" aria-labelledby="shape-label" id="shape-tabs">
+                <button type="button" class="shape-tab" aria-pressed="true" data-shape="slab">Slab</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="footing">Footing</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="column">Column</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="wall">Wall</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="stairs">Stairs</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="curb">Curb &amp; gutter</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="pad">Circular pad</button>
+                <button type="button" class="shape-tab" aria-pressed="false" data-shape="mono">Monolithic slab</button>
+              </div>
+
+              <!-- Slab -->
+              <div class="shape-fields is-active" id="fields-slab">
+                <div class="input-grid">
+                  <div class="field" id="slab-length-field">
+                    <label for="slab-length">Length</label>
+                    <div class="input-with-unit">
+                      <input id="slab-length" type="number" min="0" step="any" value="10" inputmode="decimal">
+                      <select id="slab-length-unit" aria-label="Length unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="slab-width-field">
+                    <label for="slab-width">Width</label>
+                    <div class="input-with-unit">
+                      <input id="slab-width" type="number" min="0" step="any" value="10" inputmode="decimal">
+                      <select id="slab-width-unit" aria-label="Width unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="slab-thickness-field">
+                    <label for="slab-thickness">Thickness</label>
+                    <div class="input-with-unit">
+                      <input id="slab-thickness" type="number" min="0" step="any" value="4" inputmode="decimal">
+                      <select id="slab-thickness-unit" aria-label="Thickness unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Footing -->
+              <div class="shape-fields" id="fields-footing">
+                <div class="input-grid">
+                  <div class="field" id="footing-length-field">
+                    <label for="footing-length">Total length (all legs added)</label>
+                    <div class="input-with-unit">
+                      <input id="footing-length" type="number" min="0" step="any" value="40" inputmode="decimal">
+                      <select id="footing-length-unit" aria-label="Length unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="footing-width-field">
+                    <label for="footing-width">Width</label>
+                    <div class="input-with-unit">
+                      <input id="footing-width" type="number" min="0" step="any" value="18" inputmode="decimal">
+                      <select id="footing-width-unit" aria-label="Width unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="footing-depth-field">
+                    <label for="footing-depth">Depth</label>
+                    <div class="input-with-unit">
+                      <input id="footing-depth" type="number" min="0" step="any" value="12" inputmode="decimal">
+                      <select id="footing-depth-unit" aria-label="Depth unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Column -->
+              <div class="shape-fields" id="fields-column">
+                <div class="density-segmented" role="group" aria-label="Column shape" id="column-shape-tabs" style="margin-bottom: 14px;">
+                  <button type="button" aria-pressed="true" data-colshape="rect">Square</button>
+                  <button type="button" aria-pressed="false" data-colshape="round">Round</button>
+                </div>
+                <div class="input-grid" id="column-rect-fields">
+                  <div class="field" id="column-width-field">
+                    <label for="column-width">Width</label>
+                    <div class="input-with-unit">
+                      <input id="column-width" type="number" min="0" step="any" value="1" inputmode="decimal">
+                      <select id="column-width-unit" aria-label="Width unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="column-depth-field">
+                    <label for="column-depth">Depth</label>
+                    <div class="input-with-unit">
+                      <input id="column-depth" type="number" min="0" step="any" value="1" inputmode="decimal">
+                      <select id="column-depth-unit" aria-label="Depth unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="column-height-field">
+                    <label for="column-height">Height</label>
+                    <div class="input-with-unit">
+                      <input id="column-height" type="number" min="0" step="any" value="10" inputmode="decimal">
+                      <select id="column-height-unit" aria-label="Height unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                </div>
+                <div class="input-grid" id="column-round-fields" hidden>
+                  <div class="field" id="column-diameter-field">
+                    <label for="column-diameter">Diameter</label>
+                    <div class="input-with-unit">
+                      <input id="column-diameter" type="number" min="0" step="any" value="12" inputmode="decimal">
+                      <select id="column-diameter-unit" aria-label="Diameter unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="column-round-height-field">
+                    <label for="column-round-height">Height</label>
+                    <div class="input-with-unit">
+                      <input id="column-round-height" type="number" min="0" step="any" value="10" inputmode="decimal">
+                      <select id="column-round-height-unit" aria-label="Height unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="column-qty-field">
+                    <label for="column-qty">How many?</label>
+                    <div class="input-with-unit">
+                      <input id="column-qty" type="number" min="0" step="1" value="1" inputmode="numeric">
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Wall -->
+              <div class="shape-fields" id="fields-wall">
+                <div class="input-grid">
+                  <div class="field" id="wall-length-field">
+                    <label for="wall-length">Length</label>
+                    <div class="input-with-unit">
+                      <input id="wall-length" type="number" min="0" step="any" value="20" inputmode="decimal">
+                      <select id="wall-length-unit" aria-label="Length unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="wall-height-field">
+                    <label for="wall-height">Height</label>
+                    <div class="input-with-unit">
+                      <input id="wall-height" type="number" min="0" step="any" value="8" inputmode="decimal">
+                      <select id="wall-height-unit" aria-label="Height unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="wall-thickness-field">
+                    <label for="wall-thickness">Thickness</label>
+                    <div class="input-with-unit">
+                      <input id="wall-thickness" type="number" min="0" step="any" value="8" inputmode="decimal">
+                      <select id="wall-thickness-unit" aria-label="Thickness unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="wall-openings-field">
+                    <label for="wall-openings">Openings (doors + windows, sq ft)</label>
+                    <div class="input-with-unit">
+                      <input id="wall-openings" type="number" min="0" step="any" value="21" inputmode="decimal">
+                      <select id="wall-openings-unit" aria-label="Openings unit"><option value="ft2" selected>sq ft</option><option value="m2">m²</option></select>
+                    </div>
+                    <small class="field-hint">A 3 × 7 ft door is 21 sq ft. Leave 0 for a solid wall.</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Stairs -->
+              <div class="shape-fields" id="fields-stairs">
+                <div class="input-grid">
+                  <div class="field" id="stairs-width-field">
+                    <label for="stairs-width">Width</label>
+                    <div class="input-with-unit">
+                      <input id="stairs-width" type="number" min="0" step="any" value="4" inputmode="decimal">
+                      <select id="stairs-width-unit" aria-label="Width unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="stairs-tread-field">
+                    <label for="stairs-tread">Tread (step depth)</label>
+                    <div class="input-with-unit">
+                      <input id="stairs-tread" type="number" min="0" step="any" value="11" inputmode="decimal">
+                      <select id="stairs-tread-unit" aria-label="Tread unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="stairs-riser-field">
+                    <label for="stairs-riser">Riser (step height)</label>
+                    <div class="input-with-unit">
+                      <input id="stairs-riser" type="number" min="0" step="any" value="7" inputmode="decimal">
+                      <select id="stairs-riser-unit" aria-label="Riser unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="stairs-steps-field">
+                    <label for="stairs-steps">Number of steps</label>
+                    <div class="input-with-unit">
+                      <input id="stairs-steps" type="number" min="0" step="1" value="5" inputmode="numeric">
+                    </div>
+                  </div>
+                </div>
+                <small class="field-hint">Counted as solid concrete down to grade: the bottom step is one riser tall, the next two, and so on.</small>
+              </div>
+
+              <!-- Curb & gutter -->
+              <div class="shape-fields" id="fields-curb">
+                <div class="input-grid">
+                  <div class="field" id="curb-length-field">
+                    <label for="curb-length">Run length</label>
+                    <div class="input-with-unit">
+                      <input id="curb-length" type="number" min="0" step="any" value="100" inputmode="decimal">
+                      <select id="curb-length-unit" aria-label="Length unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="curb-width-field">
+                    <label for="curb-width">Curb width</label>
+                    <div class="input-with-unit">
+                      <input id="curb-width" type="number" min="0" step="any" value="6" inputmode="decimal">
+                      <select id="curb-width-unit" aria-label="Curb width unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="curb-height-field">
+                    <label for="curb-height">Curb height</label>
+                    <div class="input-with-unit">
+                      <input id="curb-height" type="number" min="0" step="any" value="6" inputmode="decimal">
+                      <select id="curb-height-unit" aria-label="Curb height unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="gutter-width-field">
+                    <label for="gutter-width">Gutter width</label>
+                    <div class="input-with-unit">
+                      <input id="gutter-width" type="number" min="0" step="any" value="18" inputmode="decimal">
+                      <select id="gutter-width-unit" aria-label="Gutter width unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="gutter-thickness-field">
+                    <label for="gutter-thickness">Gutter (flag) thickness</label>
+                    <div class="input-with-unit">
+                      <input id="gutter-thickness" type="number" min="0" step="any" value="6" inputmode="decimal">
+                      <select id="gutter-thickness-unit" aria-label="Gutter thickness unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Circular pad -->
+              <div class="shape-fields" id="fields-pad">
+                <div class="input-grid">
+                  <div class="field" id="pad-diameter-field">
+                    <label for="pad-diameter">Diameter</label>
+                    <div class="input-with-unit">
+                      <input id="pad-diameter" type="number" min="0" step="any" value="10" inputmode="decimal">
+                      <select id="pad-diameter-unit" aria-label="Diameter unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="pad-thickness-field">
+                    <label for="pad-thickness">Thickness</label>
+                    <div class="input-with-unit">
+                      <input id="pad-thickness" type="number" min="0" step="any" value="4" inputmode="decimal">
+                      <select id="pad-thickness-unit" aria-label="Thickness unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Monolithic slab -->
+              <div class="shape-fields" id="fields-mono">
+                <div class="input-grid">
+                  <div class="field" id="mono-length-field">
+                    <label for="mono-length">Length</label>
+                    <div class="input-with-unit">
+                      <input id="mono-length" type="number" min="0" step="any" value="20" inputmode="decimal">
+                      <select id="mono-length-unit" aria-label="Length unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="mono-width-field">
+                    <label for="mono-width">Width</label>
+                    <div class="input-with-unit">
+                      <input id="mono-width" type="number" min="0" step="any" value="20" inputmode="decimal">
+                      <select id="mono-width-unit" aria-label="Width unit"><option value="ft" selected>ft</option><option value="in">in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="mono-thickness-field">
+                    <label for="mono-thickness">Slab thickness</label>
+                    <div class="input-with-unit">
+                      <input id="mono-thickness" type="number" min="0" step="any" value="4" inputmode="decimal">
+                      <select id="mono-thickness-unit" aria-label="Thickness unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="mono-edge-width-field">
+                    <label for="mono-edge-width">Edge (footing) width</label>
+                    <div class="input-with-unit">
+                      <input id="mono-edge-width" type="number" min="0" step="any" value="12" inputmode="decimal">
+                      <select id="mono-edge-width-unit" aria-label="Edge width unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                  <div class="field" id="mono-edge-depth-field">
+                    <label for="mono-edge-depth">Edge (footing) depth</label>
+                    <div class="input-with-unit">
+                      <input id="mono-edge-depth" type="number" min="0" step="any" value="12" inputmode="decimal">
+                      <select id="mono-edge-depth-unit" aria-label="Edge depth unit"><option value="ft">ft</option><option value="in" selected>in</option><option value="yd">yd</option><option value="m">m</option><option value="cm">cm</option><option value="mm">mm</option></select>
+                    </div>
+                  </div>
+                </div>
+                <small class="field-hint">The slab plus a thickened edge around the whole perimeter — one pour for sheds and garages. Corners overlap a little, which adds a small safety margin.</small>
+              </div>
+
+              <div class="calc-options">
+                <div class="field">
+                  <label for="waste-slider">Waste allowance: <span class="waste-value" id="waste-value">10%</span></label>
+                  <div class="waste-row">
+                    <input type="range" id="waste-slider" min="0" max="15" step="1" value="10" aria-label="Waste allowance in percent">
+                  </div>
+                  <small class="field-hint">5–10% for clean pours, 10–15% for rough ground.</small>
+                </div>
+                <div class="field">
+                  <label id="density-label">Concrete density</label>
+                  <div class="density-segmented" role="group" aria-labelledby="density-label" id="density-segmented">
+                    <button type="button" aria-pressed="true" data-density="150">Standard · 150</button>
+                    <button type="button" aria-pressed="false" data-density="156">Reinforced · 156</button>
+                    <button type="button" aria-pressed="false" data-density="110">Lightweight · 110</button>
+                  </div>
+                  <small class="field-hint">Pounds per cubic foot. Only changes the weight.</small>
+                </div>
+              </div>
+
+              <div class="cost-grid">
+                <div class="field" id="price-yard-field">
+                  <label for="price-yard">Price per cubic yard (optional)</label>
+                  <div class="input-with-unit">
+                    <input id="price-yard" type="number" min="0" step="any" placeholder="e.g. 180" inputmode="decimal">
+                    <select aria-label="Currency"><option>$</option></select>
+                  </div>
+                </div>
+                <div class="field" id="price-bag-field">
+                  <label for="price-bag">Price per 80 lb bag (optional)</label>
+                  <div class="input-with-unit">
+                    <input id="price-bag" type="number" min="0" step="any" placeholder="e.g. 5.50" inputmode="decimal">
+                    <select aria-label="Currency"><option>$</option></select>
+                  </div>
+                </div>
+              </div>
+
+              <p class="form-error" id="form-error" role="alert" hidden></p>
+              <button class="calculate-button" type="submit">Calculate concrete <span aria-hidden="true">↗</span></button>
+              <p class="live-hint">No need to press the button: the result updates as you type.</p>
+            </form>
+
+            <div class="result-panel" id="result-panel" aria-live="polite" aria-atomic="true">
+              <div class="result-topline"><span>TO ORDER</span><span class="result-check" aria-hidden="true">✓</span></div>
+              <div class="result-value" id="result-value">1.36 yd³</div>
+              <p class="result-context" id="result-context">A 10 ft × 10 ft slab, 4 in thick, needs 1.23 cubic yards — order 1.36 with 10% waste.</p>
+              <p class="result-also" id="result-also">That is also: 36.67 ft³ · 1.04 m³</p>
+              <div class="result-rows" id="result-rows">
+                <div class="result-row"><span>Net volume</span><span id="row-net">1.23 yd³</span></div>
+                <div class="result-row"><span>Waste (10%)</span><span id="row-waste">0.12 yd³</span></div>
+                <div class="result-row"><span>Weight</span><span id="row-weight">5,500 lb</span></div>
+                <div class="result-row"><span>40 lb bags</span><span id="row-bags-40">123 bags</span></div>
+                <div class="result-row"><span>50 lb bags</span><span id="row-bags-50">98 bags</span></div>
+                <div class="result-row"><span>60 lb bags</span><span id="row-bags-60">82 bags</span></div>
+                <div class="result-row"><span>80 lb bags</span><span id="row-bags-80">62 bags</span></div>
+                <div class="result-row" id="row-cost-yard-wrap" hidden><span>Ready-mix cost</span><span id="row-cost-yard">—</span></div>
+                <div class="result-row" id="row-cost-bag-wrap" hidden><span>Bag cost (80 lb)</span><span id="row-cost-bag">—</span></div>
+              </div>
+              <div class="result-meta"><span id="result-formula">10 ft × 10 ft × 4 in = 33.33 ft³ = 1.23 yd³</span><div class="result-actions"><button type="button" id="copy-button">Copy result <span aria-hidden="true">⧉</span></button><button type="button" id="add-pour-button">Add to job <span aria-hidden="true">+</span></button></div></div>
+            </div>
+
+            <div class="pour-list" id="pour-list" hidden>
+              <p class="table-intro" style="margin: 0;">Your job — every pour added up into one order:</p>
+              <div id="pour-rows"></div>
+              <div class="pour-total" id="pour-total">
+                <div class="pour-total-label">Job total to order</div>
+                <div class="pour-total-value" id="pour-total-value">—</div>
+                <p id="pour-total-context">—</p>
+              </div>
+            </div>
+            <noscript><p class="form-error">This page needs JavaScript to calculate. An example: a 10 ft × 10 ft slab, 4 inches thick, needs 1.23 cubic yards.</p></noscript>

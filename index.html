@@ -1,76 +1,52 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f3f1ea">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f0a500'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' text-anchor='middle' fill='%23232e36'%3Ecc%3C/text%3E%3C/svg%3E">
-    <meta name="description" content="Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost — with waste allowance and job totals.">
-    <title>Concrete Calculator – Yards, Bags &amp; Cost | concretecalc.</title>
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="en_US">
-    <link rel="canonical" href="https://codeshifter-git.github.io/concretecalc/">
-    <meta property="og:title" content="Concrete Calculator – Yards, Bags &amp; Cost | concretecalc.">
-    <meta property="og:description" content="Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost — with waste allowance and job totals.">
-<script>
-      /* Loading skeleton: this timer lives in <head> (before any stylesheet) so a slow connection can't delay it. */
-      (function () {
-        var root = document.documentElement;
-        var done = false;
-        setTimeout(function () { if (!done && document.readyState !== "complete") root.classList.add("is-loading"); }, 400);
-        function hide() {
-          if (done) return;
-          done = true;
-          root.classList.remove("is-loading");
-          setTimeout(function () { root.classList.add("is-ready"); }, 400);
-        }
-        window.addEventListener("load", hide);
-        setTimeout(hide, 2500);
-      })();
-    </script>
-    <link rel="preload" href="fonts/bitter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-      /* Loading skeleton — inline so it paints before the stylesheet arrives.
-         Shown by the <head> script adding .is-loading to <html>; hidden by default. */
-      .page-skeleton { position: fixed; inset: 0; z-index: 60; background: #f3f1ea; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s; }
-      html.is-loading .page-skeleton { opacity: 1; visibility: visible; transition: opacity .15s ease; }
-      html.is-ready .page-skeleton { display: none; }
-      .sk-inner { max-width: 1050px; margin: 0 auto; padding: 26px 7% 0; }
-      .sk-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 52px; }
-      .sk-mark { width: 30px; height: 30px; border-radius: 9px 9px 9px 3px; background: #f0a500; color: #232e36; display: grid; place-items: center; font: 600 12px monospace; }
-      .sk-bar { position: relative; height: 16px; max-width: 520px; margin: 0 0 14px; border-radius: 4px; background: #e6e4d8; overflow: hidden; }
-      .sk-bar--title { height: 34px; max-width: 420px; }
-      .sk-bar--short { max-width: 300px; }
-      .sk-bar::after, .sk-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent, #fffdf8 50%, transparent); transform: translateX(-100%); animation: sk-shimmer 1.4s infinite; }
-      .sk-card { position: relative; height: 220px; margin-top: 34px; border-radius: 10px; background: #e6e4d8; overflow: hidden; }
-      @keyframes sk-shimmer { to { transform: translateX(100%); } }
-      @media (prefers-reduced-motion: reduce) { .sk-bar::after, .sk-card::after { animation: none; } }
-    </style>
-    <link rel="stylesheet" href="styles.css?v=1">
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Concrete Calculator",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Any",
-        "inLanguage": "en",
-        "description": "Free concrete calculator for slabs, footings, columns, walls, stairs, curbs, pads, and monolithic slabs. Cubic yards, bags, weight, and cost."
-      }
-    </script>
-    <script src="app.js" defer></script>
-    <script type="application/ld+json">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111111'/%3E%3Ctext x='14' y='21' font-family='monospace' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3Ecc%3C/text%3E%3Ccircle cx='25' cy='21' r='2.4' fill='%233b00c9'/%3E%3C/svg%3E">
+<meta name="description" content="Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost — with waste allowance and job totals.">
+<title>Concrete Calculator – Yards, Bags &amp; Cost | concretecalc.</title>
+<link rel="canonical" href="https://codeshifter-git.github.io/concretecalc/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="concretecalc.">
+<meta property="og:title" content="Concrete Calculator – Yards, Bags &amp; Cost | concretecalc.">
+<meta property="og:description" content="Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost — with waste allowance and job totals.">
+<meta property="og:url" content="https://codeshifter-git.github.io/concretecalc/">
+<meta property="og:image" content="https://codeshifter-git.github.io/concretecalc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Concrete Calculator – Yards, Bags &amp; Cost | concretecalc.">
+<meta name="twitter:description" content="Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost — with waste allowance and job totals.">
+<meta name="twitter:image" content="https://codeshifter-git.github.io/concretecalc/og.png">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preload" href="./fonts/geist-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/geist-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./styles.css?v=3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Concrete Calculator",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "en",
+  "description": "Free concrete calculator for slabs, footings, columns, walls, stairs, curbs, pads, and monolithic slabs. Cubic yards, bags, weight, and cost."
+}
+</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "How do I calculate concrete for a slab?",
+      "name": "How many cubic yards of concrete do I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Multiply length × width × thickness, with every dimension in the same unit first. A 10 foot by 10 foot slab, 4 inches thick, is 10 × 10 × 0.333 = 33.33 cubic feet, or 1.23 cubic yards. The calculator above does the unit math for you."
+        "text": "It depends on your project size. Concrete is ordered by the cubic yard in the US, and one cubic yard is 27 cubic feet. Enter your measurements in the calculator and it returns the volume in cubic yards and cubic meters, with a waste allowance."
       }
     },
     {
@@ -79,14 +55,6 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A 10 foot by 10 foot slab poured 4 inches thick needs about 33.33 cubic feet, which is 1.23 cubic yards. At 6 inches thick it rises to 1.85 cubic yards. Add a 5–10% waste allowance, so in practice you would order around 1.3–1.4 cubic yards for the 4-inch slab."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How many cubic yards of concrete do I need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It depends on your project size. Concrete is ordered by the cubic yard in the US, and one cubic yard is 27 cubic feet. Enter your measurements in the calculator and it returns the volume in cubic yards and cubic meters, with a waste allowance."
       }
     },
     {
@@ -107,6 +75,30 @@
     },
     {
       "@type": "Question",
+      "name": "How much does a yard of concrete cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Delivered ready-mix concrete is typically priced in the low hundreds of dollars per cubic yard before delivery, and prices vary by region. Expect short-load fees on orders under a full truck. Always get a quote from local plants — the cost estimator on this page accepts your price per yard or per bag."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How thick should a concrete slab be?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A 4-inch slab handles patios, walkways, garden sheds, and most residential floors. Step up to 5–6 inches for driveways and any surface that will carry vehicles, and reserve 6 inches or more — usually with reinforcement — for heavy vehicles, RV pads, or shop floors."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should I add a waste percentage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Adding a waste percentage accounts for spillage, uneven subgrades, over-excavation, and concrete left in the chute. Industry practice is 5–10% for clean pours, rising to 10–15% for rough terrain or irregular shapes. This calculator includes a waste slider so the ordered total updates as you change it."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Should I use bagged concrete or ready-mix?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -123,64 +115,16 @@
     },
     {
       "@type": "Question",
-      "name": "How much does a yard of concrete cost?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Delivered ready-mix concrete is typically priced in the low hundreds of dollars per cubic yard before delivery, and prices vary by region. Expect short-load fees on orders under a full truck. Always get a quote from local plants — the cost estimator on this page accepts your price per yard or per bag."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the standard concrete mix ratio?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A standard general-purpose concrete mix ratio is about 1:2:3 (cement : sand : aggregate), which works out to roughly 17% cement, 33% sand, and 50% aggregate by volume. Higher-strength work uses a richer mix, like 1:1.5:3, while lean footings can run 1:3:6."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why should I add a waste percentage?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Adding a waste percentage accounts for spillage, uneven subgrades, over-excavation, and concrete left in the chute. Industry practice is 5–10% for clean pours, rising to 10–15% for rough terrain or irregular shapes. This calculator includes a waste slider so the ordered total updates as you change it."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I calculate concrete for columns, walls, and stairs?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Pick the shape at the top of the calculator: slab, footing, column (round or square), wall, stairs, curb and gutter, circular pad, or monolithic slab. Walls let you subtract door and window openings, and stairs are figured as solid concrete down to grade."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How thick should a concrete slab be?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A 4-inch slab handles patios, walkways, garden sheds, and most residential floors. Step up to 5–6 inches for driveways and any surface that will carry vehicles, and reserve 6 inches or more — usually with reinforcement — for heavy vehicles, RV pads, or shop floors."
-      }
-    },
-    {
-      "@type": "Question",
       "name": "How long does concrete take to cure?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Fresh concrete sets within a few hours and is usually safe to walk on after 24–48 hours. It reaches enough strength for light vehicle traffic after about 7 days, and full design strength after about 28 days. Keep the surface damp during the first week."
       }
-    },
-    {
-      "@type": "Question",
-      "name": "How accurate is this concrete calculator?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The calculator uses exact geometry and standard conversion factors, with strict unit handling to prevent the classic inches-as-feet error. Results are reliable for planning and ordering, but always verify measurements on site and consult a professional contractor or engineer for large or structural projects before ordering."
-      }
     }
   ]
 }
-    </script>
-    <script type="application/ld+json">
+</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -193,8 +137,8 @@
     }
   ]
 }
-    </script>
-    <script type="application/ld+json">
+</script>
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
@@ -227,50 +171,57 @@
     }
   ]
 }
-    </script>
-  </head>
-  <body class="tool-page">
-    <div class="page-skeleton" id="page-skeleton" aria-hidden="true">
-      <div class="sk-inner">
-        <div class="sk-brand"><span class="sk-mark">cc</span></div>
-        <div class="sk-bar sk-bar--title"></div>
-        <div class="sk-bar sk-bar--title sk-bar--short"></div>
-        <div class="sk-bar"></div>
-        <div class="sk-bar sk-bar--short"></div>
-        <div class="sk-card"></div>
+</script>
+<script src="./app.js" defer></script>
+<script src="./site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="./" aria-label="concretecalc. home">
+    <span class="brand-mark" aria-hidden="true">cc</span>
+    <span>concretecalc<span class="brand-period">.</span></span>
+  </a>
+  <nav class="top-nav" aria-label="Main navigation">
+    <a href="./#calculator">Calculator</a>
+    <a href="./slab/">Slab</a>
+    <a href="./cubic-yard/">Cubic yard</a>
+    <a href="./guides/">Guides</a>
+    <a href="./about/">About</a>
+  </nav>
+  <a class="header-cta" href="./#calculator">Open calculator <span class="arrow" aria-hidden="true">↗</span></a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span aria-hidden="true"></span></button>
+</header>
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <a href="./#calculator">Calculator</a>
+  <a href="./slab/">Slab calculator</a>
+  <a href="./cubic-yard/">Cubic yard calculator</a>
+  <a href="./guides/">Guides</a>
+  <a href="./about/">About</a>
+  <a class="mobile-cta" href="./#calculator">Open calculator</a>
+</nav>
+<main id="main">
+<section class="hero-home" id="calculator">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <h1>Concrete Calculator.<span class="accent-line">How much do you need?</span></h1>
+      <p class="hero-sub">When you are standing in the yard guessing how much to order, say a 10 by 10 foot patio poured 4 inches thick, the answer is 1.23 cubic yards. Type your measurements in and get yards, bags, weight, and cost in seconds.</p>
+      <div class="hero-actions">
+        <a class="btn btn-black" href="#calculator">Calculate concrete <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-outline" href="#how-it-works">How it works</a>
       </div>
+      <ul class="trust-row">
+        <li><span class="check" aria-hidden="true">✓</span> Free</li>
+        <li><span class="check" aria-hidden="true">✓</span> No sign-up</li>
+        <li><span class="check" aria-hidden="true">✓</span> Yards + bags + cost</li>
+      </ul>
+      <p class="freshness">Updated: December 11, 2026</p>
     </div>
-    <header class="site-header">
-      <a class="brand" href="./" aria-label="ConcreteCalc home">
-        <span class="brand-mark" aria-hidden="true">cc</span>
-        <span>concretecalc<span class="brand-period">.</span></span>
-      </a>
-      <nav class="top-nav" aria-label="Main navigation">
-        <a href="./">Calculator</a>
-        <a href="slab/">Slab</a>
-        <a href="cubic-yard/">Cubic yard</a>
-        <a href="guides/">Guides</a>
-      </nav>
-      <a class="header-cta" href="#calculator">Calculate now <span aria-hidden="true">↗</span></a>
-    </header>
-
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span> Free concrete calculator</p>
-          <h1>Concrete Calculator.<br><span>How much do you need?</span></h1>
-          <p class="hero-description">A concrete calculator turns your measurements into cubic yards, bags, and cost. A 10 by 10 foot slab, 4 inches thick, needs 1.23 cubic yards — about 33 cubic feet. Type your size below and it does the rest, waste allowance included.</p>
-          <div class="hero-actions">
-            <a class="text-link calc-link" href="#calculator">Open the calculator <span aria-hidden="true">↓</span></a>
-            <a class="text-link" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-      </section>
-
-      <section class="calculator-section" id="calculator">
-        <div class="calculator">
-          <div class="calc-main">
-            <div class="calc-toolbar">
+    <div class="hero-visual">
+      <div class="rings"><svg viewBox="0 0 980 980" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="490" cy="490" r="150" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="250" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="350" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="460" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="140" r="7" fill="#3b00c9"/><circle cx="840" cy="490" r="7" fill="#3b00c9"/><circle cx="243" cy="737" r="5" fill="#9d8cff"/></svg></div>
+      <div class="calc-card">
+        <div class="calc-card-body">
+<div class="calc-toolbar">
               <span class="live-indicator"><span></span> Ready — type your size</span>
               <button class="reset-button" type="button" id="reset-button">Start over <span aria-hidden="true">↺</span></button>
             </div>
@@ -636,27 +587,214 @@
               </div>
             </div>
             <noscript><p class="form-error">This page needs JavaScript to calculate. An example: a 10 ft × 10 ft slab, 4 inches thick, needs 1.23 cubic yards.</p></noscript>
-          </div>
-          <aside class="calc-aside">
-            <span class="aside-number">GOOD TO KNOW</span>
-            <div class="aside-art" aria-hidden="true"><span class="art-short"></span><span class="art-long"></span><span class="art-label">1 yd³ = 27 ft³</span></div>
-            <p class="aside-title">One yard is 27 cubic feet.</p>
-            <p>Concrete is sold by the cubic yard in the US. One cubic yard is a cube 3 feet on every side — 27 cubic feet, about 4,050 pounds. A 10 by 10 foot slab at 4 inches thick is 1.23 yards.</p>
-            <a href="#how-it-works">How concrete is measured <span aria-hidden="true">→</span></a>
-          </aside>
         </div>
-      </section>
-
-      <!-- Ad slot placeholder — reserved space for future AdSense (2026-11-24). -->
-      <div class="ad-slot" aria-hidden="true">
-        <span class="ad-slot-label">Advertisement</span>
-        <div class="ad-slot-box">Ad space</div>
       </div>
+    </div>
+  </div>
+</section>
 
-      <section class="unit-converter" id="unit-converter">
-        <div class="quick-title"><span class="eyebrow">Convert</span><h2>Quick unit converter.</h2></div>
-        <p class="table-intro">Feet to metres, cubic feet to cubic yards, pounds to kilograms — type a number and it converts at once.</p>
-        <div class="unit-converter-card">
+<div class="stats-strip">
+  <div class="container stats-grid">
+      <div class="stat-cell" data-reveal>
+        <div class="stat-num">8</div>
+        <div class="stat-label">shapes, from slab to stairs</div>
+      </div>
+      <div class="stat-cell" data-reveal>
+        <div class="stat-num">45</div>
+        <div class="stat-label">80 lb bags in one cubic yard</div>
+      </div>
+      <div class="stat-cell" data-reveal>
+        <div class="stat-num">12</div>
+        <div class="stat-label">pours in one job total</div>
+      </div>
+      <div class="stat-cell" data-reveal>
+        <div class="stat-num">0</div>
+        <div class="stat-label">sign-ups, ever</div>
+      </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="overview-card" data-reveal>
+      <div class="ov-label">Overview</div>
+      <p>This is a free concrete calculator for the moment before you order. Pick one of 8 shapes, type your measurements in feet, inches, or metric, and it returns cubic yards, cubic feet, whole bags in four sizes, total weight, and a cost estimate from your own prices. A waste slider adds your allowance on top, and the job list adds up to 12 pours into one order total. No sign-up, and your inputs stay on your device.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>One tool. <span class="accent">Every pour.</span></h2>
+      <p class="section-sub">Type the size, get the order. Yards for the truck, bags for the store run, and one job total when the project has more than one pour.</p>
+    </div>
+    <div class="feature-stack">
+      <article class="feature-card">
+        <div class="feature-text">
+          <div class="ghost-num" aria-hidden="true">01</div>
+          <h3>Calculate any shape</h3>
+          <p>When you are pouring, say, a patio one weekend and post holes the next, the shape changes but the question does not: how much concrete? Pick from 8 shapes, slab to stairs to curb and gutter, and type each measurement in the unit you measured it. The unit math is handled for you, so inches never get counted as feet.</p>
+          <a class="text-link" href="#calculator">Open the calculator <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="feature-visual"><div class="mockup"><div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">concretecalc.</span></div><div class="mockup-body"><div class="mock-tabs"><span class="on">Slab</span><span>Footing</span><span>Column</span><span>Wall</span></div>
+          <div class="mock-fields">
+            <div class="mock-field"><label>Length</label><div class="mock-input">10 <small>ft</small></div></div>
+            <div class="mock-field"><label>Width</label><div class="mock-input">10 <small>ft</small></div></div>
+            <div class="mock-field"><label>Thickness</label><div class="mock-input">4 <small>in</small></div></div>
+          </div>
+          <div class="mock-result"><div class="lbl">TO ORDER</div><div class="val">1.36 yd³</div></div></div></div></div>
+      </article>
+      <article class="feature-card feature-card--mirror">
+        <div class="feature-text">
+          <div class="ghost-num" aria-hidden="true">02</div>
+          <h3>Bags, weight and cost</h3>
+          <p>When the job is small, say a shed base, you are not ordering a truck. You are counting bags at the store and wondering if your trailer can carry them. Every result shows whole bags in all four sizes, the total weight, and a cost estimate from your own price per yard or per bag.</p>
+          <a class="text-link" href="guides/bags/">How many bags do you need? <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="feature-visual"><div class="mockup"><div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">concretecalc.</span></div><div class="mockup-body"><div class="mock-result"><div class="lbl">TO ORDER</div><div class="val">1.36 yd³</div>
+          <div class="mock-rows">
+            <div class="result-row"><span>80 lb bags</span><span>62 bags</span></div>
+            <div class="result-row"><span>Weight</span><span>5,500 lb</span></div>
+            <div class="result-row"><span>Ready-mix cost</span><span>$245</span></div>
+            <div class="result-row"><span>Bag cost (80 lb)</span><span>$341</span></div>
+          </div></div></div></div></div>
+      </article>
+      <article class="feature-card">
+        <div class="feature-text">
+          <div class="ghost-num" aria-hidden="true">03</div>
+          <h3>Multi-pour job total</h3>
+          <p>When a job is a slab plus a footing plus a few columns, that is three pours but one order. Add each pour to the job list, up to 12, and the calculator adds them into a single total with waste included. One number to give the supplier, instead of three numbers added up on a receipt.</p>
+          <a class="text-link" href="#calculator">Build a job total <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="feature-visual"><div class="mockup"><div class="mockup-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="mockup-url">concretecalc.</span></div><div class="mockup-body"><div class="mock-pour"><span>Patio slab 10×10 ft</span><span>1.36 yd³</span></div>
+          <div class="mock-pour"><span>Footing run 40 ft</span><span>2.44 yd³</span></div>
+          <div class="mock-pour"><span>Post holes × 6</span><span>0.77 yd³</span></div>
+          <div class="mock-total"><span class="lbl">Job total</span><span class="val">4.57 yd³</span></div></div></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--mint" id="all-calculators">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>One page <span class="accent">per pour.</span></h2>
+      <p class="section-sub">Each calculator is built for one shape, with its own worked example, reference table, and common sizes.</p>
+    </div>
+    <div class="editorial-list">
+      <a class="editorial-row" href="./slab/" data-reveal>
+        <span class="editorial-num">01</span>
+        <span class="editorial-main">
+          <h3>Concrete Slab Calculator</h3>
+          <span class="editorial-desc"><p>Length, width, and thickness for patios, driveways, and shed bases, turned into cubic yards, bags, weight, and cost.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./footing/" data-reveal>
+        <span class="editorial-num">02</span>
+        <span class="editorial-main">
+          <h3>Concrete Footing Calculator</h3>
+          <span class="editorial-desc"><p>Total run, width, and depth for the long strip of concrete under a wall, with waste for a hand-dug trench.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./sonotube/" data-reveal>
+        <span class="editorial-num">03</span>
+        <span class="editorial-main">
+          <h3>Sonotube Concrete Calculator</h3>
+          <span class="editorial-desc"><p>Tube diameter, depth, and count for deck posts, fence posts, and porch posts, in cubic feet, yards, and bags.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./stairs/" data-reveal>
+        <span class="editorial-num">04</span>
+        <span class="editorial-main">
+          <h3>Concrete Stairs Calculator</h3>
+          <span class="editorial-desc"><p>Width, tread, riser, and step count for a solid flight of steps, figured as a stack of blocks down to the ground.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./wall/" data-reveal>
+        <span class="editorial-num">05</span>
+        <span class="editorial-main">
+          <h3>Concrete Wall Calculator</h3>
+          <span class="editorial-desc"><p>Length, height, and thickness, minus the door and window openings, so holes with no concrete in them are not ordered.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./curb/" data-reveal>
+        <span class="editorial-num">06</span>
+        <span class="editorial-main">
+          <h3>Concrete Curb Calculator</h3>
+          <span class="editorial-desc"><p>Run length, curb size, and gutter width for curb and gutter poured as one piece along a street or driveway edge.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./column/" data-reveal>
+        <span class="editorial-num">07</span>
+        <span class="editorial-main">
+          <h3>Concrete Column Calculator</h3>
+          <span class="editorial-desc"><p>Round or square columns, one or many, from size and height to cubic yards, bags, weight, and cost.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./cubic-yard/" data-reveal>
+        <span class="editorial-num">08</span>
+        <span class="editorial-main">
+          <h3>Cubic Yard Calculator</h3>
+          <span class="editorial-desc"><p>Length, width, and depth turned into cubic yards, cubic feet, and cubic meters, plus the bag count to match.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="common-pours">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>How much concrete <span class="accent">do I need?</span></h2>
+      <p class="section-sub">Common pours, net volume before waste. Tap a row and the calculator fills in with that size.</p>
+    </div>
+    <div class="table-wrap" data-reveal>
+<table class="scale-table">
+            <thead>
+              <tr><th scope="col">Project</th><th scope="col">Size</th><th scope="col">Cubic feet</th><th scope="col">Cubic yards</th></tr>
+            </thead>
+            <tbody>
+              <tr class="scale-row" data-shape="slab" data-length="10" data-length-unit="ft" data-width="10" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Patio slab</th><td>10 × 10 ft, 4 in</td><td>33.33 ft³</td><td>1.23 yd³</td></tr>
+              <tr class="scale-row" data-shape="slab" data-length="12" data-length-unit="ft" data-width="12" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Patio slab</th><td>12 × 12 ft, 4 in</td><td>48 ft³</td><td>1.78 yd³</td></tr>
+              <tr class="scale-row" data-shape="slab" data-length="10" data-length-unit="ft" data-width="20" data-width-unit="ft" data-thickness="6" data-thickness-unit="in"><th scope="row">Driveway</th><td>10 × 20 ft, 6 in</td><td>100 ft³</td><td>3.70 yd³</td></tr>
+              <tr class="scale-row" data-shape="slab" data-length="12" data-length-unit="ft" data-width="30" data-width-unit="ft" data-thickness="6" data-thickness-unit="in"><th scope="row">Driveway</th><td>12 × 30 ft, 6 in</td><td>180 ft³</td><td>6.67 yd³</td></tr>
+              <tr class="scale-row" data-shape="slab" data-length="3" data-length-unit="ft" data-width="30" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Sidewalk</th><td>3 × 30 ft, 4 in</td><td>30 ft³</td><td>1.11 yd³</td></tr>
+              <tr class="scale-row" data-shape="slab" data-length="20" data-length-unit="ft" data-width="20" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Garage floor</th><td>20 × 20 ft, 4 in</td><td>133.33 ft³</td><td>4.94 yd³</td></tr>
+              <tr class="scale-row" data-shape="footing" data-length="40" data-length-unit="ft" data-width="18" data-width-unit="in" data-depth="12" data-depth-unit="in"><th scope="row">Footing run</th><td>40 ft, 18 × 12 in</td><td>60 ft³</td><td>2.22 yd³</td></tr>
+              <tr class="scale-row" data-shape="column" data-colshape="round" data-diameter="12" data-diameter-unit="in" data-height="4" data-height-unit="ft"><th scope="row">Post hole</th><td>12 in dia, 4 ft deep</td><td>3.14 ft³</td><td>0.12 yd³</td></tr>
+              <tr class="scale-row" data-shape="column" data-colshape="round" data-diameter="12" data-diameter-unit="in" data-height="8" data-height-unit="ft"><th scope="row">Round column</th><td>12 in dia, 8 ft tall</td><td>6.28 ft³</td><td>0.23 yd³</td></tr>
+              <tr class="scale-row" data-shape="wall" data-length="20" data-length-unit="ft" data-height="8" data-height-unit="ft" data-thickness="8" data-thickness-unit="in" data-openings="21"><th scope="row">Wall, one door</th><td>20 × 8 ft, 8 in, minus door</td><td>92.67 ft³</td><td>3.43 yd³</td></tr>
+            </tbody>
+          </table>
+    </div>
+    <figure class="diagram" data-reveal>
+      <svg viewBox="0 0 760 320" role="img" aria-label="Diagram of a 10 by 10 foot concrete slab, 4 inches thick, equal to 1.23 cubic yards" xmlns="http://www.w3.org/2000/svg"><polygon points="150,120 520,120 610,210 240,210" fill="#eef0ff" stroke="#111111" stroke-width="2"/><polygon points="240,210 610,210 610,244 240,244" fill="#dfe3ff" stroke="#111111" stroke-width="2"/><polygon points="150,120 240,210 240,244 150,154" fill="#cdd4ff" stroke="#111111" stroke-width="2"/><line x1="150" y1="92" x2="520" y2="92" stroke="#3b00c9" stroke-width="1.5"/><line x1="150" y1="87" x2="150" y2="97" stroke="#3b00c9" stroke-width="1.5"/><line x1="520" y1="87" x2="520" y2="97" stroke="#3b00c9" stroke-width="1.5"/><text x="335.0" y="83" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">length 10 ft</text><line x1="648" y1="210" x2="648" y2="244" stroke="#3b00c9" stroke-width="1.5"/><line x1="643" y1="210" x2="653" y2="210" stroke="#3b00c9" stroke-width="1.5"/><line x1="643" y1="244" x2="653" y2="244" stroke="#3b00c9" stroke-width="1.5"/><text x="660" y="232.0" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">4 in</text><text x="428" y="172" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#555555">width 10 ft</text><text x="380" y="292" text-anchor="middle" font-family="Geist, sans-serif" font-size="17" font-weight="600" fill="#111111">10 × 10 ft × 4 in = 33.33 ft³ = 1.23 yd³</text></svg>
+      <figcaption>A 10 by 10 foot slab at 4 inches thick is 33.33 cubic feet, or 1.23 cubic yards before waste.</figcaption>
+    </figure>
+    <figure class="diagram" data-reveal>
+      <svg viewBox="0 0 760 300" role="img" aria-label="Bar chart of concrete bag yields: 40 pound bag fills 0.30 cubic feet, 80 pound bag fills 0.60, and 45 eighty pound bags make one cubic yard" xmlns="http://www.w3.org/2000/svg"><text x="60" y="36" font-family="Geist, sans-serif" font-size="18" font-weight="600" fill="#111111">What one bag fills, and bags per cubic yard</text><text x="60" y="86" font-family="Geist Mono, monospace" font-size="15" fill="#555555">40 lb</text><rect x="140" y="64" width="200.0" height="30" rx="8" fill="#eef0ff" stroke="#3b00c9" stroke-width="1.5"/><text x="350.0" y="85" font-family="Geist Mono, monospace" font-size="15" fill="#111111">0.30 ft³ · 90 bags/yd³</text><text x="60" y="138" font-family="Geist Mono, monospace" font-size="15" fill="#555555">50 lb</text><rect x="140" y="116" width="250.0" height="30" rx="8" fill="#eef0ff" stroke="#3b00c9" stroke-width="1.5"/><text x="400.0" y="137" font-family="Geist Mono, monospace" font-size="15" fill="#111111">0.375 ft³ · 72 bags/yd³</text><text x="60" y="190" font-family="Geist Mono, monospace" font-size="15" fill="#555555">60 lb</text><rect x="140" y="168" width="300.0" height="30" rx="8" fill="#eef0ff" stroke="#3b00c9" stroke-width="1.5"/><text x="450.0" y="189" font-family="Geist Mono, monospace" font-size="15" fill="#111111">0.45 ft³ · 60 bags/yd³</text><text x="60" y="242" font-family="Geist Mono, monospace" font-size="15" fill="#555555">80 lb</text><rect x="140" y="220" width="400.0" height="30" rx="8" fill="#3b00c9" stroke="#3b00c9" stroke-width="1.5"/><text x="550.0" y="241" font-family="Geist Mono, monospace" font-size="15" fill="#111111">0.60 ft³ · 45 bags/yd³</text></svg>
+      <figcaption>Bag yields: 45 eighty-pound bags fill one cubic yard.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="unit-converter" style="padding-top:0">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>Quick <span class="accent">unit converter.</span></h2>
+      <p class="section-sub">Feet to metres, cubic feet to cubic yards, pounds to kilograms. Type a number and it converts at once.</p>
+    </div>
+    <div data-reveal>
+<div class="unit-converter-card">
           <div class="uc-row">
             <div class="uc-field uc-field--value">
               <label for="uc-value">Value</label>
@@ -714,287 +852,230 @@
             <button type="button" class="preset-chip" data-value="1" data-from="yd3" data-to="m3">1 yd³ = 0.765 m³</button>
             <button type="button" class="preset-chip" data-value="10" data-from="ft" data-to="m">10 ft = 3.048 m</button>
           </div>
-        </div>
-      </section>
+    </div>
+  </div>
+</section>
 
-      <section class="quick-examples" id="examples">
-        <div class="quick-title"><span class="eyebrow">Common pours</span><h2>Three pours you already know.</h2></div>
-        <p class="examples-hint">Tap one — the calculator fills itself in.</p>
-        <div class="example-strip">
-          <button type="button" class="example-card" data-shape="slab" data-length="10" data-length-unit="ft" data-width="10" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><span class="example-symbol">▦</span><span class="example-text"><span class="example-title">Patio slab</span><span class="example-sub">10 × 10 ft, 4 in <i>·</i> 1.23 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
-          <button type="button" class="example-card" data-shape="slab" data-length="12" data-length-unit="ft" data-width="30" data-width-unit="ft" data-thickness="6" data-thickness-unit="in"><span class="example-symbol">▤</span><span class="example-text"><span class="example-title">Driveway</span><span class="example-sub">12 × 30 ft, 6 in <i>·</i> 6.67 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
-          <button type="button" class="example-card" data-shape="footing" data-length="40" data-length-unit="ft" data-width="18" data-width-unit="in" data-depth="12" data-depth-unit="in"><span class="example-symbol">▭</span><span class="example-text"><span class="example-title">Footing run</span><span class="example-sub">40 ft, 18 × 12 in <i>·</i> 2.22 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
-        </div>
-      </section>
+<section class="section section--mint" id="how-it-works">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>How to calculate concrete: <span class="accent">five steps, no guesswork.</span></h2>
+      <p class="section-sub">Every shape is the same idea. Measure it, turn it into cubic feet, divide by 27, add waste.</p>
+    </div>
+    <div class="guide-steps">
+        <article class="guide-step" data-reveal>
+          <span class="step-number">01</span>
+          <div><h3>Pick your shape</h3><p>Choose slab, footing, column, wall, stairs, curb, circular pad, or monolithic slab at the top of the calculator.</p></div>
+        </article>
+        <article class="guide-step" data-reveal>
+          <span class="step-number">02</span>
+          <div><h3>Measure in feet and inches</h3><p>Type each dimension in the unit you measured. Every input has its own unit picker, so feet and inches can mix freely.</p></div>
+        </article>
+        <article class="guide-step" data-reveal>
+          <span class="step-number">03</span>
+          <div><h3>Add a waste allowance</h3><p>Set the waste slider to 5–10% for clean pours, 10–15% for rough ground. The ordered total updates as you change it.</p></div>
+        </article>
+        <article class="guide-step" data-reveal>
+          <span class="step-number">04</span>
+          <div><h3>Read the yards, bags, and cost</h3><p>The result shows net cubic yards, the ordered volume with waste, whole bags of 40, 50, 60, and 80 lb concrete, the total weight, and a cost estimate when you enter your prices.</p></div>
+        </article>
+        <article class="guide-step" data-reveal>
+          <span class="step-number">05</span>
+          <div><h3>Add more pours for a whole job</h3><p>For a job with several parts, add each pour to the job list. The job total adds them up into one order volume.</p></div>
+        </article>
+    </div>
+    <div class="conclusion" data-reveal>
+      <h2>The short version</h2>
+      <p>Measure twice, add a little waste, and order once. That is the whole job of this page: turn your measurements into a number you can give a supplier or take to the store, without the guesswork that leaves a pour short. If your job has more than one part, add every pour to the job list and order the total.</p>
+    </div>
+  </div>
+</section>
 
-      <section class="table-section" id="common-pours">
-        <div class="quick-title"><span class="eyebrow">Quick lookup</span><h2>How much concrete do I need?</h2></div>
-        <p class="table-intro">Common pours, net volume before waste. Tap a row and the calculator fills in with that size.</p>
-        <div class="table-wrap">
-          <table class="scale-table">
-            <thead>
-              <tr><th scope="col">Project</th><th scope="col">Size</th><th scope="col">Cubic feet</th><th scope="col">Cubic yards</th></tr>
-            </thead>
-            <tbody>
-              <tr class="scale-row" data-shape="slab" data-length="10" data-length-unit="ft" data-width="10" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Patio slab</th><td>10 × 10 ft, 4 in</td><td>33.33 ft³</td><td>1.23 yd³</td></tr>
-              <tr class="scale-row" data-shape="slab" data-length="12" data-length-unit="ft" data-width="12" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Patio slab</th><td>12 × 12 ft, 4 in</td><td>48 ft³</td><td>1.78 yd³</td></tr>
-              <tr class="scale-row" data-shape="slab" data-length="10" data-length-unit="ft" data-width="20" data-width-unit="ft" data-thickness="6" data-thickness-unit="in"><th scope="row">Driveway</th><td>10 × 20 ft, 6 in</td><td>100 ft³</td><td>3.70 yd³</td></tr>
-              <tr class="scale-row" data-shape="slab" data-length="12" data-length-unit="ft" data-width="30" data-width-unit="ft" data-thickness="6" data-thickness-unit="in"><th scope="row">Driveway</th><td>12 × 30 ft, 6 in</td><td>180 ft³</td><td>6.67 yd³</td></tr>
-              <tr class="scale-row" data-shape="slab" data-length="3" data-length-unit="ft" data-width="30" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Sidewalk</th><td>3 × 30 ft, 4 in</td><td>30 ft³</td><td>1.11 yd³</td></tr>
-              <tr class="scale-row" data-shape="slab" data-length="20" data-length-unit="ft" data-width="20" data-width-unit="ft" data-thickness="4" data-thickness-unit="in"><th scope="row">Garage floor</th><td>20 × 20 ft, 4 in</td><td>133.33 ft³</td><td>4.94 yd³</td></tr>
-              <tr class="scale-row" data-shape="footing" data-length="40" data-length-unit="ft" data-width="18" data-width-unit="in" data-depth="12" data-depth-unit="in"><th scope="row">Footing run</th><td>40 ft, 18 × 12 in</td><td>60 ft³</td><td>2.22 yd³</td></tr>
-              <tr class="scale-row" data-shape="column" data-colshape="round" data-diameter="12" data-diameter-unit="in" data-height="4" data-height-unit="ft"><th scope="row">Post hole</th><td>12 in dia, 4 ft deep</td><td>3.14 ft³</td><td>0.12 yd³</td></tr>
-              <tr class="scale-row" data-shape="column" data-colshape="round" data-diameter="12" data-diameter-unit="in" data-height="8" data-height-unit="ft"><th scope="row">Round column</th><td>12 in dia, 8 ft tall</td><td>6.28 ft³</td><td>0.23 yd³</td></tr>
-              <tr class="scale-row" data-shape="wall" data-length="20" data-length-unit="ft" data-height="8" data-height-unit="ft" data-thickness="8" data-thickness-unit="in" data-openings="21"><th scope="row">Wall, one door</th><td>20 × 8 ft, 8 in, minus door</td><td>92.67 ft³</td><td>3.43 yd³</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </section>
+<section class="section" id="guides">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <h2>Read first, <span class="accent">then pour.</span></h2>
+      <p class="section-sub">Short guides with real numbers: bags, cost, thickness, curing, mix ratios, and weight.</p>
+    </div>
+    <div class="editorial-list">
+      <a class="editorial-row" href="./guides/bags/" data-reveal>
+        <span class="editorial-num">01</span>
+        <span class="editorial-main">
+          <h3>How many bags of concrete do I need?</h3>
+          <span class="editorial-desc"><p>45 eighty-pound bags fill one cubic yard. Count bags from your volume, with worked examples for slabs and post holes.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./guides/cost/" data-reveal>
+        <span class="editorial-num">02</span>
+        <span class="editorial-main">
+          <h3>Concrete cost: how much per cubic yard?</h3>
+          <span class="editorial-desc"><p>Ready-mix usually runs in the low hundreds of dollars per cubic yard before delivery, plus short-load fees on small orders.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./guides/cubic-feet-in-a-yard/" data-reveal>
+        <span class="editorial-num">03</span>
+        <span class="editorial-main">
+          <h3>How many cubic feet in a cubic yard?</h3>
+          <span class="editorial-desc"><p>One cubic yard is 27 cubic feet, and how much ground that covers shrinks as the pour gets thicker. Coverage table inside.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./guides/curing-time/" data-reveal>
+        <span class="editorial-num">04</span>
+        <span class="editorial-main">
+          <h3>How long does concrete take to cure?</h3>
+          <span class="editorial-desc"><p>Walk on it after 24 to 48 hours, drive on it after about 7 days, full strength at 28 days. The full timeline in plain words.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./guides/mix-ratio/" data-reveal>
+        <span class="editorial-num">05</span>
+        <span class="editorial-main">
+          <h3>Concrete mix ratio: 1:2:3 explained</h3>
+          <span class="editorial-desc"><p>One part cement, two parts sand, three parts aggregate, and when a richer 1:1.5:3 or leaner 1:3:6 mix makes sense.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./guides/thickness/" data-reveal>
+        <span class="editorial-num">06</span>
+        <span class="editorial-main">
+          <h3>How thick should a concrete slab be?</h3>
+          <span class="editorial-desc"><p>4 inches for patios and walkways, 5 to 6 inches for driveways, 6 inches or more for heavy loads, and what that does to yardage.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="editorial-row" href="./guides/weight/" data-reveal>
+        <span class="editorial-num">07</span>
+        <span class="editorial-main">
+          <h3>How much does a yard of concrete weigh?</h3>
+          <span class="editorial-desc"><p>About 4,050 pounds, just over 2 tons, at standard density. Reinforced and lightweight concrete weighed too.</p></span>
+        </span>
+        <span class="editorial-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
 
-      <section class="guide-section" id="how-it-works">
-        <div class="guide-intro">
-          <p class="eyebrow">How it works</p>
-          <h2>How to calculate concrete:<br><span>five steps, no guesswork.</span></h2>
-          <p>Concrete is bought by volume. Measure each part, turn it into cubic feet, add a little extra for waste, and order by the cubic yard.</p>
-          <div class="formula-card"><span>The formulas the calculator uses</span><strong>Slab / footing: length × width × thickness</strong><strong>Round column / pad: π × radius² × height</strong><strong>Wall: (length × height − openings) × thickness</strong><strong>Stairs: width × tread × riser × n(n+1) ÷ 2</strong><small>One rule: convert every dimension to the same unit before you multiply. Thickness in inches is the usual trap — divide it by 12 to get feet.</small></div>
-        </div>
-        <div class="guide-steps">
-          <article class="guide-step"><span class="step-number">01</span><div><h3>Measure the pour</h3><p>Length and width in feet, thickness in inches. For a round pour, measure the diameter and the depth. Measure twice — a wrong number here is a wrong order.</p><span class="step-equation">10 ft × 10 ft × 4 in</span></div></article>
-          <article class="guide-step"><span class="step-number">02</span><div><h3>Turn inches into feet</h3><p>Divide the thickness by 12. Four inches is a third of a foot — 0.333 ft. This is the step most people skip, and it is the one that breaks the math.</p><span class="step-equation">4 in ÷ 12 = 0.333 ft</span></div></article>
-          <article class="guide-step"><span class="step-number">03</span><div><h3>Multiply to cubic feet</h3><p>Length × width × thickness, all in feet. A 10 by 10 foot slab at 4 inches is 33.33 cubic feet.</p><span class="step-equation">10 × 10 × 0.333 = 33.33 ft³</span></div></article>
-          <article class="guide-step"><span class="step-number">04</span><div><h3>Divide by 27 for cubic yards</h3><p>One cubic yard is 27 cubic feet. Divide your cubic feet by 27 and you have the yards to order.</p><span class="step-equation">33.33 ft³ ÷ 27 = 1.23 yd³</span></div></article>
-          <article class="guide-step"><span class="step-number">05</span><div><h3>Add waste, then order</h3><p>Never order the exact number. Add 5–10% for a clean pour, 10–15% for rough ground. Then round up — a second truck costs far more than a little extra concrete.</p><span class="step-equation">1.23 yd³ × 1.10 = 1.36 yd³ to order</span></div></article>
-        </div>
-      </section>
+<!-- Ad slot placeholder - reserved for future AdSense, hidden until real ads. -->
+    <div class="ad-slot" aria-hidden="true"><span>Advertisement</span></div>
 
-      <section class="practice-section" id="practice">
-        <div class="quick-title"><span class="eyebrow">Try it yourself</span><h2>Two quick checks.</h2></div>
-        <p class="table-intro">Work them out by hand, then tap for the answer.</p>
-        <div class="faq-list">
-          <details><summary>Task 1: How much for a 12 × 12 ft patio, 4 in thick? <span aria-hidden="true">+</span></summary><p>A patio is 12 feet long and 12 feet wide, poured 4 inches thick. How many cubic yards is that?</p><p><strong>Answer:</strong> 4 in ÷ 12 = 0.333 ft. 12 × 12 × 0.333 = 48 ft³. 48 ÷ 27 = 1.78 yd³. With 10% waste, order 1.96 yd³.</p></details>
-          <details><summary>Task 2: How much for a 60 ft footing, 12 in wide, 8 in deep? <span aria-hidden="true">+</span></summary><p>A footing runs 60 feet, 12 inches wide and 8 inches deep. How many cubic yards is that?</p><p><strong>Answer:</strong> 60 × 1 × 0.667 = 40 ft³. 40 ÷ 27 = 1.48 yd³. With 10% waste, order 1.63 yd³.</p></details>
+<section class="section" id="faq">
+  <div class="container">
+    <div class="faq-layout">
+      <div class="faq-side" data-reveal>
+        <h2>Questions <span class="accent">people ask.</span></h2>
+        <p>The short answers, with the numbers. Everything here is worked out in full in the guides.</p>
+      </div>
+      <div class="faq-list" data-reveal>
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">How many cubic yards of concrete do I need?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>It depends on your project size. Concrete is ordered by the cubic yard in the US, and one cubic yard is 27 cubic feet. Enter your measurements in the calculator and it returns the volume in cubic yards and cubic meters, with a waste allowance.</p></div></div>
         </div>
-      </section>
-
-      <section class="faq-section" id="faq">
-        <div class="faq-heading"><p class="eyebrow">Still wondering?</p><h2>Questions<br>people ask.</h2></div>
-        <div class="faq-list">
-          <details><summary>How do I calculate concrete for a slab? <span aria-hidden="true">+</span></summary><p>Multiply length × width × thickness, with every dimension in the same unit first. A 10 foot by 10 foot slab, 4 inches thick, is 10 × 10 × 0.333 = 33.33 cubic feet, or 1.23 cubic yards. The calculator above does the unit math for you.</p></details>
-          <details><summary>How much concrete do I need for a 10x10 slab? <span aria-hidden="true">+</span></summary><p>A 10 foot by 10 foot slab poured 4 inches thick needs about 33.33 cubic feet, which is 1.23 cubic yards. At 6 inches thick it rises to 1.85 cubic yards. Add a 5–10% waste allowance, so in practice you would order around 1.3–1.4 cubic yards for the 4-inch slab.</p></details>
-          <details><summary>How many cubic yards of concrete do I need? <span aria-hidden="true">+</span></summary><p>It depends on your project size. Concrete is ordered by the cubic yard in the US, and one cubic yard is 27 cubic feet. Enter your measurements in the calculator and it returns the volume in cubic yards and cubic meters, with a waste allowance.</p></details>
-          <details><summary>How many bags of concrete are in a cubic yard? <span aria-hidden="true">+</span></summary><p>One cubic yard (27 cubic feet) takes about 90 bags of 40 lb concrete, 72 bags of 50 lb, 60 bags of 60 lb, or 45 bags of 80 lb concrete. The calculator shows the bag count for all four sizes at once.</p></details>
-          <details><summary>How many 80 lb bags of concrete make a cubic yard? <span aria-hidden="true">+</span></summary><p>It takes 45 bags of 80 lb concrete to make one cubic yard. Each 80 lb bag yields about 0.60 cubic feet of mixed concrete, and 27 cubic feet ÷ 0.60 = 45 bags.</p></details>
-          <details><summary>Should I use bagged concrete or ready-mix? <span aria-hidden="true">+</span></summary><p>Bagged concrete is cheaper and more convenient for small jobs below about one cubic yard. Beyond that, mixing by hand becomes impractical — two cubic yards is roughly 90 bags of 80 lb mix — and a ready-mix truck is usually cheaper, stronger, and more consistent. The practical crossover is around one cubic yard.</p></details>
-          <details><summary>How much does a cubic yard of concrete weigh? <span aria-hidden="true">+</span></summary><p>Standard concrete weighs about 150 pounds per cubic foot, so one cubic yard weighs roughly 4,050 pounds — just over 2 tons. Reinforced concrete is slightly heavier at about 156 lb per cubic foot, while lightweight concrete is around 110 lb per cubic foot.</p></details>
-          <details><summary>How much does a yard of concrete cost? <span aria-hidden="true">+</span></summary><p>Delivered ready-mix concrete is typically priced in the low hundreds of dollars per cubic yard before delivery, and prices vary by region. Expect short-load fees on orders under a full truck. Always get a quote from local plants — the cost estimator on this page accepts your price per yard or per bag.</p></details>
-          <details><summary>What is the standard concrete mix ratio? <span aria-hidden="true">+</span></summary><p>A standard general-purpose concrete mix ratio is about 1:2:3 (cement : sand : aggregate), which works out to roughly 17% cement, 33% sand, and 50% aggregate by volume. Higher-strength work uses a richer mix, like 1:1.5:3, while lean footings can run 1:3:6.</p></details>
-          <details><summary>Why should I add a waste percentage? <span aria-hidden="true">+</span></summary><p>Adding a waste percentage accounts for spillage, uneven subgrades, over-excavation, and concrete left in the chute. Industry practice is 5–10% for clean pours, rising to 10–15% for rough terrain or irregular shapes. This calculator includes a waste slider so the ordered total updates as you change it.</p></details>
-          <details><summary>Can I calculate concrete for columns, walls, and stairs? <span aria-hidden="true">+</span></summary><p>Yes. Pick the shape at the top of the calculator: slab, footing, column (round or square), wall, stairs, curb and gutter, circular pad, or monolithic slab. Walls let you subtract door and window openings, and stairs are figured as solid concrete down to grade.</p></details>
-          <details><summary>How thick should a concrete slab be? <span aria-hidden="true">+</span></summary><p>A 4-inch slab handles patios, walkways, garden sheds, and most residential floors. Step up to 5–6 inches for driveways and any surface that will carry vehicles, and reserve 6 inches or more — usually with reinforcement — for heavy vehicles, RV pads, or shop floors.</p></details>
-          <details><summary>How long does concrete take to cure? <span aria-hidden="true">+</span></summary><p>Fresh concrete sets within a few hours and is usually safe to walk on after 24–48 hours. It reaches enough strength for light vehicle traffic after about 7 days, and full design strength after about 28 days. Keep the surface damp during the first week.</p></details>
-          <details><summary>How accurate is this concrete calculator? <span aria-hidden="true">+</span></summary><p>The calculator uses exact geometry and standard conversion factors, with strict unit handling to prevent the classic inches-as-feet error. Results are reliable for planning and ordering, but always verify measurements on site and consult a professional contractor or engineer for large or structural projects before ordering.</p></details>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How much concrete do I need for a 10x10 slab?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>A 10 foot by 10 foot slab poured 4 inches thick needs about 33.33 cubic feet, which is 1.23 cubic yards. At 6 inches thick it rises to 1.85 cubic yards. Add a 5–10% waste allowance, so in practice you would order around 1.3–1.4 cubic yards for the 4-inch slab.</p></div></div>
         </div>
-      </section>
-
-      <section class="tools-section" id="all-calculators">
-        <div class="quick-title"><span class="eyebrow">Every calculator</span><h2>One page per pour.</h2></div>
-        <p class="table-intro">Each shape has its own page — the calculator is already set to that shape, with its own worked example.</p>
-        <div class="tool-grid">
-          <a class="tool-card" href="slab/"><span class="tool-icon" aria-hidden="true">▦</span><span class="tool-text"><span class="tool-title">Slab calculator</span><span class="tool-desc">Patios, driveways, garage floors — length, width, thickness.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="footing/"><span class="tool-icon" aria-hidden="true">▭</span><span class="tool-text"><span class="tool-title">Footing calculator</span><span class="tool-desc">Continuous footings by total run, width, and depth.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="sonotube/"><span class="tool-icon" aria-hidden="true">◉</span><span class="tool-text"><span class="tool-title">Sonotube calculator</span><span class="tool-desc">Post holes and round footings by diameter and depth.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="stairs/"><span class="tool-icon" aria-hidden="true">▤</span><span class="tool-text"><span class="tool-title">Stairs calculator</span><span class="tool-desc">Steps by width, tread, riser, and count.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="wall/"><span class="tool-icon" aria-hidden="true">▥</span><span class="tool-text"><span class="tool-title">Wall calculator</span><span class="tool-desc">Walls with door and window openings subtracted.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="curb/"><span class="tool-icon" aria-hidden="true">▬</span><span class="tool-text"><span class="tool-title">Curb calculator</span><span class="tool-desc">Curb and gutter by run length and cross-section.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="column/"><span class="tool-icon" aria-hidden="true">▮</span><span class="tool-text"><span class="tool-title">Column calculator</span><span class="tool-desc">Round and square columns by size and height.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="cubic-yard/"><span class="tool-icon" aria-hidden="true">▣</span><span class="tool-text"><span class="tool-title">Cubic yard calculator</span><span class="tool-desc">Length, width, depth to cubic yards, feet, and meters.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How many bags of concrete are in a cubic yard?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>One cubic yard (27 cubic feet) takes about 90 bags of 40 lb concrete, 72 bags of 50 lb, 60 bags of 60 lb, or 45 bags of 80 lb concrete. The calculator shows the bag count for all four sizes at once.</p></div></div>
         </div>
-      </section>
-
-      <section class="tools-section" id="guides">
-        <div class="quick-title"><span class="eyebrow">Guides</span><h2>Read first, then pour.</h2></div>
-        <p class="table-intro">Short guides in plain language — with numbers you can check by hand and the right calculator linked in.</p>
-        <div class="tool-grid">
-          <a class="tool-card" href="guides/cubic-feet-in-a-yard/"><span class="tool-icon" aria-hidden="true">▣</span><span class="tool-text"><span class="tool-title">Cubic feet in a yard</span><span class="tool-desc">One yard is 27 cubic feet — and how much area it covers.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="guides/curing-time/"><span class="tool-icon" aria-hidden="true">◷</span><span class="tool-text"><span class="tool-title">Curing time</span><span class="tool-desc">Walk in 24–48 hours, drive in 7 days, full strength in 28.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="guides/bags/"><span class="tool-icon" aria-hidden="true">▤</span><span class="tool-text"><span class="tool-title">How many bags?</span><span class="tool-desc">45 eighty-pound bags fill one yard. Worked examples inside.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="guides/weight/"><span class="tool-icon" aria-hidden="true">⚖</span><span class="tool-text"><span class="tool-title">How much does it weigh?</span><span class="tool-desc">One yard is about 4,050 lb — just over 2 tons.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="guides/mix-ratio/"><span class="tool-icon" aria-hidden="true">∷</span><span class="tool-text"><span class="tool-title">Mix ratio</span><span class="tool-desc">1:2:3 for most jobs — when to go richer or leaner.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="guides/cost/"><span class="tool-icon" aria-hidden="true">$</span><span class="tool-text"><span class="tool-title">Concrete cost</span><span class="tool-desc">Price per yard, short-load fees, and how to get a quote.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
-          <a class="tool-card" href="guides/thickness/"><span class="tool-icon" aria-hidden="true">▬</span><span class="tool-text"><span class="tool-title">Slab thickness</span><span class="tool-desc">4 inches for patios, 5–6 for driveways, 6+ for heavy loads.</span></span><span class="tool-arrow" aria-hidden="true">↗</span></a>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How many 80 lb bags of concrete make a cubic yard?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>It takes 45 bags of 80 lb concrete to make one cubic yard. Each 80 lb bag yields about 0.60 cubic feet of mixed concrete, and 27 cubic feet ÷ 0.60 = 45 bags.</p></div></div>
         </div>
-        <p class="more-tools-link"><a href="guides/">All guides <span aria-hidden="true">→</span></a></p>
-      </section>
-
-      <section class="clusters-section" id="related-content">
-        <div class="quick-title"><span class="eyebrow">Related content</span><h2>Grouped by job, not by page.</h2></div>
-        <p class="table-intro">Each cluster pulls together the calculator and the guides for one kind of job — start with the calculator, then read the guide that explains the numbers.</p>
-        <div class="cluster-grid">
-          <article class="cluster-card">
-            <span class="cluster-icon" aria-hidden="true">▦</span>
-            <h3>Slabs</h3>
-            <p>Patios, driveways, and garage floors — from measuring to ordering.</p>
-            <ul class="cluster-links">
-              <li><a href="slab/">Slab calculator <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/cubic-feet-in-a-yard/">Cubic feet in a yard <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/thickness/">Slab thickness <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/bags/">How many bags? <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
-          <article class="cluster-card">
-            <span class="cluster-icon" aria-hidden="true">▤</span>
-            <h3>Bags &amp; ordering</h3>
-            <p>Count the bags, check the price, and order the right amount.</p>
-            <ul class="cluster-links">
-              <li><a href="guides/bags/">How many bags? <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/cost/">Concrete cost <span aria-hidden="true">↗</span></a></li>
-              <li><a href="cubic-yard/">Cubic yard calculator <span aria-hidden="true">↗</span></a></li>
-              <li><a href="footing/">Footing calculator <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
-          <article class="cluster-card">
-            <span class="cluster-icon" aria-hidden="true">⚖</span>
-            <h3>Yards, weight &amp; curing</h3>
-            <p>One yard is 27 cubic feet — and what happens after the pour.</p>
-            <ul class="cluster-links">
-              <li><a href="cubic-yard/">Cubic yard calculator <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/weight/">How much does it weigh? <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/curing-time/">Curing time <span aria-hidden="true">↗</span></a></li>
-              <li><a href="guides/mix-ratio/">Mix ratio <span aria-hidden="true">↗</span></a></li>
-            </ul>
-          </article>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How much does a yard of concrete cost?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Delivered ready-mix concrete is typically priced in the low hundreds of dollars per cubic yard before delivery, and prices vary by region. Expect short-load fees on orders under a full truck. Always get a quote from local plants — the cost estimator on this page accepts your price per yard or per bag.</p></div></div>
         </div>
-      </section>
-
-      <section class="tips-section" id="tips">
-        <div class="quick-title"><span class="eyebrow">Tips</span><h2>Tips before you pour.</h2></div>
-        <p class="table-intro">Six things that save a second trip to the store — or a second truck to the site.</p>
-        <div class="tips-grid">
-          <article class="tip-card">
-            <span class="tip-num" aria-hidden="true">01</span>
-            <h3>Order a little extra</h3>
-            <p>Add 5–10% for waste on clean ground, 10–15% on rough ground. A second truck costs more than a little extra concrete.</p>
-          </article>
-          <article class="tip-card">
-            <span class="tip-num" aria-hidden="true">02</span>
-            <h3>One yard covers 81 sq ft at 4 inches</h3>
-            <p>At 6 inches it covers 54. Measure the thickness — it decides the yardage.</p>
-          </article>
-          <article class="tip-card">
-            <span class="tip-num" aria-hidden="true">03</span>
-            <h3>Walk in 24–48 hours, drive in 7 days</h3>
-            <p>Full strength takes 28 days. Don&rsquo;t rush the cure.</p>
-          </article>
-          <article class="tip-card">
-            <span class="tip-num" aria-hidden="true">04</span>
-            <h3>4 inches for patios, 5–6 for driveways</h3>
-            <p>Go 6 inches or more for heavy loads.</p>
-          </article>
-          <article class="tip-card">
-            <span class="tip-num" aria-hidden="true">05</span>
-            <h3>45 eighty-pound bags fill one yard</h3>
-            <p>One 80 lb bag is 0.60 cubic feet. For small jobs, bags beat a truck.</p>
-          </article>
-          <article class="tip-card">
-            <span class="tip-num" aria-hidden="true">06</span>
-            <h3>One yard weighs about 4,050 lb</h3>
-            <p>Just over 2 tons, at 150 lb per cubic foot. Plan the delivery, not just the pour.</p>
-          </article>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How thick should a concrete slab be?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>A 4-inch slab handles patios, walkways, garden sheds, and most residential floors. Step up to 5–6 inches for driveways and any surface that will carry vehicles, and reserve 6 inches or more — usually with reinforcement — for heavy vehicles, RV pads, or shop floors.</p></div></div>
         </div>
-      </section>
-
-      <section class="why-section">
-        <div class="quick-title"><span class="eyebrow">Why concretecalc?</span><h2>Fast, free, and honest.</h2></div>
-        <div class="why-grid">
-          <article class="why-item"><span class="why-icon" aria-hidden="true">✓</span><h3>100% free</h3><p>No hidden costs. Every calculator stays free.</p></article>
-          <article class="why-item"><span class="why-icon" aria-hidden="true">✓</span><h3>No sign-up</h3><p>No account, no email. Open it and start measuring.</p></article>
-          <article class="why-item"><span class="why-icon" aria-hidden="true">✓</span><h3>Plain language</h3><p>Short sentences, no jargon. Anyone can follow it.</p></article>
-          <article class="why-item"><span class="why-icon" aria-hidden="true">✓</span><h3>Private by design</h3><p>Your numbers never leave your device. Nothing is tracked.</p></article>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Why should I add a waste percentage?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Adding a waste percentage accounts for spillage, uneven subgrades, over-excavation, and concrete left in the chute. Industry practice is 5–10% for clean pours, rising to 10–15% for rough terrain or irregular shapes. This calculator includes a waste slider so the ordered total updates as you change it.</p></div></div>
         </div>
-      </section>
-    </main>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">Should I use bagged concrete or ready-mix?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Bagged concrete is cheaper and more convenient for small jobs below about one cubic yard. Beyond that, mixing by hand becomes impractical — two cubic yards is roughly 90 bags of 80 lb mix — and a ready-mix truck is usually cheaper, stronger, and more consistent. The practical crossover is around one cubic yard.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How much does a cubic yard of concrete weigh?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Standard concrete weighs about 150 pounds per cubic foot, so one cubic yard weighs roughly 4,050 pounds — just over 2 tons. Reinforced concrete is slightly heavier at about 156 lb per cubic foot, while lightweight concrete is around 110 lb per cubic foot.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">How long does concrete take to cure?<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Fresh concrete sets within a few hours and is usually safe to walk on after 24–48 hours. It reaches enough strength for light vehicle traffic after about 7 days, and full design strength after about 28 days. Keep the surface damp during the first week.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <footer class="site-footer">
-      <a class="brand footer-brand" href="./"><span class="brand-mark" aria-hidden="true">cc</span><span>concretecalc<span class="brand-period">.</span></span></a>
-      <p>Concrete calculator — yards, bags, weight, and cost. A product of Hastle.</p>
-      <span>© <span id="current-year"></span> concretecalc</span>
-    </footer>
-    <script>document.querySelector("#current-year").textContent = new Date().getFullYear();</script>
-    <script>
-    /* Quick unit converter — length, volume, weight. FACTOR is "base units per
-       1 of this unit" (bases: ft, ft³, lb), so convert = value × from / to.
-       Results round to 4 significant figures, trailing zeros trimmed. */
-    (function () {
-      var LABELS = { ft: "ft", in: "in", yd: "yd", m: "m", cm: "cm", mm: "mm", ft3: "ft³", yd3: "yd³", m3: "m³", lb: "lb", kg: "kg" };
-      var CATEGORY = { ft: "length", in: "length", yd: "length", m: "length", cm: "length", mm: "length", ft3: "volume", yd3: "volume", m3: "volume", lb: "weight", kg: "weight" };
-      var FACTOR = { ft: 1, in: 1 / 12, yd: 3, m: 3.28084, cm: 0.0328084, mm: 0.00328084, ft3: 1, yd3: 27, m3: 35.3147, lb: 1, kg: 2.20462 };
-      var FIRST = { length: "ft", volume: "ft3", weight: "lb" };
-      var valueEl = document.getElementById("uc-value");
-      var fromEl = document.getElementById("uc-from");
-      var toEl = document.getElementById("uc-to");
-      var resultEl = document.getElementById("uc-result");
-      var swapEl = document.getElementById("uc-swap");
-      if (!valueEl || !fromEl || !toEl || !resultEl) return;
-      function fmt(v) { return String(parseFloat(v.toPrecision(4))); }
-      function update() {
-        var v = parseFloat(valueEl.value);
-        if (isNaN(v)) { resultEl.textContent = "Type a number to convert."; resultEl.classList.add("is-error"); return; }
-        if (CATEGORY[fromEl.value] !== CATEGORY[toEl.value]) {
-          resultEl.textContent = "Pick units from the same group.";
-          resultEl.classList.add("is-error");
-          return;
-        }
-        resultEl.classList.remove("is-error");
-        var out = v * FACTOR[fromEl.value] / FACTOR[toEl.value];
-        resultEl.textContent = fmt(v) + " " + LABELS[fromEl.value] + " = " + fmt(out) + " " + LABELS[toEl.value];
-      }
-      fromEl.addEventListener("change", function () {
-        if (CATEGORY[toEl.value] !== CATEGORY[fromEl.value]) toEl.value = FIRST[CATEGORY[fromEl.value]];
-        update();
-      });
-      toEl.addEventListener("change", update);
-      valueEl.addEventListener("input", update);
-      if (swapEl) swapEl.addEventListener("click", function () {
-        var tmp = fromEl.value; fromEl.value = toEl.value; toEl.value = tmp; update();
-      });
-      document.querySelectorAll(".uc-chips .preset-chip").forEach(function (chip) {
-        chip.addEventListener("click", function () {
-          valueEl.value = chip.getAttribute("data-value");
-          fromEl.value = chip.getAttribute("data-from");
-          toEl.value = chip.getAttribute("data-to");
-          update();
-        });
-      });
-      update();
-    })();
-    </script>
-    <button class="back-to-top" type="button" id="back-to-top" aria-label="Back to top"><span aria-hidden="true">↑</span></button>
-    <script>
-    // Back to top (2026-11-25): fixed button, appears after 500 px of scroll.
-    (function () {
-      var btn = document.getElementById('back-to-top');
-      var footer = document.querySelector('.site-footer');
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var ticking = false;
-      function update() {
-        ticking = false;
-        var y = window.scrollY || window.pageYOffset;
-        btn.classList.toggle('is-visible', y > 500);
-        if (footer) {
-          var lift = Math.max(16, window.innerHeight - footer.getBoundingClientRect().top + 16);
-          btn.style.bottom = lift + 'px';
-        }
-      }
-      function onScroll() {
-        if (!ticking) { ticking = true; requestAnimationFrame(update); }
-      }
-      window.addEventListener('scroll', onScroll, { passive: true });
-      window.addEventListener('resize', onScroll);
-      btn.addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
-      });
-      update();
-    })();
-    </script>
-  </body>
+<section class="cta-band">
+  <div class="container cta-inner" data-reveal>
+    <h2>Measure twice. <span class="accent">Pour once.</span></h2>
+    <a class="btn btn-black" href="./#calculator">Open the calculator <span class="arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="./" aria-label="concretecalc. home">
+          <span class="brand-mark" aria-hidden="true">cc</span>
+          <span>concretecalc<span class="brand-period">.</span></span>
+        </a>
+        <p class="footer-blurb">Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost, with waste allowance and job totals.</p>
+      </div>
+      <nav class="footer-col" aria-label="Calculators">
+        <div class="footer-heading">Calculators</div>
+        <ul>
+          <li><a href="./slab/">Concrete Slab Calculator</a></li>
+          <li><a href="./footing/">Concrete Footing Calculator</a></li>
+          <li><a href="./sonotube/">Sonotube Concrete Calculator</a></li>
+          <li><a href="./stairs/">Concrete Stairs Calculator</a></li>
+          <li><a href="./wall/">Concrete Wall Calculator</a></li>
+          <li><a href="./curb/">Concrete Curb Calculator</a></li>
+          <li><a href="./column/">Concrete Column Calculator</a></li>
+          <li><a href="./cubic-yard/">Cubic Yard Calculator</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Guides">
+        <div class="footer-heading">Guides</div>
+        <ul>
+          <li><a href="./guides/bags/">How many bags of concrete do I need?</a></li>
+          <li><a href="./guides/cost/">Concrete cost: how much per cubic yard?</a></li>
+          <li><a href="./guides/cubic-feet-in-a-yard/">How many cubic feet in a cubic yard?</a></li>
+          <li><a href="./guides/curing-time/">How long does concrete take to cure?</a></li>
+          <li><a href="./guides/mix-ratio/">Concrete mix ratio: 1:2:3 explained</a></li>
+          <li><a href="./guides/thickness/">How thick should a concrete slab be?</a></li>
+          <li><a href="./guides/weight/">How much does a yard of concrete weigh?</a></li>
+          <li><a href="./guides/">All guides</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-col" aria-label="Company">
+        <div class="footer-heading">Company</div>
+        <ul>
+          <li><a href="./about/">About</a></li>
+          <li><a href="./contact/">Contact</a></li>
+          <li><a href="./privacy/">Privacy</a></li>
+          <li><a href="./terms/">Terms</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        <a href="./privacy/">Privacy policy</a>
+        <a href="./terms/">Terms of use</a>
+      </div>
+      <span>© <span id="current-year">2026</span> concretecalc. A product of Hastle.</span>
+    </div>
+  </div>
+</footer>
+<button class="back-to-top" type="button" id="back-to-top" aria-label="Back to top"><span aria-hidden="true">↑</span></button>
+</body>
 </html>

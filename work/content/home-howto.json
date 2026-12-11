@@ -1,0 +1,32 @@
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "How to calculate concrete",
+ "step": [
+  {
+   "@type": "HowToStep",
+   "name": "Pick your shape",
+   "text": "Choose slab, footing, column, wall, stairs, curb, circular pad, or monolithic slab at the top of the calculator."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Measure in feet and inches",
+   "text": "Type each dimension in the unit you measured. Every input has its own unit picker, so feet and inches can mix freely."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Add a waste allowance",
+   "text": "Set the waste slider to 5–10% for clean pours, 10–15% for rough ground. The ordered total updates as you change it."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Read the yards, bags, and cost",
+   "text": "The result shows net cubic yards, the ordered volume with waste, whole bags of 40, 50, 60, and 80 lb concrete, the total weight, and a cost estimate when you enter your prices."
+  },
+  {
+   "@type": "HowToStep",
+   "name": "Add more pours for a whole job",
+   "text": "For a job with several parts, add each pour to the job list. The job total adds them up into one order volume."
+  }
+ ]
+}
