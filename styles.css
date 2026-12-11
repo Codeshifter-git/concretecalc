@@ -476,3 +476,6 @@ html.js .hero-visual { opacity: 0; transform: translateY(34px); animation: hero-
   .hero-copy { padding-top: 0; }
   .hero-actions .btn { font-size: 15px; padding: 14px 12px; white-space: nowrap; }
 }
+
+/* Anchor targets clear the floating pill header */
+#calculator, #how-it-works { scroll-margin-top: 110px; }

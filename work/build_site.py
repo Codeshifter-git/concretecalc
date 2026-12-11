@@ -354,7 +354,7 @@ def build_home():
           <div><h3>{esc(s['name'])}</h3><p>{esc(s['text'])}</p></div>
         </article>
 """
-    body = f"""<section class="hero-home" id="calculator">
+    body = f"""<section class="hero-home">
   <div class="container hero-grid">
     <div class="hero-copy">
       <h1>Concrete Calculator.<span class="accent-line">How much do you need?</span></h1>
@@ -372,7 +372,7 @@ def build_home():
     </div>
     <div class="hero-visual">
       <div class="rings">{diagrams.rings_svg()}</div>
-      <div class="calc-card">
+      <div class="calc-card" id="calculator">
         <div class="calc-card-body">
 {calc}
         </div>
