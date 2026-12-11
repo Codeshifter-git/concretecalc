@@ -1,331 +1,340 @@
 {
- "bags": {
-  "title": "How Many Bags of Concrete Do I Need? | concretecalc.",
-  "description": "Count bags from your volume: 45 eighty-pound bags fill one cubic yard. Worked examples for slabs and post holes.",
-  "h1": "How many bags of concrete do I need?",
-  "h1_accent": "bags of concrete",
-  "intro_direct": "45 eighty-pound bags fill one cubic yard, because one bag fills 0.60 cubic feet and a yard holds 27. A 10 by 10 foot slab at 4 inches thick needs 56 bags, or 62 with 10 percent waste.",
-  "overview": "Count bags from volume, not guesswork. Divide your cubic feet by the yield of one bag: 0.60 for 80 lb, 0.45 for 60 lb, 0.375 for 50 lb, 0.30 for 40 lb. Add 5 to 10 percent waste on a clean pour and round up. Past about 1 cubic yard, compare a ready-mix truck before you commit to mixing 45 or more bags by hand.",
-  "conclusion": "Count honestly, add waste, and round up. One spare bag is cheap. A pour that stops one bag short is not. Past a cubic yard, let a truck do the lifting.",
-  "sources": [
-   {
-    "name": "QUIKRETE Concrete Mix No. 1101 technical data sheet",
-    "note": "Bag yields by size (0.30 to 0.60 cubic feet) and starting water per 80 lb bag."
-   }
-  ],
-  "faqs": [
-   {
-    "question": "How many 80 lb bags of concrete are in a yard?",
-    "answer": "45. One 80-pound bag fills 0.60 cubic feet, and 27 ÷ 0.60 = 45."
-   },
-   {
-    "question": "How many 60 lb bags of concrete are in a yard?",
-    "answer": "60. One 60-pound bag fills 0.45 cubic feet, and 27 ÷ 0.45 = 60."
-   },
-   {
-    "question": "How many bags of concrete do I need for a 10 by 10 slab?",
-    "answer": "56 eighty-pound bags at 4 inches thick. With 10% extra for waste, 62 bags."
-   },
-   {
-    "question": "Should I add extra bags for waste?",
-    "answer": "Yes. Add 5 to 10% for a clean pour and 10 to 15% for rough or uneven ground. Always round up — a half bag short is a problem."
-   },
-   {
-    "question": "When should I order ready-mix instead of bags?",
-    "answer": "Around 1 cubic yard. Above that, mixing dozens of bags by hand takes hours, and a ready-mix truck is the easier choice."
-   }
-  ],
-  "related_tools": [
-   "slab",
-   "cubic-yard",
-   "sonotube"
-  ],
-  "related_guides": [
-   "cubic-feet-in-a-yard",
-   "cost"
-  ]
- },
- "cost": {
-  "title": "Concrete Cost: How Much per Cubic Yard? | concretecalc.",
-  "description": "Ready-mix concrete usually runs in the low hundreds of dollars per cubic yard, before delivery. Short-load fees and how to get a real quote.",
-  "h1": "Concrete cost: how much per cubic yard?",
-  "h1_accent": "per cubic yard",
-  "intro_direct": "Ready-mix usually runs in the low hundreds of dollars per cubic yard before delivery, and the exact price is local. Short-load fees and minimums decide what a small pour really costs, so compare full delivered totals from two plants.",
-  "overview": "Plants price by the cubic yard, but region, mix strength, distance, and order size move the number. Orders under a full truck, about 10 cubic yards, often carry a short-load fee, and many plants set a 1 to 1.5 yard minimum. Add 5 to 10 percent extra so you never pay for a second truck. Under about 1 yard, bags can win; above it, the truck usually does.",
-  "conclusion": "Never compare one bag price against one yard price. Compare full totals: bags with waste against the delivered truck quote, fees included. Then price your own day of mixing honestly.",
-  "sources": [],
-  "faqs": [
-   {
-    "question": "How much does a cubic yard of concrete cost?",
-    "answer": "Usually in the low hundreds of dollars per cubic yard, before delivery. Prices change by region and mix, so call a local plant for an exact number."
-   },
-   {
-    "question": "What is a short-load fee?",
-    "answer": "A fee for ordering less than a full truckload, about 10 cubic yards. The plant still sends a truck, so small orders cost more per yard."
-   },
-   {
-    "question": "Is there a minimum order for ready-mix?",
-    "answer": "Often yes — many plants set a minimum around 1 to 1.5 cubic yards. Ask when you call for a quote."
-   },
-   {
-    "question": "Is it cheaper to mix bags or order a truck?",
-    "answer": "For small jobs under about 1 cubic yard, bags are practical. Above that, mixing dozens of bags takes hours, and a ready-mix truck is the easier choice. Compare both quotes before you decide."
-   },
-   {
-    "question": "What makes the price go up?",
-    "answer": "A stronger mix, extra delivery distance, a short load, and a small order. Ask the plant what is included in the quote so nothing surprises you."
-   }
-  ],
-  "related_tools": [
-   "cubic-yard",
-   "footing",
-   "slab"
-  ],
-  "related_guides": [
-   "thickness",
-   "bags"
-  ]
- },
- "cubic-feet-in-a-yard": {
-  "title": "How Many Cubic Feet in a Cubic Yard? | concretecalc.",
-  "description": "One cubic yard is 27 cubic feet. See the coverage table - how many square feet a yard covers at 4, 6, and 8 inches thick.",
-  "h1": "How many cubic feet in a cubic yard?",
-  "h1_accent": "cubic feet",
-  "intro_direct": "One cubic yard is 27 cubic feet, because a yard is 3 feet and 3 times 3 times 3 is 27. Spread 4 inches thick, that yard covers 81 square feet.",
-  "overview": "To turn cubic feet into cubic yards, divide by 27. To turn cubic yards into cubic feet, multiply by 27. Coverage depends on thickness: 81 square feet per yard at 4 inches, 54 at 6 inches, 40.5 at 8 inches. One cubic yard is 0.765 cubic meters, and one cubic meter is about 1.31 cubic yards.",
-  "conclusion": "Divide by 27, convert inches to feet first, and add waste before you order. Those three habits prevent nearly every yardage mistake. Volume first; bags, cost, and weight all follow from it.",
-  "sources": [
-   {
-    "name": "NIST unit definitions for the foot and yard",
-    "note": "One yard equals 3 feet, which is why one cubic yard equals 27 cubic feet."
-   }
-  ],
-  "faqs": [
-   {
-    "question": "How many cubic feet are in a cubic yard?",
-    "answer": "27 cubic feet. A cubic yard is a cube 3 feet on each side, and 3 × 3 × 3 = 27."
-   },
-   {
-    "question": "How many square feet does a cubic yard cover at 4 inches thick?",
-    "answer": "81 square feet. Four inches is one-third of a foot, so 27 ÷ 1/3 = 81."
-   },
-   {
-    "question": "How do I convert cubic feet to cubic yards?",
-    "answer": "Divide cubic feet by 27. For example, 54 cubic feet ÷ 27 = 2 cubic yards."
-   },
-   {
-    "question": "How many cubic feet are in a cubic meter?",
-    "answer": "35.31 cubic feet. One cubic meter is about 1.31 cubic yards."
-   },
-   {
-    "question": "How many cubic yards do I need for a 10 by 10 foot slab at 4 inches thick?",
-    "answer": "1.23 cubic yards. With 10% extra for waste, order about 1.36 cubic yards."
-   }
-  ],
-  "related_tools": [
-   "cubic-yard",
-   "slab",
-   "footing"
-  ],
-  "related_guides": [
-   "bags",
-   "weight"
-  ]
- },
- "curing-time": {
-  "title": "How Long Does Concrete Take to Cure? | concretecalc.",
-  "description": "Concrete takes 28 days to reach full strength. Walk on it after 24-48 hours, drive on it after 7 days - the full timeline here.",
-  "h1": "How long does concrete take to cure?",
-  "h1_accent": "cure",
-  "intro_direct": "Concrete reaches full design strength at 28 days. Walk on it after 24 to 48 hours and drive a light vehicle on it after 7 days, at roughly 70 percent of design strength.",
-  "overview": "Curing is a chemical reaction with water, not drying out, so the slab must stay damp while it gains strength. Keep it moist for at least the first 7 days with misting, plastic, or wet burlap. Cold slows curing and freezing can damage fresh concrete; heat dries the surface too fast. Heavy loads wait for day 28.",
-  "conclusion": "The concrete is already paid for. Curing only asks for water and patience, and it decides whether you get the strength you bought. Rush the first week and you own a weaker slab that looks the same.",
-  "sources": [
-   {
-    "name": "ACI 308R, Guide to External Curing of Concrete",
-    "note": "Moist curing guidance, including the common 7-day minimum for ordinary concrete."
-   },
-   {
-    "name": "ACI 209R strength-gain model",
-    "note": "Approximate strength at age: about 46 percent at 3 days and 70 percent at 7 days for moist-cured ordinary concrete."
-   },
-   {
-    "name": "Portland Cement Association, cold-weather concreting guidance",
-    "note": "Protecting fresh concrete from freezing until it gains enough strength."
-   }
-  ],
-  "faqs": [
-   {
-    "question": "How long before you can walk on concrete?",
-    "answer": "After 24 to 48 hours. It is firm enough for foot traffic, but keep heavy loads off it."
-   },
-   {
-    "question": "How long before you can drive on concrete?",
-    "answer": "Wait at least 7 days before a light vehicle. Heavy loads should wait until the concrete reaches full strength at 28 days."
-   },
-   {
-    "question": "How long does concrete take to fully cure?",
-    "answer": "28 days to reach full design strength. It keeps gaining a little strength after that, but 28 days is the standard."
-   },
-   {
-    "question": "What happens if concrete dries too fast?",
-    "answer": "The surface can crack and stay weak, because curing stops when the water is gone. Keep it damp for the first week."
-   },
-   {
-    "question": "Does rain help concrete cure?",
-    "answer": "After the concrete has set, water helps curing. But heavy rain in the first few hours can wash the surface and weaken it, so cover a fresh pour if rain is coming."
-   }
-  ],
-  "related_tools": [
-   "wall",
-   "slab",
-   "footing"
-  ],
-  "related_guides": [
-   "thickness",
-   "mix-ratio"
-  ]
- },
- "mix-ratio": {
-  "title": "Concrete Mix Ratio: 1:2:3 Explained | concretecalc.",
-  "description": "The standard concrete mix ratio is 1:2:3 - one part cement, two sand, three aggregate. When to use 1:1.5:3 and 1:3:6.",
-  "h1": "Concrete mix ratio: 1:2:3 explained",
-  "h1_accent": "1:2:3",
-  "intro_direct": "1:2:3 means one part cement, two parts sand, and three parts aggregate by volume: about 17 percent cement, 33 percent sand, and 50 percent aggregate. In one cubic yard that split is 4.5, 9.0, and 13.5 cubic feet.",
-  "overview": "Cement is the glue, sand fills the gaps, and aggregate gives bulk and strength. Use 1:2:3 for general slabs and patios, the stronger 1:1.5:3 for driveways and heavy loads, and lean 1:3:6 only for footings, fill, and base layers. Measure parts with the same bucket, level every time. Keep water near a 0.50 water-cement ratio, because extra water makes placing easier and concrete weaker.",
-  "conclusion": "Match the ratio to the load, measure every part the same way, and go easy on the water. A good ratio with flooded mixing or dry curing still gives weak concrete. The recipe is only half the job.",
-  "sources": [
-   {
-    "name": "IS 456 nominal mix grades",
-    "note": "M10 is 1:3:6, M15 is 1:2:4, and M20 is 1:1.5:3, with the grade number as target 28-day strength in MPa."
-   },
-   {
-    "name": "Portland Cement Association, water-cement ratio guidance",
-    "note": "Lower water-cement ratio gives stronger, more durable concrete; about 0.50 is a common working target."
-   }
-  ],
-  "faqs": [
-   {
-    "question": "What is the 1:2:3 concrete mix ratio?",
-    "answer": "One part cement, two parts sand, and three parts aggregate by volume. It is the standard general-purpose mix for slabs, paths, and patios."
-   },
-   {
-    "question": "What concrete mix ratio should I use for a slab?",
-    "answer": "1:2:3 works for most slabs. For a driveway or a floor that takes heavy loads, use the stronger 1:1.5:3 mix."
-   },
-   {
-    "question": "What is a 1:3:6 concrete mix used for?",
-    "answer": "Lean mix for footings, fill, and base layers. It uses less cement, so it is weaker. Use it for footings and fill, not for slabs that take foot or vehicle traffic."
-   },
-   {
-    "question": "How much water do I add to concrete?",
-    "answer": "Only enough to mix it and place it. Less water makes stronger concrete, but the mix gets stiffer and harder to work."
-   },
-   {
-    "question": "How much cement, sand, and aggregate are in one cubic yard at 1:2:3?",
-    "answer": "About 4.5 cubic feet of cement, 9.0 cubic feet of sand, and 13.5 cubic feet of aggregate. That is the 1:2:3 split of 27 cubic feet."
-   }
-  ],
-  "related_tools": [
-   "footing",
-   "slab",
-   "column"
-  ],
-  "related_guides": [
-   "bags",
-   "curing-time"
-  ]
- },
- "thickness": {
-  "title": "How Thick Should a Concrete Slab Be? | concretecalc.",
-  "description": "4 inches for patios and walkways, 5-6 inches for driveways, 6 inches or more for heavy loads. How thickness changes your yardage.",
-  "h1": "How thick should a concrete slab be?",
-  "h1_accent": "thick",
-  "intro_direct": "Four inches is enough for patios, walkways, and shed floors. Driveways need 5 to 6 inches, and RV pads or shop floors need 6 inches or more, usually with reinforcement.",
-  "overview": "Match thickness to the heaviest load the slab will carry, not the everyday one. Every extra inch adds volume over the whole footprint: on 400 square feet, going from 4 to 6 inches grows the order from 4.94 to 7.41 cubic yards, 50 percent more concrete. Reinforcement holds cracks together but does not change the volume, and it is not a reason to pour thinner.",
-  "conclusion": "Pick thickness by load, build a compacted base under it, and add steel on driveways and heavy slabs. Nobody regrets the extra inch. Plenty of people regret the missing one.",
-  "sources": [
-   {
-    "name": "Portland Cement Association, concrete driveway guidance",
-    "note": "Heavier vehicles call for thicker driveway slabs, commonly 5 inches and up, with thickened edges where wheels run near the edge."
-   }
-  ],
-  "faqs": [
-   {
-    "question": "How thick should a patio slab be?",
-    "answer": "4 inches is enough for a patio. It only takes foot traffic and light furniture."
-   },
-   {
-    "question": "How thick should a driveway slab be?",
-    "answer": "5 to 6 inches. Use 5 inches for cars and 6 inches if heavier vehicles will use it."
-   },
-   {
-    "question": "How thick should a slab be for an RV?",
-    "answer": "6 inches or more, usually with reinforcement. An RV is far heavier than a car, so the slab needs the extra depth."
-   },
-   {
-    "question": "Can a concrete slab be too thick?",
-    "answer": "A thicker slab is stronger, but it costs more concrete. Match the thickness to the load instead of pouring extra everywhere."
-   },
-   {
-    "question": "Does a thicker slab need reinforcement?",
-    "answer": "Thicker slabs for heavy loads usually have rebar or mesh. Reinforcement holds cracks together — it does not change the amount of concrete you need."
-   }
-  ],
-  "related_tools": [
-   "slab",
-   "curb",
-   "footing"
-  ],
-  "related_guides": [
-   "cost",
-   "curing-time"
-  ]
- },
- "weight": {
-  "title": "How Much Does a Yard of Concrete Weigh? | concretecalc.",
-  "description": "One cubic yard of concrete weighs about 4,050 pounds - just over 2 tons. Standard, reinforced, and lightweight weights inside.",
-  "h1": "How much does a yard of concrete weigh?",
-  "h1_accent": "weigh",
-  "intro_direct": "One cubic yard of standard concrete weighs about 4,050 pounds, just over 2 tons. That is 150 pounds per cubic foot times 27 cubic feet.",
-  "overview": "Standard concrete weighs about 150 pounds per cubic foot, reinforced about 156, and lightweight about 110. Per cubic yard that is 4,050, 4,212, and 2,970 pounds. A 10 by 10 foot slab at 4 inches thick already weighs about 5,000 pounds. Weight decides form bracing, trailer loads, disposal cost, and the pressure your soil carries.",
-  "conclusion": "Respect the 4,050 pounds. Brace forms for it, check trailer ratings against it, and compact the base that has to carry it. Concrete weight is never a trivia number on a real job.",
-  "sources": [
-   {
-    "name": "ACI 318 normal-weight concrete density",
-    "note": "About 150 pounds per cubic foot is the standard planning density for normal-weight concrete; reinforced and lightweight values are the common unit-weight allowances."
-   }
-  ],
-  "faqs": [
-   {
-    "question": "How much does a cubic yard of concrete weigh?",
-    "answer": "About 4,050 pounds, just over 2 tons, for standard concrete at 150 pounds per cubic foot."
-   },
-   {
-    "question": "How much does concrete weigh per cubic foot?",
-    "answer": "About 150 pounds for standard concrete. Reinforced concrete is about 156 pounds per cubic foot, and lightweight concrete is about 110 pounds."
-   },
-   {
-    "question": "How much does a cubic meter of concrete weigh?",
-    "answer": "About 5,297 pounds for standard concrete. A cubic meter holds 35.31 cubic feet, and 150 × 35.31 = 5,296.5."
-   },
-   {
-    "question": "How many tons is a yard of concrete?",
-    "answer": "Just over 2 tons. 4,050 ÷ 2,000 = 2.03 tons."
-   },
-   {
-    "question": "Does rebar make concrete heavier?",
-    "answer": "A little. Reinforced concrete weighs about 156 pounds per cubic foot, so a yard is 4,212 pounds instead of 4,050."
-   }
-  ],
-  "related_tools": [
-   "cubic-yard",
-   "slab",
-   "wall"
-  ],
-  "related_guides": [
-   "cubic-feet-in-a-yard",
-   "bags"
-  ]
- }
+  "bags": {
+    "title": "How Many Bags of Concrete Do I Need? | concretecalc.",
+    "description": "Count bags from your volume: 45 eighty-pound bags fill one cubic yard. Worked examples for slabs and post holes.",
+    "h1": "How many bags of concrete do I need?",
+    "h1_accent": "bags of concrete",
+    "intro_direct": "45 eighty-pound bags fill one cubic yard, because one bag fills 0.60 cubic feet and a yard holds 27. A 10 by 10 foot slab at 4 inches thick needs 56 bags, or 62 with 10 percent waste.",
+    "overview": "Count bags from volume, not guesswork. Divide your cubic feet by the yield of one bag: 0.60 for 80 lb, 0.45 for 60 lb, 0.375 for 50 lb, 0.30 for 40 lb. Add 5 to 10 percent waste on a clean pour and round up. Past about 1 cubic yard, compare a ready-mix truck before you commit to mixing 45 or more bags by hand.",
+    "conclusion": "Count honestly, add waste, and round up. One spare bag is cheap. A pour that stops one bag short is not. Past a cubic yard, let a truck do the lifting.",
+    "sources": [
+      {
+        "name": "QUIKRETE Concrete Mix No. 1101 technical data sheet",
+        "note": "Bag yields by size (0.30 to 0.60 cubic feet) and starting water per 80 lb bag.",
+        "url": "http://www.quikrete.com/PDFs/SPEC_DATA-ConcreteMix.pdf"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many 80 lb bags of concrete are in a yard?",
+        "answer": "45. One 80-pound bag fills 0.60 cubic feet, and 27 ÷ 0.60 = 45."
+      },
+      {
+        "question": "How many 60 lb bags of concrete are in a yard?",
+        "answer": "60. One 60-pound bag fills 0.45 cubic feet, and 27 ÷ 0.45 = 60."
+      },
+      {
+        "question": "How many bags of concrete do I need for a 10 by 10 slab?",
+        "answer": "56 eighty-pound bags at 4 inches thick. With 10% extra for waste, 62 bags."
+      },
+      {
+        "question": "Should I add extra bags for waste?",
+        "answer": "Yes. Add 5 to 10% for a clean pour and 10 to 15% for rough or uneven ground. Always round up — a half bag short is a problem."
+      },
+      {
+        "question": "When should I order ready-mix instead of bags?",
+        "answer": "Around 1 cubic yard. Above that, mixing dozens of bags by hand takes hours, and a ready-mix truck is the easier choice."
+      }
+    ],
+    "related_tools": [
+      "slab",
+      "cubic-yard",
+      "sonotube"
+    ],
+    "related_guides": [
+      "cubic-feet-in-a-yard",
+      "cost"
+    ]
+  },
+  "cost": {
+    "title": "Concrete Cost: How Much per Cubic Yard? | concretecalc.",
+    "description": "Ready-mix concrete usually runs in the low hundreds of dollars per cubic yard, before delivery. Short-load fees and how to get a real quote.",
+    "h1": "Concrete cost: how much per cubic yard?",
+    "h1_accent": "per cubic yard",
+    "intro_direct": "Ready-mix usually runs in the low hundreds of dollars per cubic yard before delivery, and the exact price is local. Short-load fees and minimums decide what a small pour really costs, so compare full delivered totals from two plants.",
+    "overview": "Plants price by the cubic yard, but region, mix strength, distance, and order size move the number. Orders under a full truck, about 10 cubic yards, often carry a short-load fee, and many plants set a 1 to 1.5 yard minimum. Add 5 to 10 percent extra so you never pay for a second truck. Under about 1 yard, bags can win; above it, the truck usually does.",
+    "conclusion": "Never compare one bag price against one yard price. Compare full totals: bags with waste against the delivered truck quote, fees included. Then price your own day of mixing honestly.",
+    "sources": [],
+    "faqs": [
+      {
+        "question": "How much does a cubic yard of concrete cost?",
+        "answer": "Usually in the low hundreds of dollars per cubic yard, before delivery. Prices change by region and mix, so call a local plant for an exact number."
+      },
+      {
+        "question": "What is a short-load fee?",
+        "answer": "A fee for ordering less than a full truckload, about 10 cubic yards. The plant still sends a truck, so small orders cost more per yard."
+      },
+      {
+        "question": "Is there a minimum order for ready-mix?",
+        "answer": "Often yes — many plants set a minimum around 1 to 1.5 cubic yards. Ask when you call for a quote."
+      },
+      {
+        "question": "Is it cheaper to mix bags or order a truck?",
+        "answer": "For small jobs under about 1 cubic yard, bags are practical. Above that, mixing dozens of bags takes hours, and a ready-mix truck is the easier choice. Compare both quotes before you decide."
+      },
+      {
+        "question": "What makes the price go up?",
+        "answer": "A stronger mix, extra delivery distance, a short load, and a small order. Ask the plant what is included in the quote so nothing surprises you."
+      }
+    ],
+    "related_tools": [
+      "cubic-yard",
+      "footing",
+      "slab"
+    ],
+    "related_guides": [
+      "thickness",
+      "bags"
+    ]
+  },
+  "cubic-feet-in-a-yard": {
+    "title": "How Many Cubic Feet in a Cubic Yard? | concretecalc.",
+    "description": "One cubic yard is 27 cubic feet. See the coverage table - how many square feet a yard covers at 4, 6, and 8 inches thick.",
+    "h1": "How many cubic feet in a cubic yard?",
+    "h1_accent": "cubic feet",
+    "intro_direct": "One cubic yard is 27 cubic feet, because a yard is 3 feet and 3 times 3 times 3 is 27. Spread 4 inches thick, that yard covers 81 square feet.",
+    "overview": "To turn cubic feet into cubic yards, divide by 27. To turn cubic yards into cubic feet, multiply by 27. Coverage depends on thickness: 81 square feet per yard at 4 inches, 54 at 6 inches, 40.5 at 8 inches. One cubic yard is 0.765 cubic meters, and one cubic meter is about 1.31 cubic yards.",
+    "conclusion": "Divide by 27, convert inches to feet first, and add waste before you order. Those three habits prevent nearly every yardage mistake. Volume first; bags, cost, and weight all follow from it.",
+    "sources": [
+      {
+        "name": "NIST unit definitions for the foot and yard",
+        "note": "One yard equals 3 feet, which is why one cubic yard equals 27 cubic feet.",
+        "url": "https://www.nist.gov/pml/weights-and-measures"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many cubic feet are in a cubic yard?",
+        "answer": "27 cubic feet. A cubic yard is a cube 3 feet on each side, and 3 × 3 × 3 = 27."
+      },
+      {
+        "question": "How many square feet does a cubic yard cover at 4 inches thick?",
+        "answer": "81 square feet. Four inches is one-third of a foot, so 27 ÷ 1/3 = 81."
+      },
+      {
+        "question": "How do I convert cubic feet to cubic yards?",
+        "answer": "Divide cubic feet by 27. For example, 54 cubic feet ÷ 27 = 2 cubic yards."
+      },
+      {
+        "question": "How many cubic feet are in a cubic meter?",
+        "answer": "35.31 cubic feet. One cubic meter is about 1.31 cubic yards."
+      },
+      {
+        "question": "How many cubic yards do I need for a 10 by 10 foot slab at 4 inches thick?",
+        "answer": "1.23 cubic yards. With 10% extra for waste, order about 1.36 cubic yards."
+      }
+    ],
+    "related_tools": [
+      "cubic-yard",
+      "slab",
+      "footing"
+    ],
+    "related_guides": [
+      "bags",
+      "weight"
+    ]
+  },
+  "curing-time": {
+    "title": "How Long Does Concrete Take to Cure? | concretecalc.",
+    "description": "Concrete takes 28 days to reach full strength. Walk on it after 24-48 hours, drive on it after 7 days - the full timeline here.",
+    "h1": "How long does concrete take to cure?",
+    "h1_accent": "cure",
+    "intro_direct": "Concrete reaches full design strength at 28 days. Walk on it after 24 to 48 hours and drive a light vehicle on it after 7 days, at roughly 70 percent of design strength.",
+    "overview": "Curing is a chemical reaction with water, not drying out, so the slab must stay damp while it gains strength. Keep it moist for at least the first 7 days with misting, plastic, or wet burlap. Cold slows curing and freezing can damage fresh concrete; heat dries the surface too fast. Heavy loads wait for day 28.",
+    "conclusion": "The concrete is already paid for. Curing only asks for water and patience, and it decides whether you get the strength you bought. Rush the first week and you own a weaker slab that looks the same.",
+    "sources": [
+      {
+        "name": "ACI 308R, Guide to External Curing of Concrete",
+        "note": "Moist curing guidance, including the common 7-day minimum for ordinary concrete.",
+        "url": "https://www.concrete.org"
+      },
+      {
+        "name": "ACI 209R strength-gain model",
+        "note": "Approximate strength at age: about 46 percent at 3 days and 70 percent at 7 days for moist-cured ordinary concrete.",
+        "url": "https://www.concrete.org"
+      },
+      {
+        "name": "Portland Cement Association, cold-weather concreting guidance",
+        "note": "Protecting fresh concrete from freezing until it gains enough strength.",
+        "url": "https://www.cement.org"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long before you can walk on concrete?",
+        "answer": "After 24 to 48 hours. It is firm enough for foot traffic, but keep heavy loads off it."
+      },
+      {
+        "question": "How long before you can drive on concrete?",
+        "answer": "Wait at least 7 days before a light vehicle. Heavy loads should wait until the concrete reaches full strength at 28 days."
+      },
+      {
+        "question": "How long does concrete take to fully cure?",
+        "answer": "28 days to reach full design strength. It keeps gaining a little strength after that, but 28 days is the standard."
+      },
+      {
+        "question": "What happens if concrete dries too fast?",
+        "answer": "The surface can crack and stay weak, because curing stops when the water is gone. Keep it damp for the first week."
+      },
+      {
+        "question": "Does rain help concrete cure?",
+        "answer": "After the concrete has set, water helps curing. But heavy rain in the first few hours can wash the surface and weaken it, so cover a fresh pour if rain is coming."
+      }
+    ],
+    "related_tools": [
+      "wall",
+      "slab",
+      "footing"
+    ],
+    "related_guides": [
+      "thickness",
+      "mix-ratio"
+    ]
+  },
+  "mix-ratio": {
+    "title": "Concrete Mix Ratio: 1:2:3 Explained | concretecalc.",
+    "description": "The standard concrete mix ratio is 1:2:3 - one part cement, two sand, three aggregate. When to use 1:1.5:3 and 1:3:6.",
+    "h1": "Concrete mix ratio: 1:2:3 explained",
+    "h1_accent": "1:2:3",
+    "intro_direct": "1:2:3 means one part cement, two parts sand, and three parts aggregate by volume: about 17 percent cement, 33 percent sand, and 50 percent aggregate. In one cubic yard that split is 4.5, 9.0, and 13.5 cubic feet.",
+    "overview": "Cement is the glue, sand fills the gaps, and aggregate gives bulk and strength. Use 1:2:3 for general slabs and patios, the stronger 1:1.5:3 for driveways and heavy loads, and lean 1:3:6 only for footings, fill, and base layers. Measure parts with the same bucket, level every time. Keep water near a 0.50 water-cement ratio, because extra water makes placing easier and concrete weaker.",
+    "conclusion": "Match the ratio to the load, measure every part the same way, and go easy on the water. A good ratio with flooded mixing or dry curing still gives weak concrete. The recipe is only half the job.",
+    "sources": [
+      {
+        "name": "IS 456 nominal mix grades",
+        "note": "M10 is 1:3:6, M15 is 1:2:4, and M20 is 1:1.5:3, with the grade number as target 28-day strength in MPa.",
+        "url": "https://www.bis.gov.in"
+      },
+      {
+        "name": "Portland Cement Association, water-cement ratio guidance",
+        "note": "Lower water-cement ratio gives stronger, more durable concrete; about 0.50 is a common working target.",
+        "url": "https://www.cement.org"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the 1:2:3 concrete mix ratio?",
+        "answer": "One part cement, two parts sand, and three parts aggregate by volume. It is the standard general-purpose mix for slabs, paths, and patios."
+      },
+      {
+        "question": "What concrete mix ratio should I use for a slab?",
+        "answer": "1:2:3 works for most slabs. For a driveway or a floor that takes heavy loads, use the stronger 1:1.5:3 mix."
+      },
+      {
+        "question": "What is a 1:3:6 concrete mix used for?",
+        "answer": "Lean mix for footings, fill, and base layers. It uses less cement, so it is weaker. Use it for footings and fill, not for slabs that take foot or vehicle traffic."
+      },
+      {
+        "question": "How much water do I add to concrete?",
+        "answer": "Only enough to mix it and place it. Less water makes stronger concrete, but the mix gets stiffer and harder to work."
+      },
+      {
+        "question": "How much cement, sand, and aggregate are in one cubic yard at 1:2:3?",
+        "answer": "About 4.5 cubic feet of cement, 9.0 cubic feet of sand, and 13.5 cubic feet of aggregate. That is the 1:2:3 split of 27 cubic feet."
+      }
+    ],
+    "related_tools": [
+      "footing",
+      "slab",
+      "column"
+    ],
+    "related_guides": [
+      "bags",
+      "curing-time"
+    ]
+  },
+  "thickness": {
+    "title": "How Thick Should a Concrete Slab Be? | concretecalc.",
+    "description": "4 inches for patios and walkways, 5-6 inches for driveways, 6 inches or more for heavy loads. How thickness changes your yardage.",
+    "h1": "How thick should a concrete slab be?",
+    "h1_accent": "thick",
+    "intro_direct": "Four inches is enough for patios, walkways, and shed floors. Driveways need 5 to 6 inches, and RV pads or shop floors need 6 inches or more, usually with reinforcement.",
+    "overview": "Match thickness to the heaviest load the slab will carry, not the everyday one. Every extra inch adds volume over the whole footprint: on 400 square feet, going from 4 to 6 inches grows the order from 4.94 to 7.41 cubic yards, 50 percent more concrete. Reinforcement holds cracks together but does not change the volume, and it is not a reason to pour thinner.",
+    "conclusion": "Pick thickness by load, build a compacted base under it, and add steel on driveways and heavy slabs. Nobody regrets the extra inch. Plenty of people regret the missing one.",
+    "sources": [
+      {
+        "name": "Portland Cement Association, concrete driveway guidance",
+        "note": "Heavier vehicles call for thicker driveway slabs, commonly 5 inches and up, with thickened edges where wheels run near the edge.",
+        "url": "https://www.cement.org"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How thick should a patio slab be?",
+        "answer": "4 inches is enough for a patio. It only takes foot traffic and light furniture."
+      },
+      {
+        "question": "How thick should a driveway slab be?",
+        "answer": "5 to 6 inches. Use 5 inches for cars and 6 inches if heavier vehicles will use it."
+      },
+      {
+        "question": "How thick should a slab be for an RV?",
+        "answer": "6 inches or more, usually with reinforcement. An RV is far heavier than a car, so the slab needs the extra depth."
+      },
+      {
+        "question": "Can a concrete slab be too thick?",
+        "answer": "A thicker slab is stronger, but it costs more concrete. Match the thickness to the load instead of pouring extra everywhere."
+      },
+      {
+        "question": "Does a thicker slab need reinforcement?",
+        "answer": "Thicker slabs for heavy loads usually have rebar or mesh. Reinforcement holds cracks together — it does not change the amount of concrete you need."
+      }
+    ],
+    "related_tools": [
+      "slab",
+      "curb",
+      "footing"
+    ],
+    "related_guides": [
+      "cost",
+      "curing-time"
+    ]
+  },
+  "weight": {
+    "title": "How Much Does a Yard of Concrete Weigh? | concretecalc.",
+    "description": "One cubic yard of concrete weighs about 4,050 pounds - just over 2 tons. Standard, reinforced, and lightweight weights inside.",
+    "h1": "How much does a yard of concrete weigh?",
+    "h1_accent": "weigh",
+    "intro_direct": "One cubic yard of standard concrete weighs about 4,050 pounds, just over 2 tons. That is 150 pounds per cubic foot times 27 cubic feet.",
+    "overview": "Standard concrete weighs about 150 pounds per cubic foot, reinforced about 156, and lightweight about 110. Per cubic yard that is 4,050, 4,212, and 2,970 pounds. A 10 by 10 foot slab at 4 inches thick already weighs about 5,000 pounds. Weight decides form bracing, trailer loads, disposal cost, and the pressure your soil carries.",
+    "conclusion": "Respect the 4,050 pounds. Brace forms for it, check trailer ratings against it, and compact the base that has to carry it. Concrete weight is never a trivia number on a real job.",
+    "sources": [
+      {
+        "name": "ACI 318 normal-weight concrete density",
+        "note": "About 150 pounds per cubic foot is the standard planning density for normal-weight concrete; reinforced and lightweight values are the common unit-weight allowances.",
+        "url": "https://www.concrete.org"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a cubic yard of concrete weigh?",
+        "answer": "About 4,050 pounds, just over 2 tons, for standard concrete at 150 pounds per cubic foot."
+      },
+      {
+        "question": "How much does concrete weigh per cubic foot?",
+        "answer": "About 150 pounds for standard concrete. Reinforced concrete is about 156 pounds per cubic foot, and lightweight concrete is about 110 pounds."
+      },
+      {
+        "question": "How much does a cubic meter of concrete weigh?",
+        "answer": "About 5,297 pounds for standard concrete. A cubic meter holds 35.31 cubic feet, and 150 × 35.31 = 5,296.5."
+      },
+      {
+        "question": "How many tons is a yard of concrete?",
+        "answer": "Just over 2 tons. 4,050 ÷ 2,000 = 2.03 tons."
+      },
+      {
+        "question": "Does rebar make concrete heavier?",
+        "answer": "A little. Reinforced concrete weighs about 156 pounds per cubic foot, so a yard is 4,212 pounds instead of 4,050."
+      }
+    ],
+    "related_tools": [
+      "cubic-yard",
+      "slab",
+      "wall"
+    ],
+    "related_guides": [
+      "cubic-feet-in-a-yard",
+      "bags"
+    ]
+  }
 }

@@ -24,6 +24,7 @@ import diagrams  # noqa: E402
 
 BASE = "https://codeshifter-git.github.io/concretecalc"
 UPDATED = "December 11, 2026"
+UPDATED_ISO = "2026-12-11"
 LASTMOD = "2026-12-11"
 CSS_V = "3"
 
@@ -258,7 +259,12 @@ def sources_block(sources):
     items = ""
     for s in sources:
         if isinstance(s, dict):
-            items += f"        <li><strong>{esc(s['name'])}</strong> - {esc(s['note'])}</li>\n"
+            name = esc(s['name'])
+            if s.get('url'):
+                name = f'<a href="{esc(s["url"])}" rel="noopener" target="_blank"><strong>{name}</strong></a>'
+            else:
+                name = f"<strong>{name}</strong>"
+            items += f"        <li>{name} - {esc(s['note'])}</li>\n"
         else:
             items += f"        <li>{esc(s)}</li>\n"
     return f"""<div class="sources" data-reveal>
@@ -362,7 +368,7 @@ def build_home():
         <li><span class="check" aria-hidden="true">✓</span> No sign-up</li>
         <li><span class="check" aria-hidden="true">✓</span> Yards + bags + cost</li>
       </ul>
-      <p class="freshness">Updated: {UPDATED}</p>
+      <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
     </div>
     <div class="hero-visual">
       <div class="rings">{diagrams.rings_svg()}</div>
@@ -609,7 +615,7 @@ def build_tool(p):
     <div class="rings">{diagrams.rings_svg()}</div>
     <h1>{esc(h1_accent)}<span class="accent">.</span></h1>
     <p class="direct-answer">{esc(x['scenario_opener'])} <strong>{esc(p['geo'])}</strong></p>
-    <p class="freshness">Updated: {UPDATED}</p>
+    <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time> · By the <a href="../about/">concretecalc team</a></p>
   </div>
 </section>
 
@@ -726,7 +732,7 @@ def build_guides_index():
     <div class="rings">{diagrams.rings_svg()}</div>
     <h1>Concrete guides<span class="accent">.</span></h1>
     <p class="direct-answer">When you are not sure how many bags to buy, how thick to pour, or when you can drive on it, start here. <strong>Seven short guides with real numbers, no jargon.</strong></p>
-    <p class="freshness">Updated: {UPDATED}</p>
+    <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
   </div>
 </section>
 
@@ -794,7 +800,7 @@ def build_guide(slug):
     <div class="rings">{diagrams.rings_svg()}</div>
     <h1>{h1_html}</h1>
     <p class="direct-answer"><strong>{esc(g['intro_direct'])}</strong></p>
-    <p class="freshness">Updated: {UPDATED}</p>
+    <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time> · By the <a href="../../about/">concretecalc team</a></p>
   </div>
 </section>
 
@@ -864,7 +870,7 @@ def build_legal(slug):
   <div class="container">
     <div class="rings">{diagrams.rings_svg()}</div>
     <h1>{esc(h1)}<span class="accent">.</span></h1>
-    <p class="freshness">Updated: {UPDATED}</p>
+    <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
   </div>
 </section>
 
@@ -931,6 +937,7 @@ Allow: /
 Content-Signal: search=yes, ai-train=no
 
 Sitemap: {BASE}/sitemap.xml
+# llms.txt: {BASE}/llms.txt
 """
 
 

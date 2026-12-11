@@ -4,3 +4,4 @@ Allow: /
 Content-Signal: search=yes, ai-train=no
 
 Sitemap: https://codeshifter-git.github.io/concretecalc/sitemap.xml
+# llms.txt: https://codeshifter-git.github.io/concretecalc/llms.txt

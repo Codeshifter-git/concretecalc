@@ -1,0 +1,27 @@
+# concretecalc
+
+> Free concrete calculators for slabs, footings, walls, columns, stairs, curbs, sonotubes and cubic yards. Every tool gives volume in cubic yards, feet and meters, bag counts, weight and cost, with a multi-pour job total. No sign-up.
+
+## Calculators
+- [Concrete Calculator](https://codeshifter-git.github.io/concretecalc/): all 8 shapes in one tool
+- [Concrete Slab Calculator](https://codeshifter-git.github.io/concretecalc/slab/)
+- [Concrete Footing Calculator](https://codeshifter-git.github.io/concretecalc/footing/)
+- [Concrete Wall Calculator](https://codeshifter-git.github.io/concretecalc/wall/)
+- [Concrete Column Calculator](https://codeshifter-git.github.io/concretecalc/column/)
+- [Concrete Stairs Calculator](https://codeshifter-git.github.io/concretecalc/stairs/)
+- [Curb and Gutter Calculator](https://codeshifter-git.github.io/concretecalc/curb/)
+- [Sonotube Calculator](https://codeshifter-git.github.io/concretecalc/sonotube/)
+- [Cubic Yard Calculator](https://codeshifter-git.github.io/concretecalc/cubic-yard/)
+
+## Guides
+- [How many bags of concrete do I need?](https://codeshifter-git.github.io/concretecalc/guides/bags/)
+- [Concrete mix ratio 1:2:3](https://codeshifter-git.github.io/concretecalc/guides/mix-ratio/)
+- [How thick should a concrete slab be?](https://codeshifter-git.github.io/concretecalc/guides/thickness/)
+- [Concrete curing time](https://codeshifter-git.github.io/concretecalc/guides/curing-time/)
+- [How much does concrete weigh?](https://codeshifter-git.github.io/concretecalc/guides/weight/)
+- [Concrete cost per cubic yard](https://codeshifter-git.github.io/concretecalc/guides/cost/)
+- [Cubic feet in a cubic yard](https://codeshifter-git.github.io/concretecalc/guides/cubic-feet-in-a-yard/)
+
+## About
+- [About and editorial policy](https://codeshifter-git.github.io/concretecalc/about/)
+- [Contact](https://codeshifter-git.github.io/concretecalc/contact/)
