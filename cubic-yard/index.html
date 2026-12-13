@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111111'/%3E%3Ctext x='14' y='21' font-family='monospace' font-size='12' font-weight='700' text-anchor='middle' fill='%23ffffff'%3Ecc%3C/text%3E%3Ccircle cx='25' cy='21' r='2.4' fill='%233b00c9'/%3E%3C/svg%3E">
-<meta name="description" content="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters — plus bag counts.">
+<meta name="description" content="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters, plus bag counts.">
 <title>Cubic Yard Calculator | concretecalc.</title>
 <link rel="canonical" href="https://codeshifter-git.github.io/concretecalc/cubic-yard/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="concretecalc.">
 <meta property="og:title" content="Cubic Yard Calculator | concretecalc.">
-<meta property="og:description" content="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters — plus bag counts.">
+<meta property="og:description" content="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters, plus bag counts.">
 <meta property="og:url" content="https://codeshifter-git.github.io/concretecalc/cubic-yard/">
 <meta property="og:image" content="https://codeshifter-git.github.io/concretecalc/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cubic Yard Calculator | concretecalc.">
-<meta name="twitter:description" content="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters — plus bag counts.">
+<meta name="twitter:description" content="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters, plus bag counts.">
 <meta name="twitter:image" content="https://codeshifter-git.github.io/concretecalc/og.png">
 <script>document.documentElement.classList.add("js");</script>
 <link rel="preload" href="../fonts/geist-700-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -33,7 +33,7 @@
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "inLanguage": "en",
-  "description": "Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters — plus bag counts."
+  "description": "Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters, plus bag counts."
 }
 </script>
 <script type="application/ld+json">
@@ -78,7 +78,7 @@
       "name": "Is this cubic yard calculator free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."
+        "text": "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."
       }
     }
   ]
@@ -133,7 +133,7 @@
     {
       "@type": "HowToStep",
       "name": "Work out the bags",
-      "text": "Divide the cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet, so round up to whole bags. 33.33 ft³ ÷ 0.60 = 55.56 → 56 bags"
+      "text": "Divide the cubic feet by what one bag fills, its yield. An 80-lb bag fills 0.60 cubic feet, so round up to whole bags. 33.33 ft³ ÷ 0.60 = 55.56 → 56 bags"
     }
   ]
 }
@@ -171,8 +171,9 @@
   <div class="container">
     <div class="rings"><svg viewBox="0 0 980 980" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="490" cy="490" r="150" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="250" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="350" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="460" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="140" r="7" fill="#3b00c9"/><circle cx="840" cy="490" r="7" fill="#3b00c9"/><circle cx="243" cy="737" r="5" fill="#9d8cff"/></svg></div>
     <h1>Cubic Yard Calculator<span class="accent">.</span></h1>
-    <p class="direct-answer">When a supplier quotes you in cubic yards, say for a 10 by 10 foot area poured 4 inches deep, the yard is the unit that decides the bill. It helps to know what one actually is. <strong>A 10 ft by 10 ft area at 4 inches deep is 33.33 cubic feet. That is 1.23 cubic yards, or 0.94 cubic meters. One cubic yard always holds 27 cubic feet.</strong></p>
-    <p class="freshness">Updated: <time datetime="2026-12-11">December 11, 2026</time> · By the <a href="../about/">concretecalc team</a></p>
+    <p class="direct-answer">Say a supplier quotes you in cubic yards for a 10 by 10 foot area, poured 4 inches deep. That yard is the unit that decides your bill. It helps to know what one actually is.</p>
+    <p class="direct-answer"><strong>A 10 ft by 10 ft area at 4 inches deep is 33.33 cubic feet. That is 1.23 cubic yards, or 0.94 cubic meters. One cubic yard always holds 27 cubic feet.</strong></p>
+    <p class="freshness">Updated: <time datetime="2026-12-13">December 13, 2026</time> · By the <a href="../about/">concretecalc team</a></p>
   </div>
 </section>
 
@@ -181,7 +182,7 @@
     <div>
       <div class="calc-card" id="calculator">
         <div class="calc-card-head">
-          <span class="live-indicator"><span></span> Ready — type a number</span>
+          <span class="live-indicator"><span></span> Ready. Type a number</span>
           <button class="reset-button" type="button" id="reset-button">Reset <span aria-hidden="true">↺</span></button>
         </div>
         <div class="calc-card-body">
@@ -255,7 +256,9 @@
     <div class="ad-slot" aria-hidden="true"><span>Advertisement</span></div>
       <div style="margin-top:48px"><div class="overview-card" data-reveal>
       <div class="ov-label">Overview</div>
-      <p>A cubic yard is a cube 3 feet on each side, so it holds 27 cubic feet. Multiply length by width by depth, all in feet, to get cubic feet, then divide by 27: that 10 by 10 area at 4 inches deep is 33.33 cubic feet, or 1.23 cubic yards, or 0.94 cubic meters. One cubic yard is 0.765 cubic meters, and one cubic meter is 1.31 cubic yards. The calculator shows all three units plus the bag count, so a quote in yards, a plan in meters, and a store shelf in bags all line up.</p>
+      <p>A cubic yard is a cube 3 feet on each side. So it holds 27 cubic feet. Multiply length by width by depth, all in feet, and you get cubic feet. Divide by 27 for cubic yards.</p>
+      <p>That 10 by 10 area at 4 inches deep is 33.33 cubic feet, or 1.23 cubic yards, or 0.94 cubic meters. One cubic yard is 0.765 cubic meters, and one cubic meter is 1.31 cubic yards. The calculator shows all three units plus the bag count.</p>
+      <p>A quote in yards, a plan in meters, a store shelf in bags. They all line up.</p>
     </div></div>
       <figure class="diagram" data-reveal>
       <svg viewBox="0 0 760 340" role="img" aria-label="One cubic yard of concrete shown as a cube 3 feet on every side, 27 cubic feet, about 4050 pounds" xmlns="http://www.w3.org/2000/svg"><polygon points="230,90 480,90 560,170 310,170" fill="#eef0ff" stroke="#111111" stroke-width="2"/><polygon points="310,170 560,170 560,300 310,300" fill="#dfe3ff" stroke="#111111" stroke-width="2"/><polygon points="230,90 310,170 310,300 230,220" fill="#cdd4ff" stroke="#111111" stroke-width="2"/><line x1="230" y1="62" x2="480" y2="62" stroke="#3b00c9" stroke-width="1.5"/><line x1="230" y1="57" x2="230" y2="67" stroke="#3b00c9" stroke-width="1.5"/><line x1="480" y1="57" x2="480" y2="67" stroke="#3b00c9" stroke-width="1.5"/><text x="355.0" y="53" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">3 ft</text><line x1="600" y1="170" x2="600" y2="300" stroke="#3b00c9" stroke-width="1.5"/><line x1="595" y1="170" x2="605" y2="170" stroke="#3b00c9" stroke-width="1.5"/><line x1="595" y1="300" x2="605" y2="300" stroke="#3b00c9" stroke-width="1.5"/><text x="612" y="240.0" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">3 ft</text><text x="435" y="242" text-anchor="middle" font-family="Geist, sans-serif" font-size="26" font-weight="700" fill="#111111">1 yd³</text><text x="435" y="272" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#555555">27 ft³ · 0.765 m³ · 4,050 lb</text></svg>
@@ -288,7 +291,7 @@
       <p class="section-sub">Tap one and the calculator fills itself in.</p>
     </div>
     <div class="example-strip" data-reveal>
-      <button type="button" class="example-card" data-length="10" data-lengthUnit="ft" data-width="10" data-widthUnit="ft" data-depth="4" data-depthUnit="in"><span class="example-symbol" aria-hidden="true">▦</span><span class="example-text"><span class="example-title">Slab pour</span><span class="example-sub">10 × 10 ft · 4 in — 1.23 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-length="12" data-lengthUnit="ft" data-width="12" data-widthUnit="ft" data-depth="6" data-depthUnit="in"><span class="example-symbol" aria-hidden="true">⌂</span><span class="example-text"><span class="example-title">Deep pour</span><span class="example-sub">12 × 12 ft · 6 in — 2.67 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-length="5" data-lengthUnit="ft" data-width="5" data-widthUnit="ft" data-depth="4" data-depthUnit="in"><span class="example-symbol" aria-hidden="true">▤</span><span class="example-text"><span class="example-title">Small pad</span><span class="example-sub">5 × 5 ft · 4 in — 0.31 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
+      <button type="button" class="example-card" data-length="10" data-lengthUnit="ft" data-width="10" data-widthUnit="ft" data-depth="4" data-depthUnit="in"><span class="example-symbol" aria-hidden="true">▦</span><span class="example-text"><span class="example-title">Slab pour</span><span class="example-sub">10 × 10 ft · 4 in - 1.23 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-length="12" data-lengthUnit="ft" data-width="12" data-widthUnit="ft" data-depth="6" data-depthUnit="in"><span class="example-symbol" aria-hidden="true">⌂</span><span class="example-text"><span class="example-title">Deep pour</span><span class="example-sub">12 × 12 ft · 6 in - 2.67 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-length="5" data-lengthUnit="ft" data-width="5" data-widthUnit="ft" data-depth="4" data-depthUnit="in"><span class="example-symbol" aria-hidden="true">▤</span><span class="example-text"><span class="example-title">Small pad</span><span class="example-sub">5 × 5 ft · 4 in - 0.31 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
     </div>
   </div>
 </section>
@@ -297,7 +300,7 @@
   <div class="container">
     <div class="section-head" data-reveal>
       <h2>Cubic feet to cubic yards</h2>
-      <p class="section-sub">One cubic yard holds 27 cubic feet. Read the cubic feet on the left, the cubic yards on the right — and back again.</p>
+      <p class="section-sub">One cubic yard holds 27 cubic feet. Read the cubic feet on the left, the cubic yards on the right, and back again.</p>
     </div>
     <div class="table-wrap" data-reveal>
       <table class="scale-table">
@@ -323,11 +326,11 @@
       <div class="formula-card"><span>The formulas you need</span><strong>Volume = length × width × depth</strong><strong>Cubic yards = cubic feet ÷ 27</strong><strong>Cubic meters = cubic feet × 0.0283168</strong><small>1 yd³ = 27 ft³ = 0.765 m³. 1 m³ = 1.31 yd³ = 35.31 ft³.</small></div>
     </div>
     <div class="guide-steps">
-      <article class="guide-step" data-reveal><span class="step-number">01</span><div><h3>Turn every size into feet</h3><p>Length, width, and depth must all be in feet before you multiply. Divide inches by 12. 4 inches is 0.33 feet.</p><span class="step-equation">4 in ÷ 12 = 0.33 ft</span></div></article><article class="guide-step" data-reveal><span class="step-number">02</span><div><h3>Multiply to get cubic feet</h3><p>Length times width times depth gives cubic feet.</p><span class="step-equation">10 ft × 10 ft × 0.33 ft = 33.33 ft³</span></div></article><article class="guide-step" data-reveal><span class="step-number">03</span><div><h3>Divide by 27 for cubic yards</h3><p>One cubic yard holds 27 cubic feet, so divide the cubic feet by 27.</p><span class="step-equation">33.33 ft³ ÷ 27 = 1.23 yd³</span></div></article><article class="guide-step" data-reveal><span class="step-number">04</span><div><h3>Multiply for cubic meters</h3><p>One cubic foot is 0.0283168 cubic meters. Multiply the cubic feet by that number.</p><span class="step-equation">33.33 ft³ × 0.0283168 = 0.94 m³</span></div></article><article class="guide-step" data-reveal><span class="step-number">05</span><div><h3>Work out the bags</h3><p>Divide the cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet, so round up to whole bags.</p><span class="step-equation">33.33 ft³ ÷ 0.60 = 55.56 → 56 bags</span></div></article>
+      <article class="guide-step" data-reveal><span class="step-number">01</span><div><h3>Turn every size into feet</h3><p>Length, width, and depth must all be in feet before you multiply. Divide inches by 12. 4 inches is 0.33 feet.</p><span class="step-equation">4 in ÷ 12 = 0.33 ft</span></div></article><article class="guide-step" data-reveal><span class="step-number">02</span><div><h3>Multiply to get cubic feet</h3><p>Length times width times depth gives cubic feet.</p><span class="step-equation">10 ft × 10 ft × 0.33 ft = 33.33 ft³</span></div></article><article class="guide-step" data-reveal><span class="step-number">03</span><div><h3>Divide by 27 for cubic yards</h3><p>One cubic yard holds 27 cubic feet, so divide the cubic feet by 27.</p><span class="step-equation">33.33 ft³ ÷ 27 = 1.23 yd³</span></div></article><article class="guide-step" data-reveal><span class="step-number">04</span><div><h3>Multiply for cubic meters</h3><p>One cubic foot is 0.0283168 cubic meters. Multiply the cubic feet by that number.</p><span class="step-equation">33.33 ft³ × 0.0283168 = 0.94 m³</span></div></article><article class="guide-step" data-reveal><span class="step-number">05</span><div><h3>Work out the bags</h3><p>Divide the cubic feet by what one bag fills, its yield. An 80-lb bag fills 0.60 cubic feet, so round up to whole bags.</p><span class="step-equation">33.33 ft³ ÷ 0.60 = 55.56 → 56 bags</span></div></article>
     </div>
     <div class="conclusion" data-reveal>
       <h2>The short version</h2>
-      <p>Turn every size into feet before you multiply, divide by 27, and you have the number suppliers order by. Everything else, bags and meters included, is that same volume in different words.</p>
+      <p>Turn every size into feet before you multiply. Divide by 27. That&#x27;s the number suppliers order by. Bags and meters are the same volume in different words.</p>
     </div>
     <div class="sources" data-reveal>
       <h2>Sources</h2>
@@ -386,7 +389,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Is this cubic yard calculator free?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home.</p></div></div>
         </div>
       </div>
     </div>
@@ -404,7 +407,7 @@
         <span class="editorial-num">01</span>
         <span class="editorial-main">
           <h3>Concrete Slab Calculator</h3>
-          <span class="editorial-desc"><p>Length, width, and thickness for patios, driveways, and shed bases, turned into cubic yards, bags, weight, and cost.</p></span>
+          <span class="editorial-desc"><p>Patios, driveways, and shed bases. Type length, width, and thickness, get cubic yards, bags, weight, and cost.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -412,7 +415,7 @@
         <span class="editorial-num">02</span>
         <span class="editorial-main">
           <h3>Concrete Footing Calculator</h3>
-          <span class="editorial-desc"><p>Total run, width, and depth for the long strip of concrete under a wall, with waste for a hand-dug trench.</p></span>
+          <span class="editorial-desc"><p>The long strip of concrete under a wall. Total run, width, and depth, with extra waste for a hand-dug trench.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -420,7 +423,7 @@
         <span class="editorial-num">03</span>
         <span class="editorial-main">
           <h3>Sonotube Concrete Calculator</h3>
-          <span class="editorial-desc"><p>Tube diameter, depth, and count for deck posts, fence posts, and porch posts, in cubic feet, yards, and bags.</p></span>
+          <span class="editorial-desc"><p>Deck posts, fence posts, porch posts. Tube diameter, depth, and count, in cubic feet, yards, and bags.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -428,7 +431,7 @@
         <span class="editorial-num">04</span>
         <span class="editorial-main">
           <h3>Concrete Stairs Calculator</h3>
-          <span class="editorial-desc"><p>Width, tread, riser, and step count for a solid flight of steps, figured as a stack of blocks down to the ground.</p></span>
+          <span class="editorial-desc"><p>A solid flight of steps, figured as a stack of blocks all the way down to the ground. Width, tread, riser, step count.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -436,7 +439,7 @@
         <span class="editorial-num">05</span>
         <span class="editorial-main">
           <h3>Concrete Wall Calculator</h3>
-          <span class="editorial-desc"><p>Length, height, and thickness, minus the door and window openings, so holes with no concrete in them are not ordered.</p></span>
+          <span class="editorial-desc"><p>Length, height, and thickness, minus the door and window openings. You don&#x27;t order concrete for a doorway.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -444,7 +447,7 @@
         <span class="editorial-num">06</span>
         <span class="editorial-main">
           <h3>Concrete Curb Calculator</h3>
-          <span class="editorial-desc"><p>Run length, curb size, and gutter width for curb and gutter poured as one piece along a street or driveway edge.</p></span>
+          <span class="editorial-desc"><p>Curb and gutter poured as one piece along a street or driveway edge. Run length, curb size, gutter width.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -452,7 +455,7 @@
         <span class="editorial-num">07</span>
         <span class="editorial-main">
           <h3>Concrete Column Calculator</h3>
-          <span class="editorial-desc"><p>Round or square columns, one or many, from size and height to cubic yards, bags, weight, and cost.</p></span>
+          <span class="editorial-desc"><p>Round or square columns, one or a whole row. Size and height in, cubic yards, bags, weight, and cost out.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>

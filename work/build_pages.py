@@ -29,7 +29,7 @@ PAGES.append(dict(
     h1_sub="For patios, driveways, and shed bases.",
     geo="A 10 ft by 10 ft slab at 4 inches thick needs 1.23 cubic yards of concrete. That is 33.33 cubic feet. With 10% extra for waste, order 1.36 cubic yards.",
     aside_num="GOOD TO KNOW", aside_title="Measure twice, pour once.",
-    aside_text="Measure the length and width where the slab will go, and pick the thickness. The calculator turns it into cubic yards, bags, and weight — you do not have to work out the math.",
+    aside_text="Measure the length and width where the slab will go, and pick the thickness. The calculator turns it into cubic yards, bags, and weight, you don't have to work out the math.",
     fields=[
         dict(key="length", label="Length", value="10", unit="ft", kind="dim"),
         dict(key="width", label="Width", value="10", unit="ft", kind="dim"),
@@ -38,16 +38,16 @@ PAGES.append(dict(
     volume_js="v.length * v.width * v.thickness",
     dims_js="`${f.length} × ${f.width} × ${f.thickness}`",
     formula_js="`${fmtFt(v.length)} ft × ${fmtFt(v.width)} ft × ${fmtFt(v.thickness)} ft = ${fmt2(netFt3)} ft³ ÷ 27 = ${fmt2(netYd3)} yd³`",
-    context_js="`A ${dims} slab needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${fmtInt(weightLb)} lb of concrete.`",
+    context_js="`A ${dims} slab needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${fmtInt(weightLb)} lb of concrete.`",
     presets=[
         ("Patio 10×10 ft · 4 in", dict(length="10", lengthUnit="ft", width="10", widthUnit="ft", thickness="4", thicknessUnit="in")),
         ("Driveway 12×20 ft · 6 in", dict(length="12", lengthUnit="ft", width="20", widthUnit="ft", thickness="6", thicknessUnit="in")),
         ("Shed base 8×10 ft · 4 in", dict(length="8", lengthUnit="ft", width="10", widthUnit="ft", thickness="4", thicknessUnit="in")),
     ],
     examples=[
-        ("▦", "Patio slab", "10 × 10 ft · 4 in — 1.23 yd³", dict(length="10", lengthUnit="ft", width="10", widthUnit="ft", thickness="4", thicknessUnit="in")),
-        ("⌂", "Driveway slab", "12 × 20 ft · 6 in — 4.44 yd³", dict(length="12", lengthUnit="ft", width="20", widthUnit="ft", thickness="6", thicknessUnit="in")),
-        ("▤", "Shed base", "8 × 10 ft · 4 in — 0.99 yd³", dict(length="8", lengthUnit="ft", width="10", widthUnit="ft", thickness="4", thicknessUnit="in")),
+        ("▦", "Patio slab", "10 × 10 ft · 4 in - 1.23 yd³", dict(length="10", lengthUnit="ft", width="10", widthUnit="ft", thickness="4", thicknessUnit="in")),
+        ("⌂", "Driveway slab", "12 × 20 ft · 6 in - 4.44 yd³", dict(length="12", lengthUnit="ft", width="20", widthUnit="ft", thickness="6", thicknessUnit="in")),
+        ("▤", "Shed base", "8 × 10 ft · 4 in - 0.99 yd³", dict(length="8", lengthUnit="ft", width="10", widthUnit="ft", thickness="4", thicknessUnit="in")),
     ],
     table_title="How much ground does one cubic yard cover?",
     table_intro="One cubic yard covers less ground as the slab gets thicker. Read the thickness, then the square feet it covers. The math is 27 ÷ thickness in feet.",
@@ -64,7 +64,7 @@ PAGES.append(dict(
           </table>""",
     formula_card=["Volume = length × width × thickness", "Cubic yards = cubic feet ÷ 27", "Ordered yards = net yards × (1 + waste)"],
     formula_note="One cubic yard = 27 cubic feet = 0.765 cubic meters.",
-    guide_intro="A slab is a flat box. Its volume is length times width times thickness — then divide by 27 to get cubic yards.",
+    guide_intro="A slab is a flat box. Its volume is length times width times thickness, then divide by 27 to get cubic yards.",
     steps=[
         ("Measure length and width", "Measure the slab in feet, where it will go. A patio that is 10 ft long and 10 ft wide covers 100 square feet.", "10 ft × 10 ft = 100 sq ft"),
         ("Turn thickness into feet", "Thickness is often given in inches. Divide inches by 12 to get feet. 4 inches is 0.33 feet.", "4 in ÷ 12 = 0.33 ft"),
@@ -84,13 +84,13 @@ PAGES.append(dict(
         ("How much concrete do I need for a 10×10 slab?",
          "At 4 inches thick, a 10 ft by 10 ft slab needs 1.23 cubic yards, or 33.33 cubic feet. With 10% waste, order 1.36 cubic yards. At 6 inches thick, the same slab needs 1.85 cubic yards."),
         ("How thick should a concrete slab be?",
-         "A 4-inch slab suits a patio or walkway. A driveway or a slab that holds a car usually needs 6 inches. When in doubt, ask a local contractor — the right thickness depends on the soil and the load."),
+         "A 4-inch slab suits a patio or walkway. A driveway, anything a car sits on, usually needs 5 to 6 inches. When in doubt, ask a local contractor, the right thickness depends on the soil and the load."),
         ("How many bags of concrete do I need for a slab?",
          "Divide the ordered cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet, a 60-lb bag fills 0.45, a 50-lb bag fills 0.375, and a 40-lb bag fills 0.30. For the 10×10 ft slab at 4 in thick with 10% waste, that is 36.67 cubic feet, or 62 bags of 80-lb mix. The calculator shows all four bag sizes."),
         ("How many cubic yards do I need for a driveway?",
-         "It depends on the size and the thickness. A 12 ft by 20 ft driveway at 6 inches thick needs 4.44 cubic yards. Measure your own driveway, pick the thickness, and the calculator does the rest. For help picking a thickness, see the <a href=\"../guides/\">thickness guide</a>."),
+         "Size and thickness decide it. A 12 ft by 20 ft driveway at 6 inches thick needs 4.44 cubic yards. Measure your own driveway, pick the thickness, and the calculator does the rest. For help picking a thickness, see the <a href=\"../guides/\">thickness guide</a>."),
         ("Is this slab calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
@@ -112,16 +112,16 @@ PAGES.append(dict(
     volume_js="v.length * v.width * v.depth",
     dims_js="`${f.length} long × ${f.width} wide × ${f.depth} deep`",
     formula_js="`${fmtFt(v.length)} ft × ${fmtFt(v.width)} ft × ${fmtFt(v.depth)} ft = ${fmt2(netFt3)} ft³ ÷ 27 = ${fmt2(netYd3)} yd³`",
-    context_js="`A ${dims} footing needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${fmtInt(weightLb)} lb of concrete.`",
+    context_js="`A ${dims} footing needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${fmtInt(weightLb)} lb of concrete.`",
     presets=[
         ("House footing 40 ft · 18×12 in", dict(length="40", lengthUnit="ft", width="18", widthUnit="in", depth="12", depthUnit="in")),
         ("Garden wall 30 ft · 16×12 in", dict(length="30", lengthUnit="ft", width="16", widthUnit="in", depth="12", depthUnit="in")),
         ("Long run 60 ft · 24×12 in", dict(length="60", lengthUnit="ft", width="24", widthUnit="in", depth="12", depthUnit="in")),
     ],
     examples=[
-        ("▦", "House footing", "40 ft · 18×12 in — 2.22 yd³", dict(length="40", lengthUnit="ft", width="18", widthUnit="in", depth="12", depthUnit="in")),
-        ("▤", "Garden wall footing", "30 ft · 16×12 in — 1.48 yd³", dict(length="30", lengthUnit="ft", width="16", widthUnit="in", depth="12", depthUnit="in")),
-        ("⌂", "Long footing run", "60 ft · 24×12 in — 4.44 yd³", dict(length="60", lengthUnit="ft", width="24", widthUnit="in", depth="12", depthUnit="in")),
+        ("▦", "House footing", "40 ft · 18×12 in - 2.22 yd³", dict(length="40", lengthUnit="ft", width="18", widthUnit="in", depth="12", depthUnit="in")),
+        ("▤", "Garden wall footing", "30 ft · 16×12 in - 1.48 yd³", dict(length="30", lengthUnit="ft", width="16", widthUnit="in", depth="12", depthUnit="in")),
+        ("⌂", "Long footing run", "60 ft · 24×12 in - 4.44 yd³", dict(length="60", lengthUnit="ft", width="24", widthUnit="in", depth="12", depthUnit="in")),
     ],
     table_title="Footing volume per 10 ft of run",
     table_intro="Pick a width and a depth to see the concrete in 10 feet of footing. Multiply by your run: a 40 ft run is four times the 10 ft figure.",
@@ -152,21 +152,21 @@ PAGES.append(dict(
         ("Task 1: A footing is 25 ft long, 12 in wide, and 12 in deep. How many cubic yards?",
          "Work out the cubic yards for a 25 ft footing that is 12 inches wide and 12 inches deep, before waste.",
          "<strong>Solution:</strong> 12 in is 1 ft. 25 ft × 1 ft × 1 ft = 25 cubic feet. 25 ÷ 27 = 0.93 cubic yards."),
-        ("Task 2: The 40 ft footing at 18×12 in, with 10% waste — how many 80-lb bags?",
+        ("Task 2: The 40 ft footing at 18×12 in, with 10% waste, how many 80-lb bags?",
          "Take the 40 ft footing at 18 inches wide and 12 inches deep, add 10% waste, then work out the 80-lb bags. One 80-lb bag fills 0.60 cubic feet.",
          "<strong>Solution:</strong> Net volume is 60 cubic feet. With 10% waste that is 66 cubic feet. 66 ÷ 0.60 = 110 bags."),
     ],
     faqs=[
         ("How deep should a footing be?",
-         "It depends on your local building code and the frost line where you live. In cold places the footing must sit below the frost line so the ground cannot lift it. Check with your local building office before you dig — this calculator does not set the depth for you."),
+         "Your local building code and the frost line where you live decide it. In cold places the footing must sit below the frost line so the ground cannot lift it. Check with your local building office before you dig, this calculator doesn't set the depth for you."),
         ("What is the difference between a continuous footing and a spread footing?",
-         "A continuous footing runs in one long strip under a whole wall — that is what this calculator works out. A spread footing is a wide, flat pad under one post or column, spreading its load over a bigger patch of ground."),
+         "A continuous footing runs in one long strip under a whole wall, that is what this calculator works out. A spread footing is a wide, flat pad under one post or column, spreading its load over a bigger patch of ground."),
         ("How many bags of concrete do I need for a footing?",
-         "Divide the ordered cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. The 40 ft footing at 18×12 in is 60 cubic feet before waste, which is 100 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
+         "Divide your cubic feet by what one bag fills. That's the bag's yield: 0.60 cubic feet for an 80-lb bag. The 40 ft footing at 18×12 in is 60 cubic feet before waste, which is 100 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
         ("How much waste should I allow for a hand-dug footing?",
          "Allow 10–15%. Hand-dug trenches are never exact: the sides crumble, the bottom is uneven, and a little concrete always spills. Use 10% for a clean trench and 15% for rough ground."),
         ("Is this footing calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
@@ -179,7 +179,7 @@ PAGES.append(dict(
     h1_sub="For deck posts, fence posts, and porch posts.",
     geo="One 12-inch tube that is 4 feet deep takes 3.14 cubic feet of concrete. That is 0.12 cubic yards, or about 6 bags of 80-lb mix.",
     aside_num="GOOD TO KNOW", aside_title="One tube, one round column.",
-    aside_text="A sonotube is a round cardboard form. The concrete inside it is a cylinder, so the math uses the circle area — pi times the radius squared — times the depth.",
+    aside_text="A sonotube is a round cardboard form. The concrete inside it is a cylinder, so the math uses the circle area, pi times the radius squared, times the depth.",
     fields=[
         dict(key="diameter", label="Tube diameter", value="12", unit="in", kind="dim"),
         dict(key="depth", label="Depth", value="4", unit="ft", kind="dim"),
@@ -188,16 +188,16 @@ PAGES.append(dict(
     volume_js="Math.PI * Math.pow(v.diameter / 2, 2) * v.depth * v.quantity",
     dims_js="`${f.diameter} diameter × ${f.depth} deep`",
     formula_js="`π × ${fmtFt(v.diameter / 2)}² ft × ${fmtFt(v.depth)} ft × ${v.quantity} = ${fmt2(netFt3)} ft³`",
-    context_js="`${v.quantity} tube${v.quantity === 1 ? '' : 's'} at ${dims} take${v.quantity === 1 ? 's' : ''} ${fmt2(netFt3)} cubic feet. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${bags[80]} bags of 80-lb mix.`",
+    context_js="`${v.quantity} tube${v.quantity === 1 ? '' : 's'} at ${dims} take${v.quantity === 1 ? 's' : ''} ${fmt2(netFt3)} cubic feet. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${bags[80]} bags of 80-lb mix.`",
     presets=[
         ("Deck post 12 in × 4 ft", dict(diameter="12", diameterUnit="in", depth="4", depthUnit="ft", quantity="1")),
         ("Fence posts 8 in × 2 ft × 6", dict(diameter="8", diameterUnit="in", depth="2", depthUnit="ft", quantity="6")),
         ("Porch posts 10 in × 3 ft × 4", dict(diameter="10", diameterUnit="in", depth="3", depthUnit="ft", quantity="4")),
     ],
     examples=[
-        ("◉", "One deck post", "12 in × 4 ft · 1 tube — 3.14 ft³", dict(diameter="12", diameterUnit="in", depth="4", depthUnit="ft", quantity="1")),
-        ("▦", "Four porch posts", "10 in × 3 ft · 4 tubes — 6.54 ft³", dict(diameter="10", diameterUnit="in", depth="3", depthUnit="ft", quantity="4")),
-        ("▤", "Six fence posts", "8 in × 2 ft · 6 tubes — 4.19 ft³", dict(diameter="8", diameterUnit="in", depth="2", depthUnit="ft", quantity="6")),
+        ("◉", "One deck post", "12 in × 4 ft · 1 tube - 3.14 ft³", dict(diameter="12", diameterUnit="in", depth="4", depthUnit="ft", quantity="1")),
+        ("▦", "Four porch posts", "10 in × 3 ft · 4 tubes - 6.54 ft³", dict(diameter="10", diameterUnit="in", depth="3", depthUnit="ft", quantity="4")),
+        ("▤", "Six fence posts", "8 in × 2 ft · 6 tubes - 4.19 ft³", dict(diameter="8", diameterUnit="in", depth="2", depthUnit="ft", quantity="6")),
     ],
     table_title="Concrete in one tube",
     table_intro="Cubic feet in a single tube, by diameter and depth. Multiply by the number of tubes you are pouring.",
@@ -217,7 +217,7 @@ PAGES.append(dict(
         ("Work out the circle area", "Multiply pi by the radius squared. Pi is 3.1416.", "3.1416 × 0.5² ft = 0.79 sq ft"),
         ("Multiply by the depth", "Circle area times depth gives the volume of one tube in cubic feet.", "0.79 sq ft × 4 ft = 3.14 ft³"),
         ("Multiply by the number of tubes", "Pouring more than one tube? Multiply the one-tube volume by the count.", "3.14 ft³ × 4 tubes = 12.57 ft³"),
-        ("Divide by 27 for cubic yards", "One cubic yard holds 27 cubic feet, so divide the cubic feet by 27 — then add waste.", "12.57 ft³ ÷ 27 = 0.47 yd³"),
+        ("Divide by 27 for cubic yards", "One cubic yard holds 27 cubic feet, so divide the cubic feet by 27, then add waste.", "12.57 ft³ ÷ 27 = 0.47 yd³"),
     ],
     practice=[
         ("Task 1: One 10-inch tube, 3 ft deep. How many cubic feet, and how many 80-lb bags?",
@@ -233,11 +233,11 @@ PAGES.append(dict(
         ("How many bags of concrete do I need per tube?",
          "It depends on the tube size. A 12-inch tube 4 feet deep takes 3.14 cubic feet, which is 6 bags of 80-lb mix. A 10-inch tube 3 feet deep takes 1.64 cubic feet, which is 3 bags of 80-lb mix. The calculator shows all four bag sizes."),
         ("Should I subtract the volume of the post inside the tube?",
-         "No — the calculator counts the full tube, and that is the safe order. A 4×4 post inside the tube displaces only a little concrete, and the extra covers spills and an uneven hole. Order the full-tube figure."),
+         "No, the calculator counts the full tube, and that is the safe order. A 4×4 post inside the tube displaces only a little concrete, and the extra covers spills and an uneven hole. Order the full-tube figure."),
         ("How deep should a sonotube footing go?",
-         "It depends on your local building code and the frost line where you live. In cold places the footing must sit below the frost line so the ground cannot lift it. Check with your local building office before you dig."),
+         "Your local building code and the frost line where you live decide it. In cold places the footing must sit below the frost line so the ground cannot lift it. Check with your local building office before you dig."),
         ("Is this sonotube calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
@@ -250,7 +250,7 @@ PAGES.append(dict(
     h1_sub="Solid steps, from the first tread to the last.",
     geo="Five steps that are 4 feet wide, with 11-inch treads and 7-inch risers, need 1.19 cubic yards of concrete. That is 32.08 cubic feet. This treats the flight as solid concrete all the way down to the ground.",
     aside_num="GOOD TO KNOW", aside_title="Steps stack like a staircase of blocks.",
-    aside_text="Think of each step as a block. The bottom step is the widest, the top step is one block wide — so the blocks add up to 1 + 2 + 3 + 4 + 5 = 15 blocks for five steps.",
+    aside_text="Think of each step as a block. The bottom step is the widest, the top step is one block wide, so the blocks add up to 1 + 2 + 3 + 4 + 5 = 15 blocks for five steps.",
     fields=[
         dict(key="width", label="Width", value="4", unit="ft", kind="dim"),
         dict(key="tread", label="Tread depth", value="11", unit="in", kind="dim"),
@@ -260,16 +260,16 @@ PAGES.append(dict(
     volume_js="v.width * v.tread * v.riser * v.steps * (v.steps + 1) / 2",
     dims_js="`${f.width} wide · ${f.tread} tread · ${f.riser} riser`",
     formula_js="`${fmtFt(v.width)} ft × ${fmtFt(v.tread)} ft × ${fmtFt(v.riser)} ft × ${v.steps * (v.steps + 1) / 2} = ${fmt2(netFt3)} ft³`",
-    context_js="`${v.steps} steps at ${dims} need ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${fmtInt(weightLb)} lb of concrete.`",
+    context_js="`${v.steps} steps at ${dims} need ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${fmtInt(weightLb)} lb of concrete.`",
     presets=[
         ("Porch steps 4 ft · 5 steps", dict(width="4", widthUnit="ft", tread="11", treadUnit="in", riser="7", riserUnit="in", steps="5")),
         ("Garden steps 3 ft · 3 steps", dict(width="3", widthUnit="ft", tread="11", treadUnit="in", riser="7", riserUnit="in", steps="3")),
         ("Wide entry 5 ft · 8 steps", dict(width="5", widthUnit="ft", tread="12", treadUnit="in", riser="7", riserUnit="in", steps="8")),
     ],
     examples=[
-        ("▦", "Porch steps", "4 ft wide · 5 steps — 1.19 yd³", dict(width="4", widthUnit="ft", tread="11", treadUnit="in", riser="7", riserUnit="in", steps="5")),
-        ("⌂", "Garden steps", "3 ft wide · 3 steps — 0.36 yd³", dict(width="3", widthUnit="ft", tread="11", treadUnit="in", riser="7", riserUnit="in", steps="3")),
-        ("▤", "Wide entry steps", "5 ft wide · 8 steps — 3.89 yd³", dict(width="5", widthUnit="ft", tread="12", treadUnit="in", riser="7", riserUnit="in", steps="8")),
+        ("▦", "Porch steps", "4 ft wide · 5 steps - 1.19 yd³", dict(width="4", widthUnit="ft", tread="11", treadUnit="in", riser="7", riserUnit="in", steps="5")),
+        ("⌂", "Garden steps", "3 ft wide · 3 steps - 0.36 yd³", dict(width="3", widthUnit="ft", tread="11", treadUnit="in", riser="7", riserUnit="in", steps="3")),
+        ("▤", "Wide entry steps", "5 ft wide · 8 steps - 3.89 yd³", dict(width="5", widthUnit="ft", tread="12", treadUnit="in", riser="7", riserUnit="in", steps="8")),
     ],
     table_title="Stair volume by step count",
     table_intro="Concrete for a 4 ft wide flight with 11-inch treads and 7-inch risers. More steps add more than one step's worth, because each new step sits on top of the ones below it.",
@@ -292,13 +292,13 @@ PAGES.append(dict(
         ("Work out one block", "One block is one tread deep and one riser high, across the full width of the stairs.", "4 ft × 0.92 ft × 0.58 ft = 2.14 ft³"),
         ("Multiply blocks by block size", "15 blocks times one block gives the net volume in cubic feet.", "15 × 2.14 ft³ = 32.08 ft³"),
         ("Divide by 27 for cubic yards", "One cubic yard holds 27 cubic feet, so divide the cubic feet by 27.", "32.08 ft³ ÷ 27 = 1.19 yd³"),
-        ("Add waste, then order", "Steps have lots of corners and edges, so allow 10% waste — 15% if the forms are rough.", "1.19 yd³ × 1.10 = 1.31 yd³"),
+        ("Add waste, then order", "Steps have lots of corners and edges, so allow 10% waste - 15% if the forms are rough.", "1.19 yd³ × 1.10 = 1.31 yd³"),
     ],
     practice=[
         ("Task 1: A flight 3 ft wide, 11 in tread, 7 in riser, 4 steps. How many cubic yards?",
          "Work out the cubic yards for a 3 ft wide flight with 11-inch treads, 7-inch risers, and 4 steps, before waste.",
          "<strong>Solution:</strong> Blocks = 4 × 5 ÷ 2 = 10. One block is 3 ft × 0.92 ft × 0.58 ft = 1.60 cubic feet. 10 × 1.60 = 16.04 cubic feet. 16.04 ÷ 27 = 0.59 cubic yards."),
-        ("Task 2: Six steps, 4 ft wide, 11×7 in, with 10% waste — how many 80-lb bags?",
+        ("Task 2: Six steps, 4 ft wide, 11×7 in, with 10% waste, how many 80-lb bags?",
          "Take six steps at 4 ft wide with 11-inch treads and 7-inch risers, add 10% waste, then work out the 80-lb bags. One 80-lb bag fills 0.60 cubic feet.",
          "<strong>Solution:</strong> Net volume is 44.92 cubic feet. With 10% waste that is 49.41 cubic feet. 49.41 ÷ 0.60 = 82.35, so round up to 83 bags."),
     ],
@@ -306,13 +306,13 @@ PAGES.append(dict(
         ("How is the volume of concrete stairs worked out?",
          "The flight is treated as solid concrete all the way down to the ground. The volume is width × tread × riser × n(n+1)/2, where n is the number of steps. For 5 steps, n(n+1)/2 is 15. Divide the cubic feet by 27 to get cubic yards."),
         ("What size are a typical tread and riser?",
-         "A 7-inch riser and an 11-inch tread are common sizes for outdoor steps. The riser is the height of one step, and the tread is the flat part you stand on. Check your local building code — it sets the limits for riser height and tread depth."),
+         "A 7-inch riser and an 11-inch tread are common sizes for outdoor steps. The riser is the height of one step, and the tread is the flat part you stand on. Check your local building code, it sets the limits for riser height and tread depth."),
         ("Does this calculator count the steps as solid?",
-         "Yes. It treats the flight as solid concrete all the way down to the ground. If your steps are built over a hollow base or an existing slope, you will need less — use the solid figure as the safe order, or work out the fill under the steps separately."),
+         "Yes. It treats the flight as solid concrete all the way down to the ground. If your steps are built over a hollow base or an existing slope, you will need less, use the solid figure as the safe order, or work out the fill under the steps separately."),
         ("How many bags of concrete do I need for stairs?",
-         "Divide the ordered cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. Five steps at 4 ft wide with 11-inch treads and 7-inch risers need 32.08 cubic feet before waste, which is 54 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
+         "Divide your cubic feet by what one bag fills. That's the bag's yield: 0.60 cubic feet for an 80-lb bag. Five steps at 4 ft wide with 11-inch treads and 7-inch risers need 32.08 cubic feet before waste, which is 54 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
         ("Is this stairs calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
@@ -322,7 +322,7 @@ PAGES.append(dict(
     keyword="concrete wall calculator",
     eyebrow="The concrete wall calculator",
     h1_main="Concrete Wall Calculator.",
-    h1_sub="Length, height, and thickness — minus the openings.",
+    h1_sub="Length, height, and thickness, minus the openings.",
     geo="A wall 20 feet long and 8 feet high, 8 inches thick, with a 3 by 7 foot door, needs 3.43 cubic yards of concrete. That is 92.67 cubic feet after the door is taken out.",
     aside_num="GOOD TO KNOW", aside_title="Take the openings out first.",
     aside_text="A door or a window is a hole with no concrete in it. Work out the wall area, subtract the area of every opening, and only then multiply by the thickness.",
@@ -335,16 +335,16 @@ PAGES.append(dict(
     volume_js="(v.length * v.height - v.openings) * v.thickness",
     dims_js="`${f.length} long × ${f.height} high × ${f.thickness} thick`",
     formula_js="`(${fmtFt(v.length)} ft × ${fmtFt(v.height)} ft − ${fmt2(v.openings)} ft²) × ${fmtFt(v.thickness)} ft = ${fmt2(netFt3)} ft³`",
-    context_js="`A ${dims} wall, minus ${fmt2(v.openings)} sq ft of openings, needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${fmtInt(weightLb)} lb of concrete.`",
+    context_js="`A ${dims} wall, minus ${fmt2(v.openings)} sq ft of openings, needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${fmtInt(weightLb)} lb of concrete.`",
     presets=[
         ("Basement wall 20 ft · 8 ft · 8 in, one door", dict(length="20", lengthUnit="ft", height="8", heightUnit="ft", thickness="8", thicknessUnit="in", openings="21", openingsUnit="ft2")),
         ("Garden wall 30 ft · 8 ft · 8 in", dict(length="30", lengthUnit="ft", height="8", heightUnit="ft", thickness="8", thicknessUnit="in", openings="0", openingsUnit="ft2")),
         ("Shed wall 12 ft · 8 ft · 6 in, one door", dict(length="12", lengthUnit="ft", height="8", heightUnit="ft", thickness="6", thicknessUnit="in", openings="21", openingsUnit="ft2")),
     ],
     examples=[
-        ("▦", "Basement wall, one door", "20 × 8 ft · 8 in — 3.43 yd³", dict(length="20", lengthUnit="ft", height="8", heightUnit="ft", thickness="8", thicknessUnit="in", openings="21", openingsUnit="ft2")),
-        ("⌂", "Garden wall, no openings", "30 × 8 ft · 8 in — 5.93 yd³", dict(length="30", lengthUnit="ft", height="8", heightUnit="ft", thickness="8", thicknessUnit="in", openings="0", openingsUnit="ft2")),
-        ("▤", "Shed wall, one door", "12 × 8 ft · 6 in — 1.39 yd³", dict(length="12", lengthUnit="ft", height="8", heightUnit="ft", thickness="6", thicknessUnit="in", openings="21", openingsUnit="ft2")),
+        ("▦", "Basement wall, one door", "20 × 8 ft · 8 in - 3.43 yd³", dict(length="20", lengthUnit="ft", height="8", heightUnit="ft", thickness="8", thicknessUnit="in", openings="21", openingsUnit="ft2")),
+        ("⌂", "Garden wall, no openings", "30 × 8 ft · 8 in - 5.93 yd³", dict(length="30", lengthUnit="ft", height="8", heightUnit="ft", thickness="8", thicknessUnit="in", openings="0", openingsUnit="ft2")),
+        ("▤", "Shed wall, one door", "12 × 8 ft · 6 in - 1.39 yd³", dict(length="12", lengthUnit="ft", height="8", heightUnit="ft", thickness="6", thicknessUnit="in", openings="21", openingsUnit="ft2")),
     ],
     table_title="Wall volume per 10 ft of run, 8 ft high",
     table_intro="Concrete in 10 feet of wall at 8 feet high, with no openings. For a longer wall, multiply: a 20 ft wall is twice the 10 ft figure.",
@@ -379,11 +379,11 @@ PAGES.append(dict(
         ("How do I count door and window openings?",
          "Measure each opening and work out its area: width times height. A 3 by 7 foot door is 21 square feet. Add up the areas of all the doors and windows and type the total into the openings box. The calculator subtracts it from the wall area before working out the volume."),
         ("How thick should a concrete foundation wall be?",
-         "It depends on the design of the building and the soil it sits on, so a builder or an engineer should set the thickness. This calculator does not pick a thickness for you — type the thickness from your plan and it works out the concrete."),
+         "The building design and the soil under it decide that, so a builder or an engineer should set the thickness. This calculator doesn't pick a thickness for you, type the thickness from your plan and it works out the concrete."),
         ("How many bags of concrete do I need for a wall?",
-         "Divide the ordered cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. The 20 ft wall at 8 ft high and 8 inches thick, minus one door, is 92.67 cubic feet before waste, which is 155 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
+         "Divide your cubic feet by what one bag fills. That's the bag's yield: 0.60 cubic feet for an 80-lb bag. The 20 ft wall at 8 ft high and 8 inches thick, minus one door, is 92.67 cubic feet before waste, which is 155 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
         ("Is this wall calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
@@ -394,7 +394,7 @@ PAGES.append(dict(
     eyebrow="The concrete curb calculator",
     h1_main="Concrete Curb Calculator.",
     h1_sub="Curb and gutter, by the foot.",
-    geo="100 feet of curb and gutter — a 6 by 6 inch curb with an 18-inch gutter, 6 inches thick — needs 3.70 cubic yards of concrete. That is 100 cubic feet.",
+    geo="100 feet of curb and gutter, a 6 by 6 inch curb with an 18-inch gutter, 6 inches thick, needs 3.70 cubic yards of concrete. That is 100 cubic feet.",
     aside_num="GOOD TO KNOW", aside_title="Two shapes, one pour.",
     aside_text="A curb and gutter pour is two boxes side by side: the upright curb and the flat gutter. Work out each cross-section, add them, and multiply by the run length.",
     fields=[
@@ -407,16 +407,16 @@ PAGES.append(dict(
     volume_js="v.length * (v.curbWidth * v.curbHeight + v.gutterWidth * v.gutterThickness)",
     dims_js="`${f.length} of curb and gutter`",
     formula_js="`${fmtFt(v.length)} ft × (${fmtFt(v.curbWidth)} ft × ${fmtFt(v.curbHeight)} ft + ${fmtFt(v.gutterWidth)} ft × ${fmtFt(v.gutterThickness)} ft) = ${fmt2(netFt3)} ft³`",
-    context_js="`${dims} needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${fmtInt(weightLb)} lb of concrete.`",
+    context_js="`${dims} needs ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${fmtInt(weightLb)} lb of concrete.`",
     presets=[
         ("Street run 100 ft · 6×6 curb · 18 in gutter", dict(length="100", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="6", curbHeightUnit="in", gutterWidth="18", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
         ("Short run 50 ft · same sizes", dict(length="50", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="6", curbHeightUnit="in", gutterWidth="18", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
         ("Long run 200 ft · 6×8 curb · 24 in gutter", dict(length="200", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="8", curbHeightUnit="in", gutterWidth="24", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
     ],
     examples=[
-        ("▦", "Street run", "100 ft · 6×6 curb · 18 in gutter — 3.70 yd³", dict(length="100", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="6", curbHeightUnit="in", gutterWidth="18", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
-        ("⌂", "Short run", "50 ft · same sizes — 1.85 yd³", dict(length="50", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="6", curbHeightUnit="in", gutterWidth="18", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
-        ("▤", "Long run, wide gutter", "200 ft · 6×8 curb · 24 in gutter — 9.88 yd³", dict(length="200", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="8", curbHeightUnit="in", gutterWidth="24", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
+        ("▦", "Street run", "100 ft · 6×6 curb · 18 in gutter - 3.70 yd³", dict(length="100", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="6", curbHeightUnit="in", gutterWidth="18", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
+        ("⌂", "Short run", "50 ft · same sizes - 1.85 yd³", dict(length="50", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="6", curbHeightUnit="in", gutterWidth="18", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
+        ("▤", "Long run, wide gutter", "200 ft · 6×8 curb · 24 in gutter - 9.88 yd³", dict(length="200", lengthUnit="ft", curbWidth="6", curbWidthUnit="in", curbHeight="8", curbHeightUnit="in", gutterWidth="24", gutterWidthUnit="in", gutterThickness="6", gutterThicknessUnit="in")),
     ],
     table_title="Curb and gutter volume per 100 ft",
     table_intro="Concrete in 100 feet of curb and gutter for common size pairs. The curb is width × height, the gutter is width × thickness.",
@@ -452,11 +452,11 @@ PAGES.append(dict(
         ("What is curb and gutter?",
          "It is the concrete edge along a street. The curb is the upright edge that keeps cars off the sidewalk, and the gutter is the flat strip beside it that carries rain water to the drain. They are usually poured together as one piece."),
         ("What size is a standard curb and gutter?",
-         "Sizes vary by city — each city sets its own standard in its street rules, so there is no single standard size. A 6 by 6 inch curb with an 18-inch gutter at 6 inches thick is a common size, and it is the default on this page. Check your city rules before you order."),
+         "Sizes vary by city, each city sets its own standard in its street rules, so there is no single standard size. A 6 by 6 inch curb with an 18-inch gutter at 6 inches thick is a common size, and it is the default on this page. Check your city rules before you order."),
         ("How many bags of concrete do I need for curb and gutter?",
-         "Divide the ordered cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. 100 feet of curb and gutter at the default sizes is 100 cubic feet before waste, which is 167 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
+         "Divide your cubic feet by what one bag fills. That's the bag's yield: 0.60 cubic feet for an 80-lb bag. 100 feet of curb and gutter at the default sizes is 100 cubic feet before waste, which is 167 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
         ("Is this curb calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
@@ -480,16 +480,16 @@ PAGES.append(dict(
     volume_js="shape === 'round' ? Math.PI * Math.pow(v.diameter / 2, 2) * v.height * v.quantity : v.width * v.depth * v.height * v.quantity",
     dims_js="shape === 'round' ? `${f.diameter} diameter × ${f.height} high` : `${f.width} × ${f.depth} × ${f.height} high`",
     formula_js="shape === 'round' ? `π × ${fmtFt(v.diameter / 2)}² ft × ${fmtFt(v.height)} ft × ${v.quantity} = ${fmt2(netFt3)} ft³` : `${fmtFt(v.width)} ft × ${fmtFt(v.depth)} ft × ${fmtFt(v.height)} ft × ${v.quantity} = ${fmt2(netFt3)} ft³`",
-    context_js="`${v.quantity} ${shape === 'round' ? 'round' : 'square'} column${v.quantity === 1 ? '' : 's'} at ${dims} need${v.quantity === 1 ? 's' : ''} ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards — about ${fmtInt(weightLb)} lb of concrete.`",
+    context_js="`${v.quantity} ${shape === 'round' ? 'round' : 'square'} column${v.quantity === 1 ? '' : 's'} at ${dims} need${v.quantity === 1 ? 's' : ''} ${fmt2(netYd3)} cubic yards. With ${wastePct}% waste, order ${fmt2(ordYd3)} cubic yards, about ${fmtInt(weightLb)} lb of concrete.`",
     presets=[
         ("Square 1×1 ft · 10 ft", dict(shape="rect", width="1", widthUnit="ft", depth="1", depthUnit="ft", height="10", heightUnit="ft", quantity="1")),
         ("Round 12 in · 10 ft", dict(shape="round", diameter="12", diameterUnit="in", height="10", heightUnit="ft", quantity="1")),
         ("Two square 2×2 ft · 8 ft", dict(shape="rect", width="2", widthUnit="ft", depth="2", depthUnit="ft", height="8", heightUnit="ft", quantity="2")),
     ],
     examples=[
-        ("▦", "Square column", "1 × 1 ft · 10 ft — 0.37 yd³", dict(shape="rect", width="1", widthUnit="ft", depth="1", depthUnit="ft", height="10", heightUnit="ft", quantity="1")),
-        ("◉", "Round column", "12 in dia · 10 ft — 0.29 yd³", dict(shape="round", diameter="12", diameterUnit="in", height="10", heightUnit="ft", quantity="1")),
-        ("▤", "Two square columns", "2 × 2 ft · 8 ft × 2 — 2.37 yd³", dict(shape="rect", width="2", widthUnit="ft", depth="2", depthUnit="ft", height="8", heightUnit="ft", quantity="2")),
+        ("▦", "Square column", "1 × 1 ft · 10 ft - 0.37 yd³", dict(shape="rect", width="1", widthUnit="ft", depth="1", depthUnit="ft", height="10", heightUnit="ft", quantity="1")),
+        ("◉", "Round column", "12 in dia · 10 ft - 0.29 yd³", dict(shape="round", diameter="12", diameterUnit="in", height="10", heightUnit="ft", quantity="1")),
+        ("▤", "Two square columns", "2 × 2 ft · 8 ft × 2 - 2.37 yd³", dict(shape="rect", width="2", widthUnit="ft", depth="2", depthUnit="ft", height="8", heightUnit="ft", quantity="2")),
     ],
     table_title="Concrete in one column",
     table_intro="Cubic feet and cubic yards in a single column. Multiply by the number of columns you are pouring.",
@@ -524,19 +524,19 @@ PAGES.append(dict(
     ],
     faqs=[
         ("What is the difference between a round and a square column?",
-         "Only the shape of the cross-section. A square column is width times depth times height. A round column is the circle area — pi times the radius squared — times height. A round 12-inch column holds less concrete than a square 1 by 1 foot column of the same height: 7.85 cubic feet against 10 cubic feet."),
+         "Only the shape of the cross-section. A square column is width times depth times height. A round column is the circle area, pi times the radius squared, times height. A round 12-inch column holds less concrete than a square 1 by 1 foot column of the same height: 7.85 cubic feet against 10 cubic feet."),
         ("How many bags of concrete do I need per column?",
-         "Divide the column volume by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. A square 1 by 1 foot column at 10 feet tall is 10 cubic feet, which is 17 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
+         "Divide the column volume by what one bag fills, its yield. An 80-lb bag fills 0.60 cubic feet. A square 1 by 1 foot column at 10 feet tall is 10 cubic feet, which is 17 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."),
         ("Does rebar change how much concrete I need?",
-         "No, not in any way that matters for ordering. The steel bars take up a tiny part of the column, far less than the waste allowance. Work out the full volume and add the usual 10% waste."),
+         "No, not in any way that matters for ordering. Rebar is the steel bars inside the column, and they take up a tiny part of it, far less than the waste allowance. Work out the full volume and add the usual 10% waste."),
         ("Is this column calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
 ))
 
 PAGES.append(dict(
     slug="cubic-yard", title="Cubic Yard Calculator | concretecalc.",
-    desc="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters — plus bag counts.",
+    desc="Cubic yard calculator: enter length, width, and depth to get cubic yards, cubic feet, and cubic meters, plus bag counts.",
     keyword="cubic yard calculator",
     eyebrow="The cubic yard calculator",
     h1_main="Cubic Yard Calculator.",
@@ -552,19 +552,19 @@ PAGES.append(dict(
     volume_js="v.length * v.width * v.depth",
     dims_js="`${f.length} × ${f.width} × ${f.depth}`",
     formula_js="`${fmtFt(v.length)} ft × ${fmtFt(v.width)} ft × ${fmtFt(v.depth)} ft = ${fmt2(netFt3)} ft³ ÷ 27 = ${fmt2(netYd3)} yd³`",
-    context_js="`${dims} is ${fmt2(netFt3)} cubic feet — ${fmt2(netYd3)} cubic yards, or ${fmt2(netM3)} cubic meters.`",
+    context_js="`${dims} is ${fmt2(netFt3)} cubic feet, ${fmt2(netYd3)} cubic yards, or ${fmt2(netM3)} cubic meters.`",
     presets=[
         ("Slab 10×10 ft · 4 in", dict(length="10", lengthUnit="ft", width="10", widthUnit="ft", depth="4", depthUnit="in")),
         ("Deep pour 12×12 ft · 6 in", dict(length="12", lengthUnit="ft", width="12", widthUnit="ft", depth="6", depthUnit="in")),
         ("Small pad 5×5 ft · 4 in", dict(length="5", lengthUnit="ft", width="5", widthUnit="ft", depth="4", depthUnit="in")),
     ],
     examples=[
-        ("▦", "Slab pour", "10 × 10 ft · 4 in — 1.23 yd³", dict(length="10", lengthUnit="ft", width="10", widthUnit="ft", depth="4", depthUnit="in")),
-        ("⌂", "Deep pour", "12 × 12 ft · 6 in — 2.67 yd³", dict(length="12", lengthUnit="ft", width="12", widthUnit="ft", depth="6", depthUnit="in")),
-        ("▤", "Small pad", "5 × 5 ft · 4 in — 0.31 yd³", dict(length="5", lengthUnit="ft", width="5", widthUnit="ft", depth="4", depthUnit="in")),
+        ("▦", "Slab pour", "10 × 10 ft · 4 in - 1.23 yd³", dict(length="10", lengthUnit="ft", width="10", widthUnit="ft", depth="4", depthUnit="in")),
+        ("⌂", "Deep pour", "12 × 12 ft · 6 in - 2.67 yd³", dict(length="12", lengthUnit="ft", width="12", widthUnit="ft", depth="6", depthUnit="in")),
+        ("▤", "Small pad", "5 × 5 ft · 4 in - 0.31 yd³", dict(length="5", lengthUnit="ft", width="5", widthUnit="ft", depth="4", depthUnit="in")),
     ],
     table_title="Cubic feet to cubic yards",
-    table_intro="One cubic yard holds 27 cubic feet. Read the cubic feet on the left, the cubic yards on the right — and back again.",
+    table_intro="One cubic yard holds 27 cubic feet. Read the cubic feet on the left, the cubic yards on the right, and back again.",
     table_html="""<table class="scale-table">
             <thead><tr><th scope="col">Cubic feet</th><th scope="col">Cubic yards</th><th scope="col">Cubic meters</th></tr></thead>
             <tbody>
@@ -584,7 +584,7 @@ PAGES.append(dict(
         ("Multiply to get cubic feet", "Length times width times depth gives cubic feet.", "10 ft × 10 ft × 0.33 ft = 33.33 ft³"),
         ("Divide by 27 for cubic yards", "One cubic yard holds 27 cubic feet, so divide the cubic feet by 27.", "33.33 ft³ ÷ 27 = 1.23 yd³"),
         ("Multiply for cubic meters", "One cubic foot is 0.0283168 cubic meters. Multiply the cubic feet by that number.", "33.33 ft³ × 0.0283168 = 0.94 m³"),
-        ("Work out the bags", "Divide the cubic feet by the yield of one bag. An 80-lb bag fills 0.60 cubic feet, so round up to whole bags.", "33.33 ft³ ÷ 0.60 = 55.56 → 56 bags"),
+        ("Work out the bags", "Divide the cubic feet by what one bag fills, its yield. An 80-lb bag fills 0.60 cubic feet, so round up to whole bags.", "33.33 ft³ ÷ 0.60 = 55.56 → 56 bags"),
     ],
     practice=[
         ("Task 1: A pour 20 ft by 10 ft at 6 in deep. How many cubic yards?",
@@ -604,14 +604,14 @@ PAGES.append(dict(
         ("Where can I learn more about cubic feet?",
          "The <a href=\"../guides/\">cubic-feet guide</a> walks through cubic feet, cubic yards, and cubic meters with worked examples. This calculator also shows all three units for every pour you type in."),
         ("Is this cubic yard calculator free?",
-         "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."),
+         "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."),
     ],
     no_waste=True,
 ))
 
 # ---------------------------------------------------------------- templates
 SKELETON_CSS = """<style>
-      /* Loading skeleton — inline so it paints before the stylesheet arrives. */
+      /* Loading skeleton, inline so it paints before the stylesheet arrives. */
       .page-skeleton { position: fixed; inset: 0; z-index: 60; background: #f7f8f9; opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility 0s linear .3s; }
       html.is-loading .page-skeleton { opacity: 1; visibility: visible; transition: opacity .15s ease; }
       html.is-ready .page-skeleton { display: none; }
@@ -913,7 +913,7 @@ def render_html(p):
         <div class="calculator">
           <div class="calc-main">
             <div class="calc-toolbar">
-              <span class="live-indicator"><span></span> Ready — type a number</span>
+              <span class="live-indicator"><span></span> Ready, type a number</span>
               <button class="reset-button" type="button" id="reset-button">Reset <span aria-hidden="true">↺</span></button>
             </div>
             <form id="{slug}-form" novalidate>
@@ -947,7 +947,7 @@ def render_html(p):
         </div>
       </section>
 
-      <!-- Ad slot placeholder — reserved space for future AdSense (2026-11-24). -->
+      <!-- Ad slot placeholder, reserved space for future AdSense (2026-11-24). -->
       <div class="ad-slot" aria-hidden="true">
         <span class="ad-slot-label">Advertisement</span>
         <div class="ad-slot-box">Ad space</div>
@@ -955,7 +955,7 @@ def render_html(p):
 
       <section class="quick-examples" id="examples">
         <div class="quick-title"><span class="eyebrow">Common sizes</span><h2>Three sizes to try.</h2></div>
-        <p class="examples-hint">Tap one — the calculator fills itself in.</p>
+        <p class="examples-hint">Tap one, the calculator fills itself in.</p>
         <div class="example-strip">
           {examples_html}
         </div>
@@ -1006,7 +1006,7 @@ def render_html(p):
 
     <footer class="site-footer">
       <a class="brand footer-brand" href="../"><span class="brand-mark" aria-hidden="true">cc</span><span>concretecalc<span class="brand-period">.</span></span></a>
-      <p>Concrete calculators — simple, fast, and free. A product of Hastle.</p>
+      <p>Concrete calculators, simple, fast, and free. A product of Hastle.</p>
       <span>© <span id="current-year"></span> concretecalc</span>
     </footer>
 {BACK_TO_TOP_HTML}  </body>
@@ -1014,7 +1014,7 @@ def render_html(p):
 """
 
 # ---------------------------------------------------------------- app.js
-JS_TEMPLATE = r"""// concretecalc. — @@SLUG@@ calculator. Vanilla JS only. No framework, no tracking.
+JS_TEMPLATE = r"""// concretecalc., @@SLUG@@ calculator. Vanilla JS only. No framework, no tracking.
 // Every size is turned into feet first, then the volume is worked out in
 // cubic feet. 1 yd³ = 27 ft³ ≈ 0.765 m³. Bag yields: 40 lb → 0.30 ft³,
 // 50 lb → 0.375 ft³, 60 lb → 0.45 ft³, 80 lb → 0.60 ft³.
@@ -1139,7 +1139,7 @@ function saveState() {
     s.priceYard = priceYardInput.value;
     s.priceBag = priceBagInput.value;
     localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
-  } catch { /* private mode — the calculator still works, it just forgets */ }
+  } catch { /* private mode, the calculator still works, it just forgets */ }
 }
 function updateShareURL() {
   try {
@@ -1322,7 +1322,7 @@ document.querySelectorAll(".preset-chip").forEach((chip) =>
 document.querySelector("#reset-button").addEventListener("click", resetCalculator);
 copyButton.addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText(`${resultValue.textContent} — ${resultContext.textContent}`);
+    await navigator.clipboard.writeText(`${resultValue.textContent}, ${resultContext.textContent}`);
     copyButton.classList.add("copied");
     copyButton.textContent = "Copied ✓";
     window.setTimeout(() => {

@@ -46,7 +46,7 @@
       "name": "What is the difference between a round and a square column?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only the shape of the cross-section. A square column is width times depth times height. A round column is the circle area — pi times the radius squared — times height. A round 12-inch column holds less concrete than a square 1 by 1 foot column of the same height: 7.85 cubic feet against 10 cubic feet."
+        "text": "Only the shape of the cross-section. A square column is width times depth times height. A round column is the circle area, pi times the radius squared, times height. A round 12-inch column holds less concrete than a square 1 by 1 foot column of the same height: 7.85 cubic feet against 10 cubic feet."
       }
     },
     {
@@ -54,7 +54,7 @@
       "name": "How many bags of concrete do I need per column?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Divide the column volume by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. A square 1 by 1 foot column at 10 feet tall is 10 cubic feet, which is 17 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."
+        "text": "Divide the column volume by what one bag fills, its yield. An 80-lb bag fills 0.60 cubic feet. A square 1 by 1 foot column at 10 feet tall is 10 cubic feet, which is 17 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included."
       }
     },
     {
@@ -62,7 +62,7 @@
       "name": "Does rebar change how much concrete I need?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No, not in any way that matters for ordering. The steel bars take up a tiny part of the column, far less than the waste allowance. Work out the full volume and add the usual 10% waste."
+        "text": "No, not in any way that matters for ordering. Rebar is the steel bars inside the column, and they take up a tiny part of it, far less than the waste allowance. Work out the full volume and add the usual 10% waste."
       }
     },
     {
@@ -70,7 +70,7 @@
       "name": "Is this column calculator free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer."
+        "text": "Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home."
       }
     }
   ]
@@ -163,8 +163,9 @@
   <div class="container">
     <div class="rings"><svg viewBox="0 0 980 980" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><circle cx="490" cy="490" r="150" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="250" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="350" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="490" r="460" fill="none" stroke="#d9deff" stroke-width="1.5" stroke-dasharray="3 9"/><circle cx="490" cy="140" r="7" fill="#3b00c9"/><circle cx="840" cy="490" r="7" fill="#3b00c9"/><circle cx="243" cy="737" r="5" fill="#9d8cff"/></svg></div>
     <h1>Concrete Column Calculator<span class="accent">.</span></h1>
-    <p class="direct-answer">When you are pouring columns, say a row of them under a porch roof, each one is small. Together they are an order, and the shape decides the math. <strong>A square column 1 foot by 1 foot and 10 feet tall needs 0.37 cubic yards of concrete. That is 10 cubic feet. A round 12-inch column the same height needs 0.29 cubic yards.</strong></p>
-    <p class="freshness">Updated: <time datetime="2026-12-11">December 11, 2026</time> · By the <a href="../about/">concretecalc team</a></p>
+    <p class="direct-answer">Say you&#x27;re pouring columns under a porch roof, a row of them. Each one looks small. Together they&#x27;re a real order, and the shape decides the math.</p>
+    <p class="direct-answer"><strong>A square column 1 foot by 1 foot and 10 feet tall needs 0.37 cubic yards of concrete. That is 10 cubic feet. A round 12-inch column the same height needs 0.29 cubic yards.</strong></p>
+    <p class="freshness">Updated: <time datetime="2026-12-13">December 13, 2026</time> · By the <a href="../about/">concretecalc team</a></p>
   </div>
 </section>
 
@@ -173,7 +174,7 @@
     <div>
       <div class="calc-card" id="calculator">
         <div class="calc-card-head">
-          <span class="live-indicator"><span></span> Ready — type a number</span>
+          <span class="live-indicator"><span></span> Ready. Type a number</span>
           <button class="reset-button" type="button" id="reset-button">Reset <span aria-hidden="true">↺</span></button>
         </div>
         <div class="calc-card-body">
@@ -291,7 +292,9 @@
     <div class="ad-slot" aria-hidden="true"><span>Advertisement</span></div>
       <div style="margin-top:48px"><div class="overview-card" data-reveal>
       <div class="ov-label">Overview</div>
-      <p>A square column is width times depth times height. A round column is the circle area, pi times the radius squared, times the height. A square column 1 by 1 foot and 10 feet tall holds 10 cubic feet, or 0.37 cubic yards. A round 12-inch column the same height holds 7.85 cubic feet, or 0.29 cubic yards, because the circle cuts the corners off. Work out one column, multiply by the count, and add 10 percent waste, since a spill matters more on a small pour. Rebar takes up so little room that it does not change the order.</p>
+      <p>A square column is width times depth times height. A round column is the circle area, pi times the radius squared, times the height. A square column 1 by 1 foot and 10 feet tall holds 10 cubic feet, or 0.37 cubic yards.</p>
+      <p>A round 12-inch column the same height holds 7.85 cubic feet, or 0.29 cubic yards. The circle cuts the corners off, so it takes less. Work out one column, multiply by the count, add 10 percent waste. A spill matters more on a small pour.</p>
+      <p>And rebar, the steel bars inside, takes up so little room it doesn&#x27;t change the order.</p>
     </div></div>
       <figure class="diagram" data-reveal>
       <svg viewBox="0 0 760 330" role="img" aria-label="Square and round concrete columns, both 10 feet tall" xmlns="http://www.w3.org/2000/svg"><rect x="190" y="70" width="110" height="200" fill="#eef0ff" stroke="#111111" stroke-width="2"/><ellipse cx="480" cy="70" rx="62" ry="18" fill="#eef0ff" stroke="#111111" stroke-width="2"/><path d="M418 70 L418 252 A62 18 0 0 0 542 252 L542 70" fill="#eef0ff" stroke="#111111" stroke-width="2"/><line x1="190" y1="44" x2="300" y2="44" stroke="#3b00c9" stroke-width="1.5"/><line x1="190" y1="39" x2="190" y2="49" stroke="#3b00c9" stroke-width="1.5"/><line x1="300" y1="39" x2="300" y2="49" stroke="#3b00c9" stroke-width="1.5"/><text x="245.0" y="35" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">1 ft</text><line x1="418" y1="44" x2="542" y2="44" stroke="#3b00c9" stroke-width="1.5"/><line x1="418" y1="39" x2="418" y2="49" stroke="#3b00c9" stroke-width="1.5"/><line x1="542" y1="39" x2="542" y2="49" stroke="#3b00c9" stroke-width="1.5"/><text x="480.0" y="35" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">12 in dia</text><line x1="580" y1="70" x2="580" y2="252" stroke="#3b00c9" stroke-width="1.5"/><line x1="575" y1="70" x2="585" y2="70" stroke="#3b00c9" stroke-width="1.5"/><line x1="575" y1="252" x2="585" y2="252" stroke="#3b00c9" stroke-width="1.5"/><text x="592" y="166.0" font-family="Geist Mono, monospace" font-size="15" fill="#3b00c9">10 ft tall</text><text x="245" y="300" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#555555">square</text><text x="480" y="300" text-anchor="middle" font-family="Geist Mono, monospace" font-size="15" fill="#555555">round</text></svg>
@@ -324,7 +327,7 @@
       <p class="section-sub">Tap one and the calculator fills itself in.</p>
     </div>
     <div class="example-strip" data-reveal>
-      <button type="button" class="example-card" data-shape="rect" data-width="1" data-widthUnit="ft" data-depth="1" data-depthUnit="ft" data-height="10" data-heightUnit="ft" data-quantity="1"><span class="example-symbol" aria-hidden="true">▦</span><span class="example-text"><span class="example-title">Square column</span><span class="example-sub">1 × 1 ft · 10 ft — 0.37 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-shape="round" data-diameter="12" data-diameterUnit="in" data-height="10" data-heightUnit="ft" data-quantity="1"><span class="example-symbol" aria-hidden="true">◉</span><span class="example-text"><span class="example-title">Round column</span><span class="example-sub">12 in dia · 10 ft — 0.29 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-shape="rect" data-width="2" data-widthUnit="ft" data-depth="2" data-depthUnit="ft" data-height="8" data-heightUnit="ft" data-quantity="2"><span class="example-symbol" aria-hidden="true">▤</span><span class="example-text"><span class="example-title">Two square columns</span><span class="example-sub">2 × 2 ft · 8 ft × 2 — 2.37 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
+      <button type="button" class="example-card" data-shape="rect" data-width="1" data-widthUnit="ft" data-depth="1" data-depthUnit="ft" data-height="10" data-heightUnit="ft" data-quantity="1"><span class="example-symbol" aria-hidden="true">▦</span><span class="example-text"><span class="example-title">Square column</span><span class="example-sub">1 × 1 ft · 10 ft - 0.37 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-shape="round" data-diameter="12" data-diameterUnit="in" data-height="10" data-heightUnit="ft" data-quantity="1"><span class="example-symbol" aria-hidden="true">◉</span><span class="example-text"><span class="example-title">Round column</span><span class="example-sub">12 in dia · 10 ft - 0.29 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button><button type="button" class="example-card" data-shape="rect" data-width="2" data-widthUnit="ft" data-depth="2" data-depthUnit="ft" data-height="8" data-heightUnit="ft" data-quantity="2"><span class="example-symbol" aria-hidden="true">▤</span><span class="example-text"><span class="example-title">Two square columns</span><span class="example-sub">2 × 2 ft · 8 ft × 2 - 2.37 yd³</span></span><span class="example-arrow" aria-hidden="true">↗</span></button>
     </div>
   </div>
 </section>
@@ -363,7 +366,7 @@
     </div>
     <div class="conclusion" data-reveal>
       <h2>The short version</h2>
-      <p>Pick the shape, measure one column honestly, and multiply by the count. Round and square look close on paper and differ by real bags on the truck.</p>
+      <p>Pick the shape, measure one column honestly, multiply by the count. Round and square look close on paper. On the truck they differ by real bags.</p>
     </div>
     <div class="sources" data-reveal>
       <h2>Sources</h2>
@@ -407,19 +410,19 @@
       <div class="faq-list" data-reveal>
         <div class="faq-item open">
           <button class="faq-q" type="button" aria-expanded="true">What is the difference between a round and a square column?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Only the shape of the cross-section. A square column is width times depth times height. A round column is the circle area — pi times the radius squared — times height. A round 12-inch column holds less concrete than a square 1 by 1 foot column of the same height: 7.85 cubic feet against 10 cubic feet.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>Only the shape of the cross-section. A square column is width times depth times height. A round column is the circle area, pi times the radius squared, times height. A round 12-inch column holds less concrete than a square 1 by 1 foot column of the same height: 7.85 cubic feet against 10 cubic feet.</p></div></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">How many bags of concrete do I need per column?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Divide the column volume by the yield of one bag. An 80-lb bag fills 0.60 cubic feet. A square 1 by 1 foot column at 10 feet tall is 10 cubic feet, which is 17 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>Divide the column volume by what one bag fills, its yield. An 80-lb bag fills 0.60 cubic feet. A square 1 by 1 foot column at 10 feet tall is 10 cubic feet, which is 17 bags of 80-lb mix. The calculator shows all four bag sizes, with waste included.</p></div></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Does rebar change how much concrete I need?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>No, not in any way that matters for ordering. The steel bars take up a tiny part of the column, far less than the waste allowance. Work out the full volume and add the usual 10% waste.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>No, not in any way that matters for ordering. Rebar is the steel bars inside the column, and they take up a tiny part of it, far less than the waste allowance. Work out the full volume and add the usual 10% waste.</p></div></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false">Is this column calculator free?<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>Yes. It is free, with no sign-up. Use it as often as you like, on a phone or a computer.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes, free, no sign-up. Use it as often as you like, on your phone in the yard or on a computer at home.</p></div></div>
         </div>
       </div>
     </div>
@@ -437,7 +440,7 @@
         <span class="editorial-num">01</span>
         <span class="editorial-main">
           <h3>Concrete Slab Calculator</h3>
-          <span class="editorial-desc"><p>Length, width, and thickness for patios, driveways, and shed bases, turned into cubic yards, bags, weight, and cost.</p></span>
+          <span class="editorial-desc"><p>Patios, driveways, and shed bases. Type length, width, and thickness, get cubic yards, bags, weight, and cost.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -445,7 +448,7 @@
         <span class="editorial-num">02</span>
         <span class="editorial-main">
           <h3>Concrete Footing Calculator</h3>
-          <span class="editorial-desc"><p>Total run, width, and depth for the long strip of concrete under a wall, with waste for a hand-dug trench.</p></span>
+          <span class="editorial-desc"><p>The long strip of concrete under a wall. Total run, width, and depth, with extra waste for a hand-dug trench.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -453,7 +456,7 @@
         <span class="editorial-num">03</span>
         <span class="editorial-main">
           <h3>Sonotube Concrete Calculator</h3>
-          <span class="editorial-desc"><p>Tube diameter, depth, and count for deck posts, fence posts, and porch posts, in cubic feet, yards, and bags.</p></span>
+          <span class="editorial-desc"><p>Deck posts, fence posts, porch posts. Tube diameter, depth, and count, in cubic feet, yards, and bags.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -461,7 +464,7 @@
         <span class="editorial-num">04</span>
         <span class="editorial-main">
           <h3>Concrete Stairs Calculator</h3>
-          <span class="editorial-desc"><p>Width, tread, riser, and step count for a solid flight of steps, figured as a stack of blocks down to the ground.</p></span>
+          <span class="editorial-desc"><p>A solid flight of steps, figured as a stack of blocks all the way down to the ground. Width, tread, riser, step count.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -469,7 +472,7 @@
         <span class="editorial-num">05</span>
         <span class="editorial-main">
           <h3>Concrete Wall Calculator</h3>
-          <span class="editorial-desc"><p>Length, height, and thickness, minus the door and window openings, so holes with no concrete in them are not ordered.</p></span>
+          <span class="editorial-desc"><p>Length, height, and thickness, minus the door and window openings. You don&#x27;t order concrete for a doorway.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>
@@ -477,7 +480,7 @@
         <span class="editorial-num">06</span>
         <span class="editorial-main">
           <h3>Concrete Curb Calculator</h3>
-          <span class="editorial-desc"><p>Run length, curb size, and gutter width for curb and gutter poured as one piece along a street or driveway edge.</p></span>
+          <span class="editorial-desc"><p>Curb and gutter poured as one piece along a street or driveway edge. Run length, curb size, gutter width.</p></span>
         </span>
         <span class="editorial-arrow" aria-hidden="true">↗</span>
       </a>

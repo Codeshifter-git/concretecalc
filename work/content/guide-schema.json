@@ -31,7 +31,7 @@
     {
      "@type": "HowToStep",
      "name": "Divide and round up",
-     "text": "Divide the volume by the yield of one bag, then round up to whole bags."
+     "text": "Divide the volume by what one bag fills, then round up to whole bags."
     },
     {
      "@type": "HowToStep",
@@ -88,7 +88,7 @@
    "@context": "https://schema.org",
    "@type": "Article",
    "headline": "How Many Cubic Feet in a Cubic Yard?",
-   "description": "One cubic yard is 27 cubic feet. See the coverage table — how many square feet a yard covers at 4, 6, and 8 inches thick.",
+   "description": "One cubic yard is 27 cubic feet. See the coverage table: how many square feet a yard covers at 4, 6, and 8 inches thick.",
    "inLanguage": "en",
    "author": {
     "@type": "Organization",
@@ -130,7 +130,7 @@
    "@context": "https://schema.org",
    "@type": "Article",
    "headline": "How Long Does Concrete Take to Cure?",
-   "description": "Concrete takes 28 days to reach full strength. Walk on it after 24–48 hours, drive on it after 7 days — the full timeline here.",
+   "description": "Concrete takes 28 days to reach full strength. Walk on it after 24–48 hours, drive on it after 7 days. The full timeline here.",
    "inLanguage": "en",
    "author": {
     "@type": "Organization",
@@ -172,7 +172,7 @@
    "@context": "https://schema.org",
    "@type": "Article",
    "headline": "Concrete Mix Ratio: 1:2:3 Explained",
-   "description": "The standard concrete mix ratio is 1:2:3 — one part cement, two sand, three aggregate. When to use 1:1.5:3 and 1:3:6.",
+   "description": "The standard concrete mix ratio is 1:2:3, one part cement, two sand, three aggregate. When to use 1:1.5:3 and 1:3:6.",
    "inLanguage": "en",
    "author": {
     "@type": "Organization",
@@ -204,7 +204,7 @@
     {
      "@type": "HowToStep",
      "name": "Add water slowly",
-     "text": "Add water a little at a time until the mix is workable — never flood it."
+     "text": "Add water a little at a time until the mix is workable. Never flood it."
     }
    ]
   }
@@ -256,7 +256,7 @@
    "@context": "https://schema.org",
    "@type": "Article",
    "headline": "How Much Does a Yard of Concrete Weigh?",
-   "description": "One cubic yard of concrete weighs about 4,050 pounds — just over 2 tons. Standard, reinforced, and lightweight weights inside.",
+   "description": "One cubic yard of concrete weighs about 4,050 pounds, just over 2 tons. Standard, reinforced, and lightweight weights inside.",
    "inLanguage": "en",
    "author": {
     "@type": "Organization",

@@ -12,6 +12,7 @@ Run: python3 work/build_site.py
 """
 import html
 import json
+import re
 import os
 import sys
 
@@ -23,9 +24,9 @@ from build_pages import PAGES, field_html, data_attrs, render_js  # noqa: E402
 import diagrams  # noqa: E402
 
 BASE = "https://codeshifter-git.github.io/concretecalc"
-UPDATED = "December 11, 2026"
-UPDATED_ISO = "2026-12-11"
-LASTMOD = "2026-12-11"
+UPDATED = "December 13, 2026"
+UPDATED_ISO = "2026-12-13"
+LASTMOD = "2026-12-13"
 CSS_V = "3"
 
 CONTENT = os.path.join(HERE, "content")
@@ -201,9 +202,10 @@ def faq_section(faqs, heading_html, sub):
     for i, f in enumerate(faqs):
         open_cls = " open" if i == 0 else ""
         expanded = "true" if i == 0 else "false"
+        ans = "".join(f"<p>{esc(c)}</p>" for c in para_chunks(f['answer']))
         items += f"""        <div class="faq-item{open_cls}">
           <button class="faq-q" type="button" aria-expanded="{expanded}">{esc(f['question'])}<span class="plus" aria-hidden="true">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>{esc(f['answer'])}</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner">{ans}</div></div>
         </div>
 """
     return f"""<section class="section" id="faq">
@@ -239,17 +241,75 @@ def editorial_rows(rows, prefix, kind, level=3):
     return f'    <div class="editorial-list">\n{out}    </div>'
 
 
+def split_sentences(text):
+    """Split plain text into sentences, keeping decimals intact."""
+    return [x.strip() for x in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"'])", text) if x.strip()]
+
+
+def para_chunks(text, limit=55):
+    """Group sentences into paragraphs of at most `limit` words."""
+    chunks, cur = [], []
+    for sent in split_sentences(text):
+        if cur and len(" ".join(cur + [sent]).split()) > limit:
+            chunks.append(" ".join(cur))
+            cur = [sent]
+        else:
+            cur.append(sent)
+    if cur:
+        chunks.append(" ".join(cur))
+    return chunks
+
+
+def split_long_paragraphs(html_text, limit=55):
+    """Split any <p> over the word limit at a sentence boundary.
+
+    Words are never changed, only the break moves. Paragraphs that carry
+    links or bolding split only where the break falls outside a tag.
+    """
+    def fix(m):
+        attrs, inner = m.group(1), m.group(2)
+        plain = re.sub(r"<[^>]+>", " ", inner)
+        if len(plain.split()) <= limit:
+            return m.group(0)
+        # candidate breaks: sentence end followed by space + capital,
+        # with balanced tags on both sides
+        best = None
+        for b in re.finditer(r"(?<=[.!?])\s+(?=(?:<[^>]+>)?[A-Z0-9\"'])", inner):
+            left, right = inner[:b.start()], inner[b.end():]
+            if left.count("<") != left.count(">") or right.count("<") != right.count(">"):
+                continue
+            for tag in ("strong", "a", "em"):
+                if left.count(f"<{tag}") != left.count(f"</{tag}>"):
+                    break
+            else:
+                lw = len(re.sub(r"<[^>]+>", " ", left).split())
+                rw = len(re.sub(r"<[^>]+>", " ", right).split())
+                score = abs(lw - rw)
+                if best is None or score < best[0]:
+                    best = (score, left.strip(), right.strip())
+        if best is None:
+            return m.group(0)
+        return f"<p{attrs}>{best[1]}</p>\n<p{attrs}>{best[2]}</p>"
+    prev = None
+    while prev != html_text:
+        prev = html_text
+        html_text = re.sub(r"<p([^>]*)>(.*?)</p>", fix, html_text, flags=re.S)
+    return html_text
+
+
 def overview_card(text):
+    paras = "\n      ".join(f"<p>{esc(c)}</p>" for c in para_chunks(text))
     return f"""<div class="overview-card" data-reveal>
       <div class="ov-label">Overview</div>
-      <p>{esc(text)}</p>
+      {paras}
     </div>"""
 
 
 def conclusion_block(text, heading="The short version"):
+    paras = "\n      ".join(f"<p>{esc(c)}</p>" for c in para_chunks(text))
     return f"""<div class="conclusion" data-reveal>
       <h2>{heading}</h2>
-      <p>{esc(text)}</p>
+      {paras}
     </div>"""
 
 
@@ -341,7 +401,7 @@ def build_home():
         <div class="feature-text">
           <div class="ghost-num" aria-hidden="true">{esc(f['ghost'])}</div>
           <h3>{esc(f['title'])}</h3>
-          <p>{esc(f['body'])}</p>
+          {"".join(f"<p>{esc(c)}</p>" for c in para_chunks(f['body']))}
           <a class="text-link" href="{esc(f['link_href'])}">{esc(f['link_text'])} <span class="arrow" aria-hidden="true">→</span></a>
         </div>
         <div class="feature-visual">{mockup(i)}</div>
@@ -477,7 +537,7 @@ def build_home():
     ]
     return page(
         "Concrete Calculator – Yards, Bags & Cost | concretecalc.",
-        "Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost — with waste allowance and job totals.",
+        "Free concrete calculator for slabs, footings, columns, walls, and stairs. Cubic yards, bags, weight, and cost, with waste allowance and job totals.",
         BASE + "/", prefix, schema, body, app_js="./app.js")
 
 
@@ -550,7 +610,7 @@ def tool_calculator(p):
         for label, d in p["presets"])
     return f"""<div class="calc-card" id="calculator">
         <div class="calc-card-head">
-          <span class="live-indicator"><span></span> Ready — type a number</span>
+          <span class="live-indicator"><span></span> Ready. Type a number</span>
           <button class="reset-button" type="button" id="reset-button">Reset <span aria-hidden="true">↺</span></button>
         </div>
         <div class="calc-card-body">
@@ -614,7 +674,8 @@ def build_tool(p):
   <div class="container">
     <div class="rings">{diagrams.rings_svg()}</div>
     <h1>{esc(h1_accent)}<span class="accent">.</span></h1>
-    <p class="direct-answer">{esc(x['scenario_opener'])} <strong>{esc(p['geo'])}</strong></p>
+    <p class="direct-answer">{esc(x['scenario_opener'])}</p>
+    <p class="direct-answer"><strong>{esc(p['geo'])}</strong></p>
     <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time> · By the <a href="../about/">concretecalc team</a></p>
   </div>
 </section>
@@ -731,7 +792,7 @@ def build_guides_index():
   <div class="container">
     <div class="rings">{diagrams.rings_svg()}</div>
     <h1>Concrete guides<span class="accent">.</span></h1>
-    <p class="direct-answer">When you are not sure how many bags to buy, how thick to pour, or when you can drive on it, start here. <strong>Seven short guides with real numbers, no jargon.</strong></p>
+    <p class="direct-answer">Say you're not sure how many bags to buy, how thick to pour, or when you can drive on it. Start here. <strong>Seven short guides with real numbers, no jargon.</strong></p>
     <p class="freshness">Updated: <time datetime="{UPDATED_ISO}">{UPDATED}</time></p>
   </div>
 </section>
@@ -740,7 +801,7 @@ def build_guides_index():
   <div class="container">
 {editorial_rows(HOME['guides_rows'], prefix, 'guide', level=2)}
     {ad_slot()}
-    <div style="margin-top:64px">{overview_card('Every guide answers one question with worked numbers: how many bags fill a yard, what a yard costs, how thick a slab should be, how long curing really takes, what a 1:2:3 mix means, and how much a yard weighs. Read the one you need, then run your size through the calculator.')}</div>
+    <div style="margin-top:64px">{overview_card('Say you are about to pour a patio and you are stuck on one question. How many bags? How thick? What will the truck cost? Each guide answers one of those, with real numbers worked in front of you. Read the one you need, then run your size through the calculator.')}</div>
   </div>
 </section>
 
@@ -761,7 +822,7 @@ def build_guide(slug):
         h1_html = esc(h1).replace(esc(accent), f'<span class="accent">{esc(accent)}</span>', 1)
     else:
         h1_html = esc(h1)
-    body_html = frag(f"guide-{slug}.html")
+    body_html = split_long_paragraphs(frag(f"guide-{slug}.html"))
     import re as _re0
     body_html = _re0.sub(r"(<table.*?</table>)", r'<div class="table-wrap">\1</div>',
                          body_html, flags=_re0.S)
@@ -865,7 +926,7 @@ def build_legal(slug):
     prefix = "../"
     title, desc, h1, _ = LEGAL[slug]
     canonical = f"{BASE}/{slug}/"
-    fragment = frag(f"page-{slug}.html")
+    fragment = split_long_paragraphs(frag(f"page-{slug}.html"))
     body = f"""<section class="page-hero">
   <div class="container">
     <div class="rings">{diagrams.rings_svg()}</div>
@@ -889,7 +950,7 @@ def build_legal(slug):
 
 def build_404():
     prefix = "/concretecalc/"
-    fragment = frag("page-404.html")
+    fragment = split_long_paragraphs(frag("page-404.html"))
     body = f"""<section class="page-hero">
   <div class="container">
     <div class="rings">{diagrams.rings_svg()}</div>

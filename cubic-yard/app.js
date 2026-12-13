@@ -1,4 +1,4 @@
-// concretecalc. — cubic-yard calculator. Vanilla JS only. No framework, no tracking.
+// concretecalc., cubic-yard calculator. Vanilla JS only. No framework, no tracking.
 // Every size is turned into feet first, then the volume is worked out in
 // cubic feet. 1 yd³ = 27 ft³ ≈ 0.765 m³. Bag yields: 40 lb → 0.30 ft³,
 // 50 lb → 0.375 ft³, 60 lb → 0.45 ft³, 80 lb → 0.60 ft³.
@@ -123,7 +123,7 @@ function saveState() {
     s.priceYard = priceYardInput.value;
     s.priceBag = priceBagInput.value;
     localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
-  } catch { /* private mode — the calculator still works, it just forgets */ }
+  } catch { /* private mode, the calculator still works, it just forgets */ }
 }
 function updateShareURL() {
   try {
@@ -209,7 +209,7 @@ function calculate(event, silent = false) {
     const priceBag = Number(priceBagInput.value);
 
     resultValue.textContent = `${fmt2(baseYd3)} cubic yards`;
-    resultContext.textContent = `${dims} is ${fmt2(netFt3)} cubic feet — ${fmt2(netYd3)} cubic yards, or ${fmt2(netM3)} cubic meters.`;
+    resultContext.textContent = `${dims} is ${fmt2(netFt3)} cubic feet, ${fmt2(netYd3)} cubic yards, or ${fmt2(netM3)} cubic meters.`;
     resultAlso.textContent = HAS_WASTE
       ? `Also: ${fmt2(ordFt3)} cubic feet · ${fmt2(ordM3)} cubic meters`
       : `Also: ${fmt2(netFt3)} cubic feet · ${fmt2(netM3)} cubic meters`;
@@ -306,7 +306,7 @@ document.querySelectorAll(".preset-chip").forEach((chip) =>
 document.querySelector("#reset-button").addEventListener("click", resetCalculator);
 copyButton.addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText(`${resultValue.textContent} — ${resultContext.textContent}`);
+    await navigator.clipboard.writeText(`${resultValue.textContent}, ${resultContext.textContent}`);
     copyButton.classList.add("copied");
     copyButton.textContent = "Copied ✓";
     window.setTimeout(() => {

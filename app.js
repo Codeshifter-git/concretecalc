@@ -363,7 +363,7 @@
     var priceBag = num("price-bag");
 
     resultValue.textContent = fmt(orderedYd, 2) + " yd³";
-    resultContext.textContent = "A " + spec.describe() + " needs " + fmt(netYd, 2) + " cubic yards — order " + fmt(orderedYd, 2) + " with " + waste + "% waste.";
+    resultContext.textContent = "A " + spec.describe() + " needs " + fmt(netYd, 2) + " cubic yards. Order " + fmt(orderedYd, 2) + " with " + waste + "% waste.";
     resultAlso.textContent = "That is also: " + fmt(orderedFt3, 2) + " ft³ · " + fmt(m3(orderedFt3), 2) + " m³";
     document.getElementById("row-net").textContent = fmt(netYd, 2) + " yd³";
     document.getElementById("row-waste").textContent = fmt(orderedYd - netYd, 2) + " yd³ (" + waste + "%)";
@@ -433,7 +433,7 @@
     var orderedYd = yd3(orderedFt3);
     var weight = orderedFt3 * density;
     var priceYard = num("price-yard");
-    var context = fmt(yd3(netFt3), 2) + " yd³ net (" + fmt(netFt3, 2) + " ft³) across " + pours.length + (pours.length === 1 ? " pour" : " pours") + " — " + fmt(orderedYd, 2) + " yd³ to order with " + waste + "% waste, about " + fmt0(weight) + " lb";
+    var context = fmt(yd3(netFt3), 2) + " yd³ net (" + fmt(netFt3, 2) + " ft³) across " + pours.length + (pours.length === 1 ? " pour" : " pours") + ". " + fmt(orderedYd, 2) + " yd³ to order with " + waste + "% waste, about " + fmt0(weight) + " lb";
     if (priceYard > 0) context += ", about " + money(orderedYd * priceYard);
     context += ".";
     document.getElementById("pour-total-value").textContent = fmt(orderedYd, 2) + " yd³";
